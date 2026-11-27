@@ -68,6 +68,15 @@ Original reference: E. Győri, G. Y. Katona, L. F. Papp, C. Tompkins, *The Optim
 
 A connected arrangement of 640 tiles refutes the proposed nonexistence of a mixed collection under the four-times-area rule. An independent coordinate check covered all 2,384 cells. The original archive includes a successful Lean 4.19.0 compilation log. The independent audit checked the statement and coordinates without recompiling Lean. Prior publication is unconfirmed. [Verification and reproduction | 日本語解説・独立検算](results/2026-11-28-friedman-640/)
 
+## Public releases | 公開記録
+
+GitHubが記録した各Releaseの公開日時（`published_at`）。
+
+| Release | 収録内容 | 日本時間（JST） | UTC |
+| --- | --- | --- | --- |
+| [v0.2.0](https://github.com/iimizu/ai-math-results/releases/tag/v0.2.0) | Friedmanの640枚の反例を追加、計3件 | 2026-11-28 02:39:35 | 2026-11-27T17:39:35Z |
+| [v0.1.0](https://github.com/iimizu/ai-math-results/releases/tag/v0.1.0) | 金貨取りゲーム・階段グラフの2件 | 2026-11-28 00:29:31 | 2026-11-27T15:29:31Z |
+
 ## Provenance and limitations | 発見経緯・留保
 
 - [Experiment record](DISCOVERY.md) describes the known discovery history and the two original prompt texts prepared for the experiment.
