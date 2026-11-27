@@ -1,0 +1,26 @@
+Gold.seacrest_conjecture_false : ¬GraphGrabbing.FirstPlayerConjecture
+Gold.bob_against_every_opponent (q : List Nat → Nat → Nat)
+  (legalOpponent : ∀ (past : List Nat) (s : Nat), Gold.moves s ≠ [] → q past s ∈ Gold.moves s) :
+  ∃ history coins,
+    Gold.CompletePlay Gold.winningPolicy false Gold.full 5 history coins ∧
+      Gold.ObeysOpponent q false [] Gold.full history ∧ 5 ≤ coins
+Gold.bob_against_every_play (history : List Nat) (coins : Nat)
+  (h : Gold.CompletePlay Gold.winningPolicy false Gold.full 5 history coins) : 5 ≤ coins
+Gold.alice_secures_four : Gold.Guarantee true Gold.full 4
+Gold.first_cannot_secure_half : ¬Gold.Guarantee true Gold.full 5
+Gold.guarantee_iff_ordinary {s t : Nat} {turn : Bool} (bound : s ≤ Gold.full) :
+  Gold.Guarantee turn s t ↔ GraphGrabbing.Secures Gold.witnessGraph turn (Gold.witnessRegion s) t
+'Gold.seacrest_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.bob_against_every_opponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.bob_against_every_play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.alice_secures_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.first_cannot_secure_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold.opening_19' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+Window 8..10: 164 bad keys, 5728 local allocations, 138073 reachability calls: PASS
+Window 0..2: 155 bad keys, 5622 local allocations, 95319 reachability calls: PASS
+Window 0..3: 40 bad keys, 13245 local allocations, 538583 reachability calls: PASS
+Window 7..10: 40 bad keys, 13245 local allocations, 556485 reachability calls: PASS
+Window 3..5: 12 bad keys, 48 local allocations, 3582 reachability calls: PASS
+Profiles with  0 stones:       1, all covered
+Profiles with  1 stones:      11, all covered
+Profiles with  2 stones:      66, all covered
+Profiles with  3 stones:     286, all covered
+Profiles with  4 stones:    1001, all covered
+Profiles with  5 stones:    3003, all covered
+Profiles with  6 stones:    8008, all covered
+Profiles with  7 stones:   19448, all covered
+Profiles with  8 stones:   43758, all covered
+Profiles with  9 stones:   92378, all covered
+Profiles with 10 stones:  184756, all covered
+Profiles with 11 stones:  352716, all covered
+Profiles with 12 stones:  646646, all covered
+Total: 1352078 profiles, every profile excluded by a checked key.

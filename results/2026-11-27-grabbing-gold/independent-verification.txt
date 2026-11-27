@@ -1,0 +1,12 @@
+Vertices: 20 Edges: 23 Gold: 9
+Optimal scores: 4 5
+Evaluated positions: 22083
+11 -> 1: remaining scores 4, 4
+12 -> 2: remaining scores 4, 4
+13 -> 3: remaining scores 4, 4
+14 -> 4: remaining scores 4, 4
+15 -> 5: remaining scores 4, 4
+16 -> 6: remaining scores 4, 4
+17 -> 7: remaining scores 4, 4
+18 -> 9: remaining scores 4, 4
+19 -> 10: remaining scores 4, 4

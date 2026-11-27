@@ -1,0 +1,51 @@
+name = "grabbing_gold"
+version = "1.0.0"
+defaultTargets = ["Counterexample"]
+
+[[lean_lib]]
+name = "Board"
+
+[[lean_lib]]
+name = "Strategy"
+
+[[lean_lib]]
+name = "Certificate"
+
+[[lean_lib]]
+name = "Counterexample"
+
+[[lean_lib]]
+name = "Quick"
+
+[[lean_lib]]
+name = "TableData"
+
+[[lean_lib]]
+name = "TableProof"
+
+[[lean_lib]]
+name = "CoreFast"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "GoldCount"
+
+[[lean_lib]]
+name = "Play"
+
+[[lean_lib]]
+name = "Walks"
+
+[[lean_lib]]
+name = "CoreChecks"
+
+[[lean_lib]]
+name = "Liveness"
+
+[[lean_lib]]
+name = "Universal"
+
+[[lean_lib]]
+name = "Completion"
