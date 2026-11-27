@@ -10,6 +10,7 @@ An archive of mathematical results produced by AI-assisted experiments initiated
 | --- | --- | --- | --- |
 | [Gold-grabbing game: a counterexample to Seacrest & Seacrest](results/2026-11-27-grabbing-gold/) | 2026-11-27 | 12 min 23 sec | Independent Python check passed; supplied Lean 4.19.0 build, axiom audit and kernel replay logs report success. |
 | [Staircase graph: S(7,11), conjecture 2.15](results/2026-11-27-staircase-s7-11/) | 2026-11-27 | 11 min 03 sec | 13-pebble upper bound rechecked; supplied Python lower-bound checks report success. Upper-bound Lean compilation previously reported; integrated exact-value Lean file remains an uncompiled draft. |
+| [Friedman 640-tile counterexample](results/2026-11-28-friedman-640/) | Unconfirmed | Unrecorded | All 640 tiles independently checked from coordinates. Supplied Lean 4.19.0 compilation log. Prior publication unconfirmed. |
 
 The response times are reported by the experimenter and refer to the original ChatGPT answers, not to the subsequent formalization or independent verification. The exact AI model and total token usage are not established by the material supplied here. The discovery date is an experiment record, not a GitHub publication timestamp.
 
@@ -62,6 +63,10 @@ The first five slashes can be solved with six pebbles, and the remaining six sla
 Original reference: E. Győri, G. Y. Katona, L. F. Papp, C. Tompkins, *The Optimal Pebbling Number of Staircase Graphs*, [arXiv:1611.09686](https://arxiv.org/abs/1611.09686) (first posted 2016); Discrete Mathematics 342 (2019), 2148–2157, [DOI](https://doi.org/10.1016/j.disc.2018.06.042). The [2018 manuscript, p. 11](https://real.mtak.hu/89789/1/1611_09686.pdf), explicitly gives the prediction in Conjecture 2.15.
 
 **日本語要約：** 幅7・長さ11の階段グラフでは14個が必要という予想に対し、13個で全38点へ到達する配置を得た。12個以下の不可能性についても、局所グラフへの緩和と網羅的計算による下限証明が付属する。最小値13のLean統合ファイルは未コンパイルであり、形式検証完了とは記載しない。
+
+## 3. Friedman’s triomino and tetromino conjecture
+
+A connected arrangement of 640 tiles refutes the proposed nonexistence of a mixed collection under the four-times-area rule. An independent coordinate check covered all 2,384 cells. The original archive includes a successful Lean 4.19.0 compilation log. The independent audit checked the statement and coordinates without recompiling Lean. Prior publication is unconfirmed. [Verification and reproduction | 日本語解説・独立検算](results/2026-11-28-friedman-640/)
 
 ## Provenance and limitations | 発見経緯・留保
 

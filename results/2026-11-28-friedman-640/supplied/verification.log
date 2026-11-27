@@ -1,0 +1,31 @@
+Source compilation and theorem output
+
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking Grid.lean
+Checking Reach.lean
+Checking Statement.lean
+Checking Data.lean
+Checking Checks.lean
+Checking Block.lean
+Checking Checked00.lean
+Checking Checked01.lean
+Checking Checked02.lean
+Checking Checked03.lean
+Checking Checked04.lean
+Checking Checked05.lean
+Checking Checked06.lean
+Checking Checked07.lean
+Checking Checked08.lean
+Checking Checked09.lean
+Checking Certificate.lean
+Checking Conclusion.lean
+'Friedman.Witness.board_meets_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Friedman.friedman_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Contact-profile theorem (after compilation of ProfileBase and ProfilePart00–ProfilePart09)
+Checking Profile.lean
+'Friedman.Witness.contact_profile_counts' depends on axioms: [propext, Quot.sound]
+
+All module compilations returned exit status 0.
+SHA-256 of coordinates.csv: c7eb8ebd0348cd69e702034e7ec0e9e612a82fb9aa87b15f42a0e5f9539e090b
+Byte-for-byte regeneration of Data.lean from coordinates.csv: passed.

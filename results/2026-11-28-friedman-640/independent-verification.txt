@@ -1,0 +1,7 @@
+640 connected tiles, 2384 distinct cells, one connected union
+x = 0..81, y = 0..81
+1258 unordered pairs sharing an edge
+176 tiles of area 3: 0 triomino and 3 tetromino neighbors
+332 tiles of area 4: 0 triomino and 4 tetromino neighbors
+132 tiles of area 4: 4 triomino and 1 tetromino neighbors
+All area sums, all published audit rows and all 640 Lean coordinate lists matched.
