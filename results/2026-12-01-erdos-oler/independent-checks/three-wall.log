@@ -1,0 +1,42 @@
+23 signed degree lists, 8566 admissible labeled positive graphs for masses 4 through 6.
+00 connected: 56 charts, 2 local maps
+01 connected: 220 charts, 2 local maps
+02 connected: 232 charts, 10 local maps
+03 connected: 821 charts, 0 local maps
+04 connected: 825 charts, 3 local maps
+05 connected: 2426 charts, 0 local maps
+06 connected: 2577 charts, 4 local maps
+07 connected: 6738 charts, 0 local maps
+08 connected: 3308 charts, 0 local maps
+09 connected: 13661 charts, 0 local maps
+11 connected: 7 charts, 1 local maps
+12 connected: 15 charts, 2 local maps
+13 connected: 13 charts, 0 local maps
+14 connected: 0 charts, 0 local maps
+15 connected: 0 charts, 0 local maps
+16 connected: 0 charts, 0 local maps
+10 connected: 8594 charts, 0 local maps
+18 connected: 7479 charts, 0 local maps
+17 connected: 18515 charts, 0 local maps
+19 connected: 31285 charts, 0 local maps
+21 connected: 0 charts, 0 local maps
+22 connected: 0 charts, 0 local maps
+00 ordinary: 6306 charts, 6 local maps
+01 ordinary: 3788 charts, 6 local maps
+20 connected: 18790 charts, 0 local maps
+03 ordinary: 35972 charts, 0 local maps
+04 ordinary: 160260 charts, 3 local maps
+05 ordinary: 151209 charts, 0 local maps
+06 ordinary: 616316 charts, 16 local maps
+02 ordinary: 657035 charts, 207 local maps
+07 ordinary: 683340 charts, 0 local maps
+08 ordinary: 1277697 charts, 0 local maps
+13 ordinary: 22 charts, 0 local maps
+02 triples: 32731 charts, 185 local maps
+12 order_two: 8602 charts, 8 local maps
+19 six: 130568 charts, 0 local maps
+09 ordinary: 1625245 charts, 0 local maps
+20 six: 272303 charts, 0 local maps
+10 ordinary: 3769324 charts, 0 local maps
+Verified 236 angle, 9 area, 9 direct_area, 3 vacancy
+39 jobs, 9546280 charts, 248 distinct local maps.

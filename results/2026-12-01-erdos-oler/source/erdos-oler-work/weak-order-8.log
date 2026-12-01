@@ -1,0 +1,10 @@
+m=8 full=2 n=8 cases=5567902560 pending=293859
+m=8 full=2 n=16 cases=293859 pending=470
+m=8 full=2 n=32 cases=470 pending=1
+m=8 full=2 n=64 cases=1 pending=0
+coarse-sha256 1aefccc37e3be9dcf903bb8e4886467f7729708cf978c4a0d1a017dca644b743
+m=8 full=3 n=8 cases=7307872110 pending=3406768
+m=8 full=3 n=16 cases=3406768 pending=476
+m=8 full=3 n=32 cases=476 pending=28
+m=8 full=3 n=64 cases=28 pending=0
+coarse-sha256 73154e4efc88802783bf23c44d4b333117b5a2aa5cb24ea9fad03e25750effe1

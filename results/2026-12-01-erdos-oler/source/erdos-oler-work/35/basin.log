@@ -1,0 +1,17 @@
+(0, 0) True {'site': '13', 'edge': '27/2'}
+(0, 1) True {'site': '13', 'edge': '27/2'}
+(0, 2) True {'site': '13', 'edge': '27/2'}
+(0, 3) True {'site': '13', 'edge': '27/2'}
+(1, 1) True {'site': '10', 'edge': '10'}
+(1, 2) True {'site': '10', 'edge': '10'}
+(1, 3) True {'site': '10', 'edge': '10'}
+(2, 2) True {'site': '19/2', 'edge': '10'}
+(0, 0) pinned=True: site<=13, edge<=27/2
+(0, 1) pinned=True: site<=13, edge<=27/2
+(0, 2) pinned=True: site<=13, edge<=27/2
+(0, 3) pinned=True: site<=13, edge<=27/2
+(1, 1) pinned=True: site<=10, edge<=10
+(1, 2) pinned=True: site<=10, edge<=10
+(1, 3) pinned=True: site<=10, edge<=10
+(2, 2) pinned=True: site<=19/2, edge<=10
+5484 exact inequalities verified

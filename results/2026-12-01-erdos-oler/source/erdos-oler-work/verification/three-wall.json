@@ -1,0 +1,2696 @@
+{
+  "jobs": [
+    [
+      0,
+      "connected",
+      56,
+      56,
+      56,
+      56,
+      38,
+      2
+    ],
+    [
+      0,
+      "ordinary",
+      6306,
+      6306,
+      6145,
+      6145,
+      630,
+      6
+    ],
+    [
+      1,
+      "connected",
+      220,
+      220,
+      218,
+      218,
+      29,
+      2
+    ],
+    [
+      1,
+      "ordinary",
+      3788,
+      3788,
+      3721,
+      3721,
+      491,
+      6
+    ],
+    [
+      2,
+      "connected",
+      232,
+      232,
+      231,
+      231,
+      100,
+      10
+    ],
+    [
+      2,
+      "ordinary",
+      657035,
+      657035,
+      596068,
+      596068,
+      109000,
+      207
+    ],
+    [
+      2,
+      "triples",
+      32731,
+      32731,
+      31335,
+      31335,
+      31335,
+      185
+    ],
+    [
+      3,
+      "connected",
+      821,
+      821,
+      806,
+      806,
+      0,
+      0
+    ],
+    [
+      3,
+      "ordinary",
+      35972,
+      35972,
+      34401,
+      34401,
+      0,
+      0
+    ],
+    [
+      4,
+      "connected",
+      825,
+      825,
+      821,
+      821,
+      71,
+      3
+    ],
+    [
+      4,
+      "ordinary",
+      160260,
+      160260,
+      152473,
+      152473,
+      764,
+      3
+    ],
+    [
+      5,
+      "connected",
+      2426,
+      2426,
+      2366,
+      2366,
+      0,
+      0
+    ],
+    [
+      5,
+      "ordinary",
+      151209,
+      151209,
+      142902,
+      142902,
+      0,
+      0
+    ],
+    [
+      6,
+      "connected",
+      2577,
+      2577,
+      2517,
+      2517,
+      77,
+      4
+    ],
+    [
+      6,
+      "ordinary",
+      616316,
+      616316,
+      573634,
+      573634,
+      3139,
+      16
+    ],
+    [
+      7,
+      "connected",
+      6738,
+      6738,
+      6510,
+      6510,
+      0,
+      0
+    ],
+    [
+      7,
+      "ordinary",
+      683340,
+      683340,
+      634242,
+      634242,
+      0,
+      0
+    ],
+    [
+      8,
+      "connected",
+      3308,
+      3308,
+      3241,
+      3241,
+      0,
+      0
+    ],
+    [
+      8,
+      "ordinary",
+      1277697,
+      1277697,
+      1171224,
+      1171224,
+      0,
+      0
+    ],
+    [
+      9,
+      "connected",
+      13661,
+      13661,
+      12979,
+      12979,
+      0,
+      0
+    ],
+    [
+      9,
+      "ordinary",
+      1625245,
+      1625245,
+      1480167,
+      1480167,
+      0,
+      0
+    ],
+    [
+      10,
+      "connected",
+      8594,
+      8594,
+      8289,
+      8289,
+      0,
+      0
+    ],
+    [
+      10,
+      "ordinary",
+      3769324,
+      3769324,
+      3372157,
+      3372157,
+      0,
+      0
+    ],
+    [
+      11,
+      "connected",
+      7,
+      7,
+      7,
+      7,
+      7,
+      1
+    ],
+    [
+      12,
+      "connected",
+      15,
+      15,
+      15,
+      15,
+      13,
+      2
+    ],
+    [
+      12,
+      "order_two",
+      8602,
+      8602,
+      9423,
+      9423,
+      3864,
+      8
+    ],
+    [
+      13,
+      "connected",
+      13,
+      13,
+      13,
+      13,
+      0,
+      0
+    ],
+    [
+      13,
+      "ordinary",
+      22,
+      22,
+      22,
+      22,
+      0,
+      0
+    ],
+    [
+      14,
+      "connected",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      15,
+      "connected",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      16,
+      "connected",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      17,
+      "connected",
+      18515,
+      18515,
+      17843,
+      17843,
+      0,
+      0
+    ],
+    [
+      18,
+      "connected",
+      7479,
+      7479,
+      7282,
+      7282,
+      0,
+      0
+    ],
+    [
+      19,
+      "connected",
+      31285,
+      31285,
+      30307,
+      30307,
+      0,
+      0
+    ],
+    [
+      19,
+      "six",
+      130568,
+      130568,
+      123321,
+      123321,
+      0,
+      0
+    ],
+    [
+      20,
+      "connected",
+      18790,
+      18790,
+      17874,
+      17874,
+      0,
+      0
+    ],
+    [
+      20,
+      "six",
+      272303,
+      272303,
+      247911,
+      247911,
+      0,
+      0
+    ],
+    [
+      21,
+      "connected",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      22,
+      "connected",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "maps": 248,
+  "geometry": [
+    [
+      "angle",
+      36112166
+    ],
+    [
+      "angle",
+      11146166
+    ],
+    [
+      "angle",
+      28349006
+    ],
+    [
+      "area",
+      101868630
+    ],
+    [
+      "direct_area",
+      92908630
+    ],
+    [
+      "angle",
+      1867166
+    ],
+    [
+      "angle",
+      7680166
+    ],
+    [
+      "area",
+      116503418
+    ],
+    [
+      "direct_area",
+      106903418
+    ],
+    [
+      "angle",
+      61248404
+    ],
+    [
+      "angle",
+      7296952
+    ],
+    [
+      "angle",
+      17091892
+    ],
+    [
+      "angle",
+      37159892
+    ],
+    [
+      "angle",
+      11135166
+    ],
+    [
+      "angle",
+      30507952
+    ],
+    [
+      "angle",
+      10569166
+    ],
+    [
+      "angle",
+      36092166
+    ],
+    [
+      "angle",
+      36105286
+    ],
+    [
+      "angle",
+      24311166
+    ],
+    [
+      "angle",
+      15444012
+    ],
+    [
+      "angle",
+      29623740
+    ],
+    [
+      "area",
+      103656952
+    ],
+    [
+      "direct_area",
+      93736952
+    ],
+    [
+      "angle",
+      32269206
+    ],
+    [
+      "angle",
+      1830166
+    ],
+    [
+      "angle",
+      1857166
+    ],
+    [
+      "angle",
+      37165892
+    ],
+    [
+      "angle",
+      63164196
+    ],
+    [
+      "angle",
+      37390212
+    ],
+    [
+      "angle",
+      42276166
+    ],
+    [
+      "angle",
+      7081166
+    ],
+    [
+      "angle",
+      17282892
+    ],
+    [
+      "angle",
+      23929166
+    ],
+    [
+      "angle",
+      30527892
+    ],
+    [
+      "angle",
+      11147166
+    ],
+    [
+      "angle",
+      28904404
+    ],
+    [
+      "angle",
+      40159166
+    ],
+    [
+      "angle",
+      37164892
+    ],
+    [
+      "angle",
+      37129012
+    ],
+    [
+      "angle",
+      30517892
+    ],
+    [
+      "angle",
+      37157892
+    ],
+    [
+      "angle",
+      18028486
+    ],
+    [
+      "angle",
+      30240012
+    ],
+    [
+      "angle",
+      17988486
+    ],
+    [
+      "angle",
+      24221206
+    ],
+    [
+      "angle",
+      37173892
+    ],
+    [
+      "angle",
+      29597740
+    ],
+    [
+      "angle",
+      17244952
+    ],
+    [
+      "area",
+      103846591
+    ],
+    [
+      "direct_area",
+      93606591
+    ],
+    [
+      "angle",
+      40130166
+    ],
+    [
+      "angle",
+      1854166
+    ],
+    [
+      "angle",
+      1842166
+    ],
+    [
+      "angle",
+      17278892
+    ],
+    [
+      "angle",
+      59296590
+    ],
+    [
+      "angle",
+      64869398
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      36911940
+    ],
+    [
+      "angle",
+      33733892
+    ],
+    [
+      "angle",
+      30466952
+    ],
+    [
+      "angle",
+      24252166
+    ],
+    [
+      "angle",
+      37173892
+    ],
+    [
+      "angle",
+      37111892
+    ],
+    [
+      "angle",
+      37146892
+    ],
+    [
+      "angle",
+      11163166
+    ],
+    [
+      "angle",
+      37179892
+    ],
+    [
+      "angle",
+      29584660
+    ],
+    [
+      "angle",
+      40112206
+    ],
+    [
+      "angle",
+      37121892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      36932220
+    ],
+    [
+      "angle",
+      30540892
+    ],
+    [
+      "angle",
+      37156892
+    ],
+    [
+      "angle",
+      18002486
+    ],
+    [
+      "angle",
+      37157892
+    ],
+    [
+      "angle",
+      37154892
+    ],
+    [
+      "angle",
+      30337952
+    ],
+    [
+      "angle",
+      24274166
+    ],
+    [
+      "angle",
+      18017486
+    ],
+    [
+      "angle",
+      17282892
+    ],
+    [
+      "angle",
+      29585740
+    ],
+    [
+      "angle",
+      37168892
+    ],
+    [
+      "angle",
+      37176892
+    ],
+    [
+      "area",
+      103386484
+    ],
+    [
+      "direct_area",
+      93146484
+    ],
+    [
+      "angle",
+      40110166
+    ],
+    [
+      "angle",
+      1835166
+    ],
+    [
+      "angle",
+      1841166
+    ],
+    [
+      "angle",
+      17188012
+    ],
+    [
+      "angle",
+      64823870
+    ],
+    [
+      "angle",
+      64838070
+    ],
+    [
+      "angle",
+      37163892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37138952
+    ],
+    [
+      "angle",
+      30355892
+    ],
+    [
+      "angle",
+      30540892
+    ],
+    [
+      "angle",
+      24280206
+    ],
+    [
+      "angle",
+      11134166
+    ],
+    [
+      "angle",
+      37182892
+    ],
+    [
+      "angle",
+      40108166
+    ],
+    [
+      "angle",
+      29590740
+    ],
+    [
+      "angle",
+      36939220
+    ],
+    [
+      "angle",
+      37171892
+    ],
+    [
+      "angle",
+      37133892
+    ],
+    [
+      "angle",
+      37105952
+    ],
+    [
+      "angle",
+      37174892
+    ],
+    [
+      "angle",
+      37173892
+    ],
+    [
+      "angle",
+      37173892
+    ],
+    [
+      "angle",
+      37147892
+    ],
+    [
+      "angle",
+      37180892
+    ],
+    [
+      "angle",
+      30498952
+    ],
+    [
+      "angle",
+      37132892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37144892
+    ],
+    [
+      "angle",
+      37106892
+    ],
+    [
+      "angle",
+      17982486
+    ],
+    [
+      "angle",
+      29611380
+    ],
+    [
+      "angle",
+      37138952
+    ],
+    [
+      "angle",
+      36931220
+    ],
+    [
+      "angle",
+      30335952
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      24271166
+    ],
+    [
+      "angle",
+      17974486
+    ],
+    [
+      "angle",
+      37164892
+    ],
+    [
+      "angle",
+      37176892
+    ],
+    [
+      "area",
+      103386484
+    ],
+    [
+      "direct_area",
+      93146484
+    ],
+    [
+      "angle",
+      40130166
+    ],
+    [
+      "angle",
+      1835166
+    ],
+    [
+      "angle",
+      1841166
+    ],
+    [
+      "angle",
+      64834870
+    ],
+    [
+      "angle",
+      64860070
+    ],
+    [
+      "angle",
+      17247892
+    ],
+    [
+      "angle",
+      37177892
+    ],
+    [
+      "angle",
+      37173892
+    ],
+    [
+      "angle",
+      37157892
+    ],
+    [
+      "angle",
+      37162892
+    ],
+    [
+      "angle",
+      37134952
+    ],
+    [
+      "angle",
+      37158892
+    ],
+    [
+      "angle",
+      37116892
+    ],
+    [
+      "angle",
+      37145892
+    ],
+    [
+      "angle",
+      40108166
+    ],
+    [
+      "angle",
+      29590740
+    ],
+    [
+      "angle",
+      30327952
+    ],
+    [
+      "angle",
+      30486952
+    ],
+    [
+      "angle",
+      37136952
+    ],
+    [
+      "angle",
+      24292166
+    ],
+    [
+      "angle",
+      37164892
+    ],
+    [
+      "angle",
+      36934940
+    ],
+    [
+      "angle",
+      37107952
+    ],
+    [
+      "angle",
+      37107952
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37172892
+    ],
+    [
+      "angle",
+      37179892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37158892
+    ],
+    [
+      "angle",
+      37169892
+    ],
+    [
+      "angle",
+      37153892
+    ],
+    [
+      "angle",
+      30454952
+    ],
+    [
+      "angle",
+      37167892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37180892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      17982486
+    ],
+    [
+      "angle",
+      37151892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37179892
+    ],
+    [
+      "area",
+      103386484
+    ],
+    [
+      "direct_area",
+      93146484
+    ],
+    [
+      "angle",
+      64860070
+    ],
+    [
+      "angle",
+      64852070
+    ],
+    [
+      "angle",
+      17247892
+    ],
+    [
+      "angle",
+      30340892
+    ],
+    [
+      "angle",
+      17974486
+    ],
+    [
+      "angle",
+      24277206
+    ],
+    [
+      "angle",
+      37170892
+    ],
+    [
+      "angle",
+      36920220
+    ],
+    [
+      "angle",
+      37170892
+    ],
+    [
+      "angle",
+      37174892
+    ],
+    [
+      "angle",
+      37177892
+    ],
+    [
+      "angle",
+      37148892
+    ],
+    [
+      "angle",
+      37160892
+    ],
+    [
+      "angle",
+      37150892
+    ],
+    [
+      "angle",
+      37162892
+    ],
+    [
+      "angle",
+      37152892
+    ],
+    [
+      "angle",
+      37166892
+    ],
+    [
+      "angle",
+      37177892
+    ],
+    [
+      "angle",
+      37177892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37126892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37162892
+    ],
+    [
+      "angle",
+      24292166
+    ],
+    [
+      "angle",
+      37117952
+    ],
+    [
+      "angle",
+      37163892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37172892
+    ],
+    [
+      "angle",
+      36943220
+    ],
+    [
+      "angle",
+      37134892
+    ],
+    [
+      "angle",
+      37106892
+    ],
+    [
+      "angle",
+      37174892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37177892
+    ],
+    [
+      "angle",
+      37147892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "area",
+      103386484
+    ],
+    [
+      "direct_area",
+      93146484
+    ],
+    [
+      "angle",
+      37150892
+    ],
+    [
+      "angle",
+      37101012
+    ],
+    [
+      "angle",
+      37151892
+    ],
+    [
+      "angle",
+      37127952
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37174892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37167892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37174892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37166892
+    ],
+    [
+      "angle",
+      36920220
+    ],
+    [
+      "angle",
+      37170892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37136892
+    ],
+    [
+      "angle",
+      37168892
+    ],
+    [
+      "angle",
+      37175892
+    ],
+    [
+      "angle",
+      37110892
+    ],
+    [
+      "angle",
+      37155892
+    ],
+    [
+      "angle",
+      37144892
+    ],
+    [
+      "angle",
+      37141892
+    ],
+    [
+      "angle",
+      37174892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37104952
+    ],
+    [
+      "angle",
+      37172892
+    ],
+    [
+      "angle",
+      37170892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37175892
+    ],
+    [
+      "angle",
+      37172892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "angle",
+      37166892
+    ],
+    [
+      "angle",
+      37132892
+    ],
+    [
+      "angle",
+      37159892
+    ],
+    [
+      "angle",
+      37137892
+    ],
+    [
+      "angle",
+      37168892
+    ],
+    [
+      "angle",
+      37178892
+    ],
+    [
+      "vacancy",
+      "vacancy"
+    ],
+    [
+      "angle",
+      11152166
+    ],
+    [
+      "vacancy",
+      "vacancy"
+    ],
+    [
+      "vacancy",
+      "vacancy"
+    ],
+    [
+      "area",
+      106139686
+    ],
+    [
+      "direct_area",
+      97339686
+    ]
+  ],
+  "job_columns": [
+    "family",
+    "generation_mode",
+    "chart_words",
+    "words_after_optional_filter",
+    "half_edge_matchings",
+    "valid_stars",
+    "valid_charge_subsets",
+    "distinct_maps_in_job"
+  ],
+  "totals": {
+    "chart_words": 9546280,
+    "words_after_optional_filter": 9546280,
+    "half_edge_matchings": 8690521,
+    "valid_stars": 8690521,
+    "valid_charge_subsets": 149558,
+    "distinct_maps_in_job": 455,
+    "distinct_maps_across_jobs": 248
+  },
+  "map_results": [
+    {
+      "map_sha256": "be8cf733a5d0d254538da0e78ecd1ff6c2d9cb3280dd58c08deb7efe653a9002",
+      "kind": "angle",
+      "integer_margin": 36112166
+    },
+    {
+      "map_sha256": "c79ef55e839af42ba0bc3009d376bc04a18b62f0ff1d50e5bccf65cd29af8aae",
+      "kind": "angle",
+      "integer_margin": 11146166
+    },
+    {
+      "map_sha256": "2281e5ed709d8d041af0841e9e01369585252dd885e9ab9548df9fb0ea396b32",
+      "kind": "angle",
+      "integer_margin": 28349006
+    },
+    {
+      "map_sha256": "dffb70847fc7dc776bc15de2cd7050953e5f9427b9c1b69568a23b623b5c7883",
+      "kind": "area",
+      "area_lower_times_100000000": 101868630,
+      "direct_lower_times_100000000": 92908630
+    },
+    {
+      "map_sha256": "7e0b77d05c6997a8092865b79d9ba88827d5e7332b5053ff4c3d74e2568d6431",
+      "kind": "angle",
+      "integer_margin": 1867166
+    },
+    {
+      "map_sha256": "3516923743068121542d8f6d6176bdea6b3000cff4ae330804a9f9c0d0517bd2",
+      "kind": "angle",
+      "integer_margin": 7680166
+    },
+    {
+      "map_sha256": "3c0528c4abfb8fca4db334b73b3a1a64291b997f36db6e137c0aa5b8cf976859",
+      "kind": "area",
+      "area_lower_times_100000000": 116503418,
+      "direct_lower_times_100000000": 106903418
+    },
+    {
+      "map_sha256": "1441068cc1d2dc8f33fe4fd57ace605920a4ebf144fdf32adedfb37a131c9b78",
+      "kind": "angle",
+      "integer_margin": 61248404
+    },
+    {
+      "map_sha256": "67619537c9af7ac492b1af6bfa4a9e1ff39c46d5b78f08f68a0caf36014914f3",
+      "kind": "angle",
+      "integer_margin": 7296952
+    },
+    {
+      "map_sha256": "8e0a231854dd6f94db8c9d402acf70f3da98c8d4d3bf7a3daefe9ab165a45371",
+      "kind": "angle",
+      "integer_margin": 17091892
+    },
+    {
+      "map_sha256": "9a627a5001a533c4d99704809807aeb77194cd3dc16611db7f2308406a863c88",
+      "kind": "angle",
+      "integer_margin": 37159892
+    },
+    {
+      "map_sha256": "40bd323f32d6dea278b5f8d914292cd4ed98b2ace6a328f04c53878fba50405a",
+      "kind": "angle",
+      "integer_margin": 11135166
+    },
+    {
+      "map_sha256": "fa49e3297147cf06337f5b30142a4af313cfb103e5710728e4a6f8f48c759810",
+      "kind": "angle",
+      "integer_margin": 30507952
+    },
+    {
+      "map_sha256": "6dacbbba1631071a33520c72b16dca10f4c56d0af1556595c6a20fc45b6d0c46",
+      "kind": "angle",
+      "integer_margin": 10569166
+    },
+    {
+      "map_sha256": "f9b0757fd4acc4e70dab6e36216cc306a683a88c9013610e6a4c7729c83535f7",
+      "kind": "angle",
+      "integer_margin": 36092166
+    },
+    {
+      "map_sha256": "991a7a2b3da226050b63313fb404f09ca0fb86e8e523cb624d826e0e847f81f1",
+      "kind": "angle",
+      "integer_margin": 36105286
+    },
+    {
+      "map_sha256": "5ec135f37af8674e1f9dd24f4c59b51e0d0998e6772d0f44ff6983a60030358d",
+      "kind": "angle",
+      "integer_margin": 24311166
+    },
+    {
+      "map_sha256": "600a48f40cc3d0054b59b87707e75a5f54223cf04bc48eccb1dc4d8a768fe49f",
+      "kind": "angle",
+      "integer_margin": 15444012
+    },
+    {
+      "map_sha256": "76af70922866c696e32e8fa59b92b0b2f81efc6aff10f4c854918c9de9d8e1a8",
+      "kind": "angle",
+      "integer_margin": 29623740
+    },
+    {
+      "map_sha256": "822eecb12618c94d86f5118b41e191774b28d9c1b9bc2ec40a40d9e14a708e15",
+      "kind": "area",
+      "area_lower_times_100000000": 103656952,
+      "direct_lower_times_100000000": 93736952
+    },
+    {
+      "map_sha256": "8508c9cf72e13b2f2de0bdabf8dae401ecc4d1741824c6c9191e77b719f749fd",
+      "kind": "angle",
+      "integer_margin": 32269206
+    },
+    {
+      "map_sha256": "93028e5b5e7c37f5033970726c735f17a751495505753fc433712f66816547c6",
+      "kind": "angle",
+      "integer_margin": 1830166
+    },
+    {
+      "map_sha256": "63b47f5de514a311c4f188a294e000f89d0c1c803c8eaca774cff77a75cbfc2b",
+      "kind": "angle",
+      "integer_margin": 1857166
+    },
+    {
+      "map_sha256": "40eaf693b4ef578d59f3b72c1f337f07529546248cd1b5f8c356ceb0d069c428",
+      "kind": "angle",
+      "integer_margin": 37165892
+    },
+    {
+      "map_sha256": "c3eeb5d0087e9b6b6a9fbf9deaae97101b0ad0abec61c5a995ac202cc9ca79fd",
+      "kind": "angle",
+      "integer_margin": 63164196
+    },
+    {
+      "map_sha256": "5195ae4e8edb944cf8e4de89743d9e090981c1564ce9ddac750de1ead73b495b",
+      "kind": "angle",
+      "integer_margin": 37390212
+    },
+    {
+      "map_sha256": "318bb6d983486ec029dc1ef707b4118f33825ba05908153ac6cd5743835c6424",
+      "kind": "angle",
+      "integer_margin": 42276166
+    },
+    {
+      "map_sha256": "e9be29463aeef5d73019872edd54c712565bbcbef45c3f17f763b2638b24a6b6",
+      "kind": "angle",
+      "integer_margin": 7081166
+    },
+    {
+      "map_sha256": "1994c5ea0fc9861cfd33481741991bb7bfcd40cdf325bebc3b3a2d4629bff8a7",
+      "kind": "angle",
+      "integer_margin": 17282892
+    },
+    {
+      "map_sha256": "711c28bffa2430c2ca67d8f78385929955ef19fc4eae9ebd07dbda23eb2ad403",
+      "kind": "angle",
+      "integer_margin": 23929166
+    },
+    {
+      "map_sha256": "292c5494d241d34f184e5cbc7e1ef5d3087ee06ddbcbdc22df2f9f8b001519b9",
+      "kind": "angle",
+      "integer_margin": 30527892
+    },
+    {
+      "map_sha256": "9c87dd11b4e94a3fb64cb474f23cd1d2fe2c85220c133e566553f1e984bfffc5",
+      "kind": "angle",
+      "integer_margin": 11147166
+    },
+    {
+      "map_sha256": "040a8c131d745b0f8bd055189a5a5b74e2c542445b91b6453abc8ebbf0445f2d",
+      "kind": "angle",
+      "integer_margin": 28904404
+    },
+    {
+      "map_sha256": "dd55764249a37bf2a51937c977f4f84e042f8fb4d14077857cd74198b38bf186",
+      "kind": "angle",
+      "integer_margin": 40159166
+    },
+    {
+      "map_sha256": "c6cbdf271bcdd7199ac7c6255c7a504f127c3a9ee358a75d5cee33668f15eaeb",
+      "kind": "angle",
+      "integer_margin": 37164892
+    },
+    {
+      "map_sha256": "5ed8f2c9332dca4f6d441adcbcbeb27f4db4a179db0dc40afc5f0b7a076e9a9c",
+      "kind": "angle",
+      "integer_margin": 37129012
+    },
+    {
+      "map_sha256": "36ce32363a21cac82a7fa719406cf7cf49fef0b2ee721e9bff610e77dbba53e7",
+      "kind": "angle",
+      "integer_margin": 30517892
+    },
+    {
+      "map_sha256": "702172bf9785d0920babc8b014420f3b7e3ff664a4c06b467294ab488c9c3233",
+      "kind": "angle",
+      "integer_margin": 37157892
+    },
+    {
+      "map_sha256": "cfb529b02e09ee2d99f390cbb66d891f6aac72a97a53ef1473d92f3df000a6d1",
+      "kind": "angle",
+      "integer_margin": 18028486
+    },
+    {
+      "map_sha256": "d7b682063ab8f9f358c471bff57827dbe3e1a1ce7b02188dcd5ae9e9af61baee",
+      "kind": "angle",
+      "integer_margin": 30240012
+    },
+    {
+      "map_sha256": "34029e2455ba749eeb4a2df147186722e8e06810d6ddc2c19bda0e2de9e2a5d0",
+      "kind": "angle",
+      "integer_margin": 17988486
+    },
+    {
+      "map_sha256": "fe5428377d365d2564a49893842b8f89dbe76e15d7e4052e958a201d6e9ae89d",
+      "kind": "angle",
+      "integer_margin": 24221206
+    },
+    {
+      "map_sha256": "d3d88a5f5d55b4d95ec4e5935e188ba532e885f5a1c03d56e83e619d060b548b",
+      "kind": "angle",
+      "integer_margin": 37173892
+    },
+    {
+      "map_sha256": "4b2fb5c6fd46ebd87adeb243267f3c9e5f51c988c36367caa88ffc0802fb996a",
+      "kind": "angle",
+      "integer_margin": 29597740
+    },
+    {
+      "map_sha256": "329bc7729a54a21d4a13f4f896fa6bfb61420ad060a3c01386a414d4b46ffe9c",
+      "kind": "angle",
+      "integer_margin": 17244952
+    },
+    {
+      "map_sha256": "6ea6e763b9537588a30bfa7216c473b6f12655c9f739943242b217f09a88e711",
+      "kind": "area",
+      "area_lower_times_100000000": 103846591,
+      "direct_lower_times_100000000": 93606591
+    },
+    {
+      "map_sha256": "c4b93ce775994e84f2bca58fc8e7817a57fc15e24dbc38b15765a89766ac5a0e",
+      "kind": "angle",
+      "integer_margin": 40130166
+    },
+    {
+      "map_sha256": "cac0b2c99b1df6d9cc1b326e6756bb56c26ac5271cd2aaeae0497e981a0664e1",
+      "kind": "angle",
+      "integer_margin": 1854166
+    },
+    {
+      "map_sha256": "1b22d6a3638ca28e64aec8e5f2ac0f56ef6b814ca6afcaa790bf546c7cdfc390",
+      "kind": "angle",
+      "integer_margin": 1842166
+    },
+    {
+      "map_sha256": "e58e24b165b89328bb0c62695a5c72cd1191280caae727b3d32ed5b45a494d3f",
+      "kind": "angle",
+      "integer_margin": 17278892
+    },
+    {
+      "map_sha256": "1fa41cd0473e7fdc9d59c29b6ca575460231f4d3317c00aaaf1079b29c87fbff",
+      "kind": "angle",
+      "integer_margin": 59296590
+    },
+    {
+      "map_sha256": "36ff3dffcb54a47b3cad6100e49626ee3d15d6dea0835786bf84e45cafdc0b87",
+      "kind": "angle",
+      "integer_margin": 64869398
+    },
+    {
+      "map_sha256": "efc9d9e45c51bc21e5726ea2e17aad539ec87cef6d8fd78f37eccf660c093906",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "e9928035c659cc8e6ac24a32be6c3ff122b60c8f2f5ecbe4487d7eb61d536c70",
+      "kind": "angle",
+      "integer_margin": 36911940
+    },
+    {
+      "map_sha256": "ce534b77e21b38b0a7d96c8edbb4bcb6f6468f76e6e1b22641a88edc1b1fb02a",
+      "kind": "angle",
+      "integer_margin": 33733892
+    },
+    {
+      "map_sha256": "dc922bece16a05a44aabf867e85237fc546e7466a31422c5711a67d1dc486996",
+      "kind": "angle",
+      "integer_margin": 30466952
+    },
+    {
+      "map_sha256": "42f2bdc2a77e844c3fcacc81c39d6f181d79b155241508891a67db25999be4d5",
+      "kind": "angle",
+      "integer_margin": 24252166
+    },
+    {
+      "map_sha256": "e7e5a367e1f0c17386aca5f0b103442b590be7a8b6e45c6bcfdd380f9fff29b0",
+      "kind": "angle",
+      "integer_margin": 37173892
+    },
+    {
+      "map_sha256": "ff8cdc43db7310ce048aa36d9850c362860e7bb7c66d97519df4fe7e94fc4e75",
+      "kind": "angle",
+      "integer_margin": 37111892
+    },
+    {
+      "map_sha256": "b998aa58fadd41383a2f35d80d002c3cb0894b501535146cb811e1ef5ddae546",
+      "kind": "angle",
+      "integer_margin": 37146892
+    },
+    {
+      "map_sha256": "0c5452a1a7ebf260d5e8f40a53134a119c1aae25cb8a680a55778007e96547a0",
+      "kind": "angle",
+      "integer_margin": 11163166
+    },
+    {
+      "map_sha256": "41773f86ef9cdc547dec850f41e4d3e4b4df6aefca1ed3199fa57679951b23e3",
+      "kind": "angle",
+      "integer_margin": 37179892
+    },
+    {
+      "map_sha256": "22c6934f5254e9f3b14accbac168debee35aef75443c8ce177edfff5da047458",
+      "kind": "angle",
+      "integer_margin": 29584660
+    },
+    {
+      "map_sha256": "005aa9189c1f187c90c5d7aefb9d5fb4711c07485e435c2f985227cbcf0dc3b7",
+      "kind": "angle",
+      "integer_margin": 40112206
+    },
+    {
+      "map_sha256": "457a6656e185e7cbc15608a2668f2248f24c8598fb4f54fdbc99bf940376f1a8",
+      "kind": "angle",
+      "integer_margin": 37121892
+    },
+    {
+      "map_sha256": "5c1d1b65daec29af61d67aaee39cfa331992cc66063670cebd8887ae652089a1",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "7ec3518c66a26b9c7507a7f9ce10153179bb4fb8e1a8bb5ff922b865e51bc23c",
+      "kind": "angle",
+      "integer_margin": 36932220
+    },
+    {
+      "map_sha256": "211ed82d36fb641ff80adcc6dba77c51fb4a35bcb32610a0ce45ec65061dd075",
+      "kind": "angle",
+      "integer_margin": 30540892
+    },
+    {
+      "map_sha256": "a77d3daee5da65688901f82ae876acc3621db1a771543ac1740d612068a4c400",
+      "kind": "angle",
+      "integer_margin": 37156892
+    },
+    {
+      "map_sha256": "561041677a46b92058554d06c8a1aa26e2bcf82e791f73f31214101afcdce40e",
+      "kind": "angle",
+      "integer_margin": 18002486
+    },
+    {
+      "map_sha256": "d14a7945bcbc460c978b08641d62f2f7e13560f34683c2185436f51c4d0b2203",
+      "kind": "angle",
+      "integer_margin": 37157892
+    },
+    {
+      "map_sha256": "836c6aceaf55485d38ee770f58c883dd0b71a4bf531c9a998cc414f74cd48e14",
+      "kind": "angle",
+      "integer_margin": 37154892
+    },
+    {
+      "map_sha256": "02ac19a8d6e948b301fddf32a094b8c5947de4406d00c839e928502ce793b00d",
+      "kind": "angle",
+      "integer_margin": 30337952
+    },
+    {
+      "map_sha256": "f0ffe719b332e6ed04a76f963fb6ef354a69de0db61a1b21538b321076ea90ff",
+      "kind": "angle",
+      "integer_margin": 24274166
+    },
+    {
+      "map_sha256": "f034090f553e2ef972a5563d2f5d15bdf036ead0a464313e646c47b1f8d68d65",
+      "kind": "angle",
+      "integer_margin": 18017486
+    },
+    {
+      "map_sha256": "35694df84df1a05747dbb4b5df8fb6ed7f7d0062dcff6b7d3154a1b6134ceb50",
+      "kind": "angle",
+      "integer_margin": 17282892
+    },
+    {
+      "map_sha256": "995ca4a9687f540143dcd317d2ea100fc52fc9280c5ec37e8234fe278f87048d",
+      "kind": "angle",
+      "integer_margin": 29585740
+    },
+    {
+      "map_sha256": "69e0e8d5cd4011aaa99b4e5654d7647b315c62694ddd8b05b8b3897698f1460d",
+      "kind": "angle",
+      "integer_margin": 37168892
+    },
+    {
+      "map_sha256": "17e0591c14d6619f7711c11bdc90da31a75396b7e86138a342b7d7581c4353a3",
+      "kind": "angle",
+      "integer_margin": 37176892
+    },
+    {
+      "map_sha256": "39f1f0407c5fa3c3916368f803cf07eebeb430c6474047bc695e5ab9f175ff95",
+      "kind": "area",
+      "area_lower_times_100000000": 103386484,
+      "direct_lower_times_100000000": 93146484
+    },
+    {
+      "map_sha256": "b7443ea308487012946ff12ceb009a7a4d9ff2116d4a4bb68b0cc42f5e844f24",
+      "kind": "angle",
+      "integer_margin": 40110166
+    },
+    {
+      "map_sha256": "0b101fa741c95d4f9d6fd9508b7b7d318c24926a43002fd658ac7c6f9d013a4c",
+      "kind": "angle",
+      "integer_margin": 1835166
+    },
+    {
+      "map_sha256": "034f38af26b8fbdaa6f46e02e766e94f3a71a3efbd368bef5eff0bb6bef43f83",
+      "kind": "angle",
+      "integer_margin": 1841166
+    },
+    {
+      "map_sha256": "febd6e9a15e5440cab83d52fabfe8d351a4aca54a7303cde241f77da3a03ad81",
+      "kind": "angle",
+      "integer_margin": 17188012
+    },
+    {
+      "map_sha256": "e6ebd320d72ed4a51bdd45e0c1dafbd79ea604934aaece4c5014714e64e79985",
+      "kind": "angle",
+      "integer_margin": 64823870
+    },
+    {
+      "map_sha256": "bb3c0bc85c846466014e0aeff7125936a6d1e4616d5686487892375b840dd76d",
+      "kind": "angle",
+      "integer_margin": 64838070
+    },
+    {
+      "map_sha256": "bf255c859d16143fda5743dc2593600753d6c6b3dcdb3a7c88c65919c3713a27",
+      "kind": "angle",
+      "integer_margin": 37163892
+    },
+    {
+      "map_sha256": "c78353bb4e2f4e4671757795334de4f07e294bdf423e138e1b21cf94a6865c38",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "1caa22eb73e4a0bbdde2674f2c9e2b337271d88494d0301dbd2242414d4605a4",
+      "kind": "angle",
+      "integer_margin": 37138952
+    },
+    {
+      "map_sha256": "0f4ac9bae355f3e491ca062c487ce6492d4be2f9b3a0478d8cf11d7906e26e1a",
+      "kind": "angle",
+      "integer_margin": 30355892
+    },
+    {
+      "map_sha256": "0abfe55807d0c147f4e880de73d0b5919375fb68ed725bbc8c68551479d66aa7",
+      "kind": "angle",
+      "integer_margin": 30540892
+    },
+    {
+      "map_sha256": "7a314841fb036bc203a590cf9b5b1b1858f943a819818fb738e3804a37169b35",
+      "kind": "angle",
+      "integer_margin": 24280206
+    },
+    {
+      "map_sha256": "c2d4365b63ca6786ca02684d094b258a59f9a49a30f1b9146239606791048719",
+      "kind": "angle",
+      "integer_margin": 11134166
+    },
+    {
+      "map_sha256": "a87cf1fcab4fe6763db6e9b2ebd569681225e4b5e26ccaa7bfde9aef8abd8d98",
+      "kind": "angle",
+      "integer_margin": 37182892
+    },
+    {
+      "map_sha256": "d8c770d3d22ddc94e04eb6ba74942aa177d624c01fa63a495cbf2e1cd0506fac",
+      "kind": "angle",
+      "integer_margin": 40108166
+    },
+    {
+      "map_sha256": "15c5a07b02a7211ce8c266b243cb1b522e3445c2b207a38f3481d70442bd7ca5",
+      "kind": "angle",
+      "integer_margin": 29590740
+    },
+    {
+      "map_sha256": "3324a457875033fce88bc41cbb6b6490162bd3e47fa54c2abdeb936f95a695b1",
+      "kind": "angle",
+      "integer_margin": 36939220
+    },
+    {
+      "map_sha256": "3ed2a30dd698563b524eef30699d0a368d3db0daee2efef91be211d366a35d63",
+      "kind": "angle",
+      "integer_margin": 37171892
+    },
+    {
+      "map_sha256": "4a944664719443cd0cc21e38bd151cf809a4ea0544cf3c9915f3e8d062ebe4cf",
+      "kind": "angle",
+      "integer_margin": 37133892
+    },
+    {
+      "map_sha256": "a6b89c9354142763880c8b8d04122eeaa53938cf934784bcff195670aee05026",
+      "kind": "angle",
+      "integer_margin": 37105952
+    },
+    {
+      "map_sha256": "74f23992c01af1ab594a7a7a9e25e9c022a3adced148347d3096234f12e96622",
+      "kind": "angle",
+      "integer_margin": 37174892
+    },
+    {
+      "map_sha256": "a15fff1845609ecd4ba0d8ce72920776f5813eefde3f76cc8e136ba632002838",
+      "kind": "angle",
+      "integer_margin": 37173892
+    },
+    {
+      "map_sha256": "5192106cbaf9849e1794eb401d3ffcd066f26de2e5a286704ccca5eb56140242",
+      "kind": "angle",
+      "integer_margin": 37173892
+    },
+    {
+      "map_sha256": "0513baafb085200242e9149973cde3480d2d64ad9e53f4f2ef8ef545ed5d41c1",
+      "kind": "angle",
+      "integer_margin": 37147892
+    },
+    {
+      "map_sha256": "43368c275b1bfd29d74afe29ec9a040b90e54a6cfc990c788a35b40f4ca0aca5",
+      "kind": "angle",
+      "integer_margin": 37180892
+    },
+    {
+      "map_sha256": "de9b485dba55e33ce071af9bc507b20526f40a42e49b8aa0cfce57f914cd29f7",
+      "kind": "angle",
+      "integer_margin": 30498952
+    },
+    {
+      "map_sha256": "4b5d633f6e13baa5110e4d7c1b0af75538a5949a785d3ad7d74c58fb9153f1a7",
+      "kind": "angle",
+      "integer_margin": 37132892
+    },
+    {
+      "map_sha256": "6cd0e989aa97dd79a56f4e8e84be7f8cbc47512f4fabb615f75e2044d278ec1b",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "964eec591544b38426c421b35ae4fdf4a6512a495158d0c1117f4248a10d45f3",
+      "kind": "angle",
+      "integer_margin": 37144892
+    },
+    {
+      "map_sha256": "e02f45f805723e7072b937b127dec4b6a46989825cf218161a92ad5bbc6ab78a",
+      "kind": "angle",
+      "integer_margin": 37106892
+    },
+    {
+      "map_sha256": "9e6ec84f378435fb84702ce8a75ab2d000f87ba87fbdd97f0a7d8a0128ab0685",
+      "kind": "angle",
+      "integer_margin": 17982486
+    },
+    {
+      "map_sha256": "f25e3f1a875364fa8b44a38eb84e841a86f51876781b63786a395501f058c618",
+      "kind": "angle",
+      "integer_margin": 29611380
+    },
+    {
+      "map_sha256": "6fbe54534762a7d740ea5794298993bca53e3fe96293ac87a188ccabf50f4daa",
+      "kind": "angle",
+      "integer_margin": 37138952
+    },
+    {
+      "map_sha256": "f6ae342db0681edc5351e492121ba1650199ce03cff704f8d216b682447317cf",
+      "kind": "angle",
+      "integer_margin": 36931220
+    },
+    {
+      "map_sha256": "a7e61a2d53ba145ac96921330b330eab9abb4c05a39299df10841b33f5399e10",
+      "kind": "angle",
+      "integer_margin": 30335952
+    },
+    {
+      "map_sha256": "cad6371af08b88fdc2d7472ce73f184dc3836cdb3181902478a9b82a368d5fad",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "2d748f6356f8bf64b9c2021f2ad52ddd8bdb1783608353601d1b67ebc47965bc",
+      "kind": "angle",
+      "integer_margin": 24271166
+    },
+    {
+      "map_sha256": "766fcb3cfabf8e08e250472cbfbbd3e0a13970f9a6e659003f257f724c7d703f",
+      "kind": "angle",
+      "integer_margin": 17974486
+    },
+    {
+      "map_sha256": "1be72cb6fb41c878f009507cfd128db3755ef730a284655f234db040f793d526",
+      "kind": "angle",
+      "integer_margin": 37164892
+    },
+    {
+      "map_sha256": "dda7c66d686b8052b17f398ba4489414995997fbca1d886c0a1f078312b36ccd",
+      "kind": "angle",
+      "integer_margin": 37176892
+    },
+    {
+      "map_sha256": "ba07fe2543ce3e16bacc8d16392094f92ad7a70824607cf9d77382f0de87bb3d",
+      "kind": "area",
+      "area_lower_times_100000000": 103386484,
+      "direct_lower_times_100000000": 93146484
+    },
+    {
+      "map_sha256": "4c637a05ea1e057cd689cfc4a0445e09c131635319452ef9c949599920fdb928",
+      "kind": "angle",
+      "integer_margin": 40130166
+    },
+    {
+      "map_sha256": "4904c428d717bdfb9ca5a5fadfef510888d990d6aeb13d97645b8ad14d101989",
+      "kind": "angle",
+      "integer_margin": 1835166
+    },
+    {
+      "map_sha256": "2892e321adb0cfada512b6198da01b36fdfa63e65a6c5b7db4ca9f14b2d08446",
+      "kind": "angle",
+      "integer_margin": 1841166
+    },
+    {
+      "map_sha256": "ebe732d0959b48b498c3212e3797f701e16433ae57ae1ee30f5622b9ea1bd105",
+      "kind": "angle",
+      "integer_margin": 64834870
+    },
+    {
+      "map_sha256": "e4b564d62fe78af1567943b63f563032480f3afd69e4c729cd321c94b2afee21",
+      "kind": "angle",
+      "integer_margin": 64860070
+    },
+    {
+      "map_sha256": "2b7422c091d52a7cd30b59c9c9be99bd465d9e59c7378f9444bcee7f0d8d89ec",
+      "kind": "angle",
+      "integer_margin": 17247892
+    },
+    {
+      "map_sha256": "d63b2ea330aa547854a30f758aaf760fbd9289f423502a2e03f6a9fd30abd1f7",
+      "kind": "angle",
+      "integer_margin": 37177892
+    },
+    {
+      "map_sha256": "59bdf91f489e17516dfeb78b091e01e647352e5b7b3e70d392cd0d177d6ceef5",
+      "kind": "angle",
+      "integer_margin": 37173892
+    },
+    {
+      "map_sha256": "f02d16382dc031276e05ed12a55e3a8f4ab3c243453bce1156cdf7cb61818a73",
+      "kind": "angle",
+      "integer_margin": 37157892
+    },
+    {
+      "map_sha256": "6a99c8036783926ef0c075e7021b025ac32e2eee998c37a1706a8411883b3877",
+      "kind": "angle",
+      "integer_margin": 37162892
+    },
+    {
+      "map_sha256": "beba1364e8b61af30b80bf9b994c2aa96cbdeff0b70faad492437ff7c91509cf",
+      "kind": "angle",
+      "integer_margin": 37134952
+    },
+    {
+      "map_sha256": "56cd90dc428ba49854447a14693e1f11ab786b14735a33ae90e83bf8c2b9edf3",
+      "kind": "angle",
+      "integer_margin": 37158892
+    },
+    {
+      "map_sha256": "cd8d82d565e6cf37045a8b8d16a83981a5a06e56f659fedd2d3204d76674af0a",
+      "kind": "angle",
+      "integer_margin": 37116892
+    },
+    {
+      "map_sha256": "2079868bee4f412d45bb550644aa6be39b17663294428732b67aba9da7b55dee",
+      "kind": "angle",
+      "integer_margin": 37145892
+    },
+    {
+      "map_sha256": "d83e7a1e9aeb4b94e39ae86caa7ad0952ff1a810f0d72bde8f8c13b230661c66",
+      "kind": "angle",
+      "integer_margin": 40108166
+    },
+    {
+      "map_sha256": "50dd679fae6f5a5739896cd46f67b9733ca075ce1b67bb87fa1201d667ebe1bc",
+      "kind": "angle",
+      "integer_margin": 29590740
+    },
+    {
+      "map_sha256": "9b0fdd76528e7bdcc6ff1ad6ecee2db75e93cea39665033c09a7ee9811ca673c",
+      "kind": "angle",
+      "integer_margin": 30327952
+    },
+    {
+      "map_sha256": "4103eda8b6e01722710c9315a4e0f29e8ee127dfb916d57908aa41d00f24e47c",
+      "kind": "angle",
+      "integer_margin": 30486952
+    },
+    {
+      "map_sha256": "46142c2a41ef90b01703a31ebfdc9e661dd1824475956e3bd35cdab1b1db94ba",
+      "kind": "angle",
+      "integer_margin": 37136952
+    },
+    {
+      "map_sha256": "17f705ffc82c7db02f60f6d962c5e08d60a84451f2c5bdc66b7d84f6e95f0c36",
+      "kind": "angle",
+      "integer_margin": 24292166
+    },
+    {
+      "map_sha256": "9d68eb4034f2cffb87d7e388689bc3543df5f9e96d3793606b3e81d291ccc118",
+      "kind": "angle",
+      "integer_margin": 37164892
+    },
+    {
+      "map_sha256": "a5300a7f18f80c05a217f2140def008f33e39a24c0d599350efe8246ac85b5a8",
+      "kind": "angle",
+      "integer_margin": 36934940
+    },
+    {
+      "map_sha256": "3d657407e981c9989bb8f78856d31585723664cebe6015f2570ccfe0a46934c2",
+      "kind": "angle",
+      "integer_margin": 37107952
+    },
+    {
+      "map_sha256": "7b871d9a6fd3a3a3172de3812097b5f3da4a1a6bf8d876b4e31b9ba359a3e7d9",
+      "kind": "angle",
+      "integer_margin": 37107952
+    },
+    {
+      "map_sha256": "36f776d4a2b92cd6a7b6aa3d23d02b1f2326372f672514e584ec7685dcc68e15",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "2fd6a817b95e19559ec6cc60273cf9e7fe2e4091bf747a2c2d99d5df3cc886c0",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "b6a2a2ddf6e15334f7ed3c8879eb81acf1d11d077ed47e5e87e1aa54062be88a",
+      "kind": "angle",
+      "integer_margin": 37172892
+    },
+    {
+      "map_sha256": "04d40dc310a07d4dd3a3e9adfac1430b9d5d049db3635fa0bc60f994be58db4b",
+      "kind": "angle",
+      "integer_margin": 37179892
+    },
+    {
+      "map_sha256": "b90842774f6d4dc26c7199ce2236ad34258f7affe10f601c8ad1f04e97357215",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "471c148bc555e07fdc37dc167604e7d95b15c68d7abe6f9ec6868f65b164cd77",
+      "kind": "angle",
+      "integer_margin": 37158892
+    },
+    {
+      "map_sha256": "06b71966f7139f5a32c4de3f98fdc424b44abd5ab68b1e2221b106f4517d3fac",
+      "kind": "angle",
+      "integer_margin": 37169892
+    },
+    {
+      "map_sha256": "e0eefe2e784821228d824edb8250b64546f08690980011c556cb89a6b6fb262c",
+      "kind": "angle",
+      "integer_margin": 37153892
+    },
+    {
+      "map_sha256": "72810f18b69e003c5d9feb10b86812a5b3a986cd9b8be24ae6e77cfddda02b61",
+      "kind": "angle",
+      "integer_margin": 30454952
+    },
+    {
+      "map_sha256": "b1b7364f70abc38c52e7aefe2c0663babb6b837e6d7d7dce021d170f6a67ecb6",
+      "kind": "angle",
+      "integer_margin": 37167892
+    },
+    {
+      "map_sha256": "475ea2c1599cc0d9e30b3bb13fc994d96cc8a7dd333029067b212595389689a3",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "93763974723a127b12bfcf7c4db494825f65bf9aa6c5462df60ca51947678438",
+      "kind": "angle",
+      "integer_margin": 37180892
+    },
+    {
+      "map_sha256": "a985b4be6047063afff39ef1d352dd17f665cd29c34d09bf505627a23d77b4d5",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "836f8da4d803256f785edb5ea67ab48711ef63332bfdf527015cdc4da807786d",
+      "kind": "angle",
+      "integer_margin": 17982486
+    },
+    {
+      "map_sha256": "e173fec889b36bd85182ef9b4fe00907d9e89d27cb1193ac583aa9c6379d2f0a",
+      "kind": "angle",
+      "integer_margin": 37151892
+    },
+    {
+      "map_sha256": "4402268b26f67cccc848575ddd910aa35f93a5811149c0eb594861ebd4bee0c0",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "e66ab5bdda32d427f287569a7629892dfd6b5bf047eefc7c835ec662ed5d3478",
+      "kind": "angle",
+      "integer_margin": 37179892
+    },
+    {
+      "map_sha256": "9c4283691e065e2f2e88e94b5b73d75eb7b9ee3acbe3d462cb7ef22701083a6e",
+      "kind": "area",
+      "area_lower_times_100000000": 103386484,
+      "direct_lower_times_100000000": 93146484
+    },
+    {
+      "map_sha256": "028db73be66ec9f4c96507c26d44c87a0e2a8b4ecfc6c3cddd519fef1f73ec3e",
+      "kind": "angle",
+      "integer_margin": 64860070
+    },
+    {
+      "map_sha256": "8042fb902a1419dedeb2bf1e3e312e5a9e9336de491e67499d4b0738660c01db",
+      "kind": "angle",
+      "integer_margin": 64852070
+    },
+    {
+      "map_sha256": "e9a21bde1df7b45e016e650858b5d17d020672b84ca3e50bbf9a3c4cd931a89d",
+      "kind": "angle",
+      "integer_margin": 17247892
+    },
+    {
+      "map_sha256": "fe3ca561437f64ea64d08ed2b19c15f690b048718330d3035b7ac7dc743b1f2d",
+      "kind": "angle",
+      "integer_margin": 30340892
+    },
+    {
+      "map_sha256": "f9bae7cd81e85a1236d97c596d811dfca3568e40c403e27f2c55ffbd00104a68",
+      "kind": "angle",
+      "integer_margin": 17974486
+    },
+    {
+      "map_sha256": "15d53c72ea24e8b40d70ef6d60fadea83c01a950b7636419210dd12dc474fcda",
+      "kind": "angle",
+      "integer_margin": 24277206
+    },
+    {
+      "map_sha256": "6c4eaccc1618fdff92a9dfdeaee93b858f9917b057eda257cc9a132989e5724f",
+      "kind": "angle",
+      "integer_margin": 37170892
+    },
+    {
+      "map_sha256": "4295350e41be56a3b2fbeeff2e6c857bacb1fb8dfb8fe5719396d1b18d48cae2",
+      "kind": "angle",
+      "integer_margin": 36920220
+    },
+    {
+      "map_sha256": "81ecfbbba2063d76310aa708ba8270610a6c9f3f66a2ac2b5868c02fcdbadf24",
+      "kind": "angle",
+      "integer_margin": 37170892
+    },
+    {
+      "map_sha256": "80a735687eef9b0fd1b672871366784b780773ef8e8dd8e44d9d0d4f0eed6c69",
+      "kind": "angle",
+      "integer_margin": 37174892
+    },
+    {
+      "map_sha256": "5f466ca117a7cf107b249651f08b9e8ec23d3f2fed6cbaab872f15d84eb2a2f6",
+      "kind": "angle",
+      "integer_margin": 37177892
+    },
+    {
+      "map_sha256": "ee2a48d41fed8235b01f4ebee08c2c6408a088f1ded49d15de98c98367b73993",
+      "kind": "angle",
+      "integer_margin": 37148892
+    },
+    {
+      "map_sha256": "94599a97c75c2eed4e66a41e7df15012c2c331046cf597ae3954d417c772124c",
+      "kind": "angle",
+      "integer_margin": 37160892
+    },
+    {
+      "map_sha256": "72359bac465770b57d4ca0e606f858ef4f48390f29522aa36beebb710f15843d",
+      "kind": "angle",
+      "integer_margin": 37150892
+    },
+    {
+      "map_sha256": "08c897350ce202209263252482006c20d3d57b9dc705fcb0db0bf7c8d00216ec",
+      "kind": "angle",
+      "integer_margin": 37162892
+    },
+    {
+      "map_sha256": "733f0bfd0a535ff3b58f21615a8d699949978e07da403d83c7e8bc603ae2a160",
+      "kind": "angle",
+      "integer_margin": 37152892
+    },
+    {
+      "map_sha256": "413af6913ae34363810b47ee536b86a05054c1d1f766c6305ba01f1cba44a7cf",
+      "kind": "angle",
+      "integer_margin": 37166892
+    },
+    {
+      "map_sha256": "329fdb77e84f269e9f9c1e3ef7294e47c1f5474ac9ffb94e9cfa1ed51de2a3ea",
+      "kind": "angle",
+      "integer_margin": 37177892
+    },
+    {
+      "map_sha256": "b12ee41b279900f79637b8bb55d46386fca85d87f8d7bfd6d45dab72624a681f",
+      "kind": "angle",
+      "integer_margin": 37177892
+    },
+    {
+      "map_sha256": "3bb5a3f2c874ac910a255e84523f1e3f068c15b1861dd384d3a1e9fad7e4ad11",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "cd15210be2283e9861dea2745fdc7e8c67da7b9ebd7b6e840943c4faead8060c",
+      "kind": "angle",
+      "integer_margin": 37126892
+    },
+    {
+      "map_sha256": "3a68cae6f4dadd04c9b8cf97cd14e5a1399b508e631f7fdb3c83c383d4b8f347",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "cca24b3d9d2ca8828564b5122762e92ad3e096f1f8978ca7e4d8489021c41bd6",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "766cf85daf4b56bfa0e793bb383953db93a151b3cbb2c9327a82e8f6ef09f697",
+      "kind": "angle",
+      "integer_margin": 37162892
+    },
+    {
+      "map_sha256": "aa067926c5f8b83f8b47596495a11326c8c217a0cad6f9b8a08496346ca1a427",
+      "kind": "angle",
+      "integer_margin": 24292166
+    },
+    {
+      "map_sha256": "3985512b2ce50c89f8fe40eaf1764cb87470f47de554a92d0d372ccd89c2b513",
+      "kind": "angle",
+      "integer_margin": 37117952
+    },
+    {
+      "map_sha256": "6e7f890b36552eccc9793c686bda960dc467aebc884025f3140cd5682e2ebc6e",
+      "kind": "angle",
+      "integer_margin": 37163892
+    },
+    {
+      "map_sha256": "66343affa7fd8cd361c655ae1a4cefdd03d49162064314856f1fa6559d1ddee5",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "89299c8e5d1c25e0fb6dc726facf32a29b717f63d1fd3977ed80c0700ed0a97f",
+      "kind": "angle",
+      "integer_margin": 37172892
+    },
+    {
+      "map_sha256": "67c6851776007d62daf763f3cc54538af1155ac7466a9952bab29f24bd4e0401",
+      "kind": "angle",
+      "integer_margin": 36943220
+    },
+    {
+      "map_sha256": "13cad5230e4391141f333823738db621b88f5c4922a4ba73f5ece8125293b090",
+      "kind": "angle",
+      "integer_margin": 37134892
+    },
+    {
+      "map_sha256": "91f6734d6c4bf4ad6e7cf8768af0cb9455e212188dcd1b6ffc63c092e4d2dd96",
+      "kind": "angle",
+      "integer_margin": 37106892
+    },
+    {
+      "map_sha256": "232ee6dc81d53fe12c637b193c8feb1d1e0ce53b2ac55a47bdd252edc1d37924",
+      "kind": "angle",
+      "integer_margin": 37174892
+    },
+    {
+      "map_sha256": "2982f55619dd16e76270da54e07e102c18c9f04fb9d5c91ae31588cefee0c5df",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "50b41d69351d2c8981f656432bbb522bc88856c1f83e0a3e96003044bf5be4a1",
+      "kind": "angle",
+      "integer_margin": 37177892
+    },
+    {
+      "map_sha256": "ec6d2a53db8a04d314ab957d8e18f51c418e351cfc351acae386127ca017017c",
+      "kind": "angle",
+      "integer_margin": 37147892
+    },
+    {
+      "map_sha256": "9f609f0a52477deb4f5aaec304d92daae1b688417abb68671e686e4f8b0edd91",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "5443fd07ceec1e13494fc154ac9eaf9f00dcca7bb8548c37564001be9d89a785",
+      "kind": "area",
+      "area_lower_times_100000000": 103386484,
+      "direct_lower_times_100000000": 93146484
+    },
+    {
+      "map_sha256": "54ad4ecf4b704e825f2f24cb3555f022d67301ca6a4d255040ebe24f050c2cd2",
+      "kind": "angle",
+      "integer_margin": 37150892
+    },
+    {
+      "map_sha256": "4f70039d665275237a0c3e566e1d0ee99f5ac3732ad1e1253e2b565e41cf5e29",
+      "kind": "angle",
+      "integer_margin": 37101012
+    },
+    {
+      "map_sha256": "6c678a9c5c86b37d013a90fd22da23c03440b4b6453d0ba849eed3a5e87b41d0",
+      "kind": "angle",
+      "integer_margin": 37151892
+    },
+    {
+      "map_sha256": "93705345fc346ee9666dc24bb93d95fd90e5a215719c0a74fdc225291015dace",
+      "kind": "angle",
+      "integer_margin": 37127952
+    },
+    {
+      "map_sha256": "092478e16ebd59b01ce6ad1736717bd1718466faa31dd18af5122d5fdb102216",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "4c521a30789773e3215894cd3997a2a5f20e57eaf65572b40aa76edf86a47f5a",
+      "kind": "angle",
+      "integer_margin": 37174892
+    },
+    {
+      "map_sha256": "904d7386387f73ff874ee2e5438fbe868e1b0fd1433248bf562d52ec39b41fdf",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "5a7e89d111a0b7a1937b07535640cfea2bf15126e2d8bbe512d0402e1cf0a8ae",
+      "kind": "angle",
+      "integer_margin": 37167892
+    },
+    {
+      "map_sha256": "6845a36283c81a3f2992fd8ee3f768e3e5a06c68c1e8efefb426c8d4ff782096",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "6fc167cc67c1c765a59d0d8683afa0e9e8c636abe9971ff7e5d6f5b2d67d89d2",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "fd89e68a7a42a00377570f4a3e88a27fa9af45e774dd397406d8bc3e2b9028d9",
+      "kind": "angle",
+      "integer_margin": 37174892
+    },
+    {
+      "map_sha256": "02304e52a4209452fac9f30e2981f1c7d496a56bdcc363d449b11b1f9fc8c8bb",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "18c7f9726a5fa4f031f0a0f110f78c4694172647278dd2f9b56ff17a70db1c01",
+      "kind": "angle",
+      "integer_margin": 37166892
+    },
+    {
+      "map_sha256": "f64b432a0c288978da4af77fe21dc499e939575854704592994b89747f8c4806",
+      "kind": "angle",
+      "integer_margin": 36920220
+    },
+    {
+      "map_sha256": "3ded0344d28b9465a215a94faa78caf1f84d5e57d56279f03be58d22529ed731",
+      "kind": "angle",
+      "integer_margin": 37170892
+    },
+    {
+      "map_sha256": "4a249d29d41fab7e55f8a28a85d3ff6ea488cc2faadbc582a60a773f0e801e3f",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "bdc7df1d6f6b10e84f3a3d86779472dc28f206b6dc595f73802ca480caa0cf30",
+      "kind": "angle",
+      "integer_margin": 37136892
+    },
+    {
+      "map_sha256": "428767a253d6ad65cc794dc7b86b25608d47ea16974a4011a837a840de1b6931",
+      "kind": "angle",
+      "integer_margin": 37168892
+    },
+    {
+      "map_sha256": "03a79503b32b850b3201e78e98a9ba987d72120b02834ffb81dedfbca4e21783",
+      "kind": "angle",
+      "integer_margin": 37175892
+    },
+    {
+      "map_sha256": "47cf648f5a4841624ae456f6de22483ae770d8ca31a2c5b280ae717a47b1c514",
+      "kind": "angle",
+      "integer_margin": 37110892
+    },
+    {
+      "map_sha256": "369ab6d6f05eb841b91786ed5a068b6a6224bba99f5d77f40f2d6992901b64ac",
+      "kind": "angle",
+      "integer_margin": 37155892
+    },
+    {
+      "map_sha256": "da47300f50b81710a17df5514b300a6a13b1e16b2439f767f041e569fa7f9784",
+      "kind": "angle",
+      "integer_margin": 37144892
+    },
+    {
+      "map_sha256": "7eace806f2181d3486774105e2283bb9a380831dc2421df7898ab112ca18e752",
+      "kind": "angle",
+      "integer_margin": 37141892
+    },
+    {
+      "map_sha256": "bb4e538dffb90a4bee1373e55a94a379f382a7679ba8320e7a6853c629ceb532",
+      "kind": "angle",
+      "integer_margin": 37174892
+    },
+    {
+      "map_sha256": "f6f9d1ca6a4e1380deb71e4c8a56991d8770dbcda18da1c4d215f535970fe876",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "3df1b197cf777d31c711487ab8a645557be33ea73dee2c8ebe1d52519d8e7122",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "d897ab64530c35e6af1e942ecdf5a589593189526aaddeef1963859e273aaa2c",
+      "kind": "angle",
+      "integer_margin": 37104952
+    },
+    {
+      "map_sha256": "c4a1595423ac1e2ec8cceef5fc23d9a1efe0ca1616df38fe29432838e88ca1b1",
+      "kind": "angle",
+      "integer_margin": 37172892
+    },
+    {
+      "map_sha256": "d5e0df42f53385d0aaaeec2d565c9e0ed132243073b02663e0211230e381e4a1",
+      "kind": "angle",
+      "integer_margin": 37170892
+    },
+    {
+      "map_sha256": "140609b8995ca34c271854a92eb4f9d40b10c8be39df0903e67610a3e687719c",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "fb133f5bfdc56aaacdcf3015ff9617e77630b5b28f439e19dc4f13907502f52c",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "c012f1d804b50e14413677bcbbd2f23151b2f297550e42102e6fe94091e4145c",
+      "kind": "angle",
+      "integer_margin": 37175892
+    },
+    {
+      "map_sha256": "55e22c886093679c5a69efbfa576d362eaa92ad0a63a71409e559cf5c8e122a6",
+      "kind": "angle",
+      "integer_margin": 37172892
+    },
+    {
+      "map_sha256": "f5765e4d54eaa0fc5e51243aa1605239043e15fbb38901172188978dabc14992",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "43368c60b9a959e1bef4570d5b612aa8b242b26b6f912a72bc0130f9b86a86d0",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "09fcf8d0730a7de13eb8272e1a9d307fe789a05def0f60ca41ffbad3527598c8",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "210da97d7661dd0aaefa91ceab0839f06014bcfdf6743119b2d767a7eb9ab60c",
+      "kind": "angle",
+      "integer_margin": 37166892
+    },
+    {
+      "map_sha256": "1a11a6287a2c5a0f839f16bc392d33780704db2958283df39e87b72b47a1a397",
+      "kind": "angle",
+      "integer_margin": 37132892
+    },
+    {
+      "map_sha256": "3c0f8ea84a9dcea00c453b9b8da931a4d179ac4bb26e7cdec575d186a867dc9b",
+      "kind": "angle",
+      "integer_margin": 37159892
+    },
+    {
+      "map_sha256": "8f8f4ad75963ef65d1d67b5fb637ba34ff454548ce2977febd18ef72b0a77730",
+      "kind": "angle",
+      "integer_margin": 37137892
+    },
+    {
+      "map_sha256": "4f81a9f11734d33896cd2bbb307e8e0d7fc59d2e7e62e9848fa033cf8421fe44",
+      "kind": "angle",
+      "integer_margin": 37168892
+    },
+    {
+      "map_sha256": "1521aa6b299b2c071c16c997306702ba1fb06d2da62e57c047b4179766a2c27d",
+      "kind": "angle",
+      "integer_margin": 37178892
+    },
+    {
+      "map_sha256": "803358f125ac4bcd4d2ae4af962942413ce4a2e5dcc341131d097a08125bb522",
+      "kind": "vacancy"
+    },
+    {
+      "map_sha256": "f698bf09d31ff14aaef2959e479300e1038bb4c9255d0d930dc8c5865349673c",
+      "kind": "angle",
+      "integer_margin": 11152166
+    },
+    {
+      "map_sha256": "183d04f09f4ec08a4456f55cdbafdc0c672e43276086fe1e3bfe97cff8caa021",
+      "kind": "vacancy"
+    },
+    {
+      "map_sha256": "621009c1287562e139d3de9ec50f7a7312b798b19c5418d51ecbeb7f3e7f6101",
+      "kind": "vacancy"
+    },
+    {
+      "map_sha256": "c722089972b270401231b4bbd394799c868ece650bc9e137d748558efd5c5dfe",
+      "kind": "area",
+      "area_lower_times_100000000": 106139686,
+      "direct_lower_times_100000000": 97339686
+    }
+  ],
+  "secondary_angle_check": [
+    "236 integral angle contradictions, minimum margin 1830166",
+    "Verified oriented hexagon replacements: central, fan, zigzag"
+  ]
+}

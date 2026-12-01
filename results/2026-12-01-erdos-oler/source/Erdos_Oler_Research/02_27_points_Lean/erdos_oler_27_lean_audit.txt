@@ -1,0 +1,26 @@
+27点の定理の検証記録
+Lean 4.16.0
+mathlib4 a6276f4c6097675b1cf5ebd49b1146b735f38c02
+
+EO27.unconditional_packing_27 (p : Fin 27 → EO27.Plane)
+  (inside : ∀ (i : Fin 27), p i ∈ (convexHull ℝ) EO27.unitCorners) : ∃ i j, i ≠ j ∧ dist (p i) (p j) ≤ 1 / 6
+EO27.unconditional_optimum_27 : IsGreatest EO27.attainableSeparation (1 / 6)
+def EO27.EuclideanTarget : Prop :=
+∀ (f : Fin 27 → EO27.Plane), (∀ (i : Fin 27), f i ∈ EO27.ClosedTriangle) → ∃ i j, i ≠ j ∧ dist (f i) (f j) ≤ 1 / 6
+def EO27.unitCorners : Set EO27.Plane :=
+{!₂[0, 0], !₂[1, 0], !₂[1 / 2, √3 / 2]}
+def EO27.attainableSeparation : Set ℝ :=
+{d | ∃ p, (∀ (i : Fin 27), p i ∈ (convexHull ℝ) EO27.unitCorners) ∧ ∀ (i j : Fin 27), i ≠ j → d ≤ dist (p i) (p j)}
+'EO27.unconditional_euclidean_27' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'EO27.unconditional_packing_27' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'EO27.unconditional_optimum_27' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'EO27.euclidean_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EO27.Profiles.SAT.all_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'EO27.Profiles.actual_profile_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EO27.packing_27' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+EO27.packing_27 (oler : EO27.PublishedHexPacking) (p : Fin 27 → EO27.Plane)
+  (h : ∀ (i : Fin 27), p i ∈ (convexHull ℝ) EO27.unitCorners) : ∃ i j, i ≠ j ∧ dist (p i) (p j) ≤ 1 / 6
+
+Archive: erdos_oler_27_lean.zip
+Bytes: 167795347
+SHA-256: 30458cbb736ddb0d0b2112e0d7561ef878ac73e12a2b35d5965a95a0409b4a43

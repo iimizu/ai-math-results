@@ -1,0 +1,8 @@
+m=7 full=2 n=8 cases=3268760 pending=1663
+m=7 full=2 n=16 cases=1663 pending=11
+m=7 full=2 n=32 cases=11 pending=1
+m=7 full=2 n=64 cases=1 pending=0
+m=7 full=3 n=8 cases=4457400 pending=8695
+m=7 full=3 n=16 cases=8695 pending=57
+m=7 full=3 n=32 cases=57 pending=15
+m=7 full=3 n=64 cases=15 pending=0

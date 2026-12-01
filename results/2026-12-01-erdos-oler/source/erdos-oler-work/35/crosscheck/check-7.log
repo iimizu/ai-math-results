@@ -1,0 +1,5 @@
+k=7 subdivisions=8 covered=3268760 pending=1661
+k=7 subdivisions=16 covered=1661 pending=11
+k=7 subdivisions=32 covered=11 pending=1
+k=7 subdivisions=64 covered=1 pending=1
+k=7 subdivisions=128 covered=1 pending=0

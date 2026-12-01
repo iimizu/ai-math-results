@@ -11,6 +11,7 @@ An archive of mathematical results produced by AI-assisted experiments initiated
 | [Gold-grabbing game: a counterexample to Seacrest & Seacrest](results/2026-11-27-grabbing-gold/) | 2026-11-27 | 12 min 23 sec | Independent Python check passed; supplied Lean 4.19.0 build, axiom audit and kernel replay logs report success. |
 | [Staircase graph: S(7,11), conjecture 2.15](results/2026-11-27-staircase-s7-11/) | 2026-11-27 | 11 min 03 sec | 13-pebble upper bound rechecked; supplied Python lower-bound checks report success. Upper-bound Lean compilation previously reported; integrated exact-value Lean file remains an uncompiled draft. |
 | [Friedman 640-tile counterexample](results/2026-11-28-friedman-640/) | Unconfirmed | Unrecorded | All 640 tiles independently checked from coordinates. Supplied Lean 4.19.0 compilation log. Prior publication unconfirmed. |
+| [Erdős–Oler triangle packing, all-orders proof candidate](results/2026-12-01-erdos-oler/) | Unconfirmed (manuscript dated 2026-12-01) | Unrecorded | Preprint. All 39 three-wall jobs and 248 local maps reproduced. Geometric reduction awaits independent review. |
 
 The response times are reported by the experimenter and refer to the original ChatGPT answers, not to the subsequent formalization or independent verification. The exact AI model and total token usage are not established by the material supplied here. The discovery date is an experiment record, not a GitHub publication timestamp.
 
@@ -67,6 +68,10 @@ Original reference: E. Győri, G. Y. Katona, L. F. Papp, C. Tompkins, *The Optim
 ## 3. Friedman’s triomino and tetromino conjecture
 
 A connected arrangement of 640 tiles refutes the proposed nonexistence of a mixed collection under the four-times-area rule. An independent coordinate check covered all 2,384 cells. The original archive includes a successful Lean 4.19.0 compilation log. The independent audit checked the statement and coordinates without recompiling Lean. Prior publication is unconfirmed. [Verification and reproduction | 日本語解説・独立検算](results/2026-11-28-friedman-640/)
+
+## 4. Erdős–Oler triangle packing conjecture
+
+一般の段数で、三角格子から1点を除いても正三角形の一辺は縮められないという予想を扱う査読前原稿です。三辺を扱う列挙では39組すべてで計算を再現し、局所分割248種類を照合しました。任意の配置からこの分類への帰着を含め、証明全体の独立検証は未完了です。[日本語の解説・原稿・検算コード](results/2026-12-01-erdos-oler/)
 
 ## Public releases | 公開記録
 

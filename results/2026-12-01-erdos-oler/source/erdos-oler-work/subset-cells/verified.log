@@ -1,0 +1,5 @@
+m=9 n=21 depth=4 cases=5   verified_sha256=21ffeab429cfcc9462feed2007e9812e76e7c8560af385b94c2970bcfb1e717e
+m=9 n=22 depth=6 cases=70  verified_sha256=321d4088eb7dbc3b12afc32e8fcbc7f520d59d17047c9a57f4176938a6b9bed3
+m=9 n=23 depth=6 cases=193 verified_sha256=615403382e4d671fe9e0528b1c991975a3905c60f89a62e04ae86016fdce432a
+m=9 n=24 depth=7 cases=414 verified_sha256=906809b4522f9bee6b4db466b2bd44acf089bf3faafdbe272ee2f7914d67272d
+m=10 n=24 depth=7 cases=27 verified_sha256=c192faf738758c942645ad45f007113e3d293f2799fda6979ad9317e3c31b9bf

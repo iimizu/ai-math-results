@@ -1,0 +1,1429 @@
+[check_0_audit.log]
+family 0, audit 1, sector assignments 337500, boundary words 2669, matchings 24800, continuous boundary 3190, outside sheet 923, degrees 923, signed constraints 923, short side separated 0
+
+[check_1_audit.log]
+family 1, audit 1, sector assignments 1929687, boundary words 8452, matchings 104690, continuous boundary 13126, outside sheet 2980, degrees 2980, signed constraints 0, short side separated 0
+
+[check_2_audit.log]
+family 2, audit 1, sector assignments 7848750, boundary words 35142, matchings 368972, continuous boundary 45327, outside sheet 9408, degrees 9408, signed constraints 3207, short side separated 3207
+
+[check_3_audit.log]
+family 3, audit 1, sector assignments 11887515, boundary words 27364, matchings 295592, continuous boundary 35957, outside sheet 9102, degrees 9102, signed constraints 0, short side separated 0
+
+[check_4_audit.log]
+family 4, audit 1, sector assignments 7157550, boundary words 30393, matchings 267376, continuous boundary 36945, outside sheet 12797, degrees 12797, signed constraints 0, short side separated 0
+
+[check_central_hexagon_.log]
+mask 0 excluded 1 boxes 759051
+mask 1 excluded 1 boxes 220505
+mask 2 excluded 1 boxes 221795
+mask 4 excluded 1 boxes 333769
+mask 8 excluded 1 boxes 636205
+mask 16 excluded 1 boxes 727931
+mask 32 excluded 1 boxes 438647
+mask 5 excluded 1 boxes 149709
+mask 17 excluded 1 boxes 225475
+mask 20 excluded 1 boxes 422825
+mask 10 excluded 1 boxes 199431
+mask 34 excluded 1 boxes 199061
+mask 40 excluded 1 boxes 523421
+
+[check_closed_stars_.log]
+69264 states, 3026649 triangle transitions
+certificate 1 verified, minimum potential -363860
+certificate 2 verified, minimum potential -260352
+certificate 3 verified, minimum potential -26216
+central face, degree 7, repeated-path minimum 11731854, repetitions 8
+omitted sector 2, open minimum 995809
+omitted sector 3, open minimum 967002
+omitted sector 4, open minimum 967002
+omitted sector 5, open minimum 995809
+central face, degree 8, repeated-path minimum 13778390, repetitions 8
+
+[check_fan_wall_contacts_near_main.log]
+fan wall 2 main 0/1 excluded, shapes 1724441 outer 781 eval 438504
+fan wall 18 main 0/1 excluded, shapes 1724441 outer 677 eval 395881
+fan wall 162 main 0/1 excluded, shapes 1724441 outer 625 eval 361905
+fan wall 20 main 0/1 excluded, shapes 1724441 outer 483 eval 230474
+fan wall 164 main 0/1 excluded, shapes 1724441 outer 593 eval 320954
+fan wall 180 main 0/1 excluded, shapes 1724441 outer 495 eval 260466
+fan wall 6 main 0/1 excluded, shapes 1724441 outer 625 eval 358890
+fan wall 54 main 0/1 excluded, shapes 1724441 outer 677 eval 398674
+fan wall 486 main 0/1 excluded, shapes 1724441 outer 781 eval 441063
+fan wall 60 main 0/1 excluded, shapes 1724441 outer 495 eval 260599
+fan wall 492 main 0/1 excluded, shapes 1724441 outer 593 eval 321623
+fan wall 540 main 0/1 excluded, shapes 1724441 outer 483 eval 233354
+
+[check_fan_wall_contacts_near_short.log]
+fan wall 2 short 0/32 excluded, shapes 1222260 outer 289 eval 90500
+fan wall 2 short 1/32 excluded, shapes 1221222 outer 383 eval 140255
+fan wall 2 short 2/32 excluded, shapes 1219660 outer 399 eval 152218
+fan wall 2 short 3/32 excluded, shapes 1217452 outer 417 eval 161546
+fan wall 2 short 4/32 excluded, shapes 1214474 outer 433 eval 174658
+fan wall 2 short 5/32 excluded, shapes 1210982 outer 487 eval 193883
+fan wall 2 short 6/32 excluded, shapes 1206738 outer 533 eval 219952
+fan wall 2 short 7/32 excluded, shapes 1201558 outer 627 eval 285633
+fan wall 2 short 8/32 excluded, shapes 1242812 outer 669 eval 320138
+fan wall 2 short 9/32 excluded, shapes 1361250 outer 665 eval 334775
+fan wall 2 short 10/32 excluded, shapes 1491654 outer 767 eval 433676
+fan wall 2 short 11/32 excluded, shapes 1575140 outer 853 eval 518575
+fan wall 2 short 12/32 excluded, shapes 1447594 outer 1051 eval 734555
+fan wall 2 short 13/32 excluded, shapes 1321428 outer 1613 eval 1286562
+fan wall 2 short 14/32 excluded, shapes 1206048 outer 2879 eval 3152098
+fan wall 2 short 30/64 excluded, shapes 4608402 outer 1571 eval 2660077
+fan wall 2 short 31/64 excluded, shapes 4618818 outer 1945 eval 3762256
+fan wall 2 short 32/64 excluded, shapes 4628710 outer 2239 eval 4975958
+fan wall 2 short 33/64 excluded, shapes 4637516 outer 2347 eval 5562384
+fan wall 2 short 34/64 excluded, shapes 4645624 outer 2277 eval 5283679
+fan wall 2 short 35/64 excluded, shapes 4652596 outer 2241 eval 5059903
+fan wall 2 short 36/64 excluded, shapes 4658970 outer 2191 eval 4778359
+fan wall 2 short 37/64 excluded, shapes 4664504 outer 2003 eval 4264231
+fan wall 2 short 19/32 excluded, shapes 1227314 outer 5207 eval 7910924
+fan wall 2 short 20/32 excluded, shapes 1229018 outer 3469 eval 4204643
+fan wall 2 short 21/32 excluded, shapes 1229998 outer 2849 eval 3254747
+fan wall 2 short 22/32 excluded, shapes 1230362 outer 2703 eval 3065337
+fan wall 2 short 23/32 excluded, shapes 1230428 outer 2399 eval 2733444
+fan wall 2 short 24/32 excluded, shapes 1230430 outer 1675 eval 1776492
+fan wall 2 short 25/32 excluded, shapes 1077058 outer 561 eval 385524
+fan wall 2 short 26/32 excluded, shapes 904584 outer 219 eval 126497
+fan wall 2 short 27/32 excluded, shapes 717406 outer 201 eval 101260
+fan wall 2 short 28/32 excluded, shapes 513678 outer 181 eval 89624
+fan wall 2 short 29/32 excluded, shapes 313796 outer 185 eval 86201
+fan wall 2 short 30/32 excluded, shapes 140358 outer 171 eval 86772
+fan wall 2 short 31/32 excluded, shapes 36904 outer 147 eval 65750
+fan wall 18 short 0/32 excluded, shapes 1222260 outer 221 eval 55914
+fan wall 18 short 1/32 excluded, shapes 1221222 outer 289 eval 86147
+fan wall 18 short 2/32 excluded, shapes 1219660 outer 303 eval 95899
+fan wall 18 short 3/32 excluded, shapes 1217452 outer 309 eval 99262
+fan wall 18 short 4/32 excluded, shapes 1214474 outer 311 eval 100855
+fan wall 18 short 5/32 excluded, shapes 1210982 outer 371 eval 118664
+fan wall 18 short 6/32 excluded, shapes 1206738 outer 385 eval 125480
+fan wall 18 short 7/32 excluded, shapes 1201558 outer 397 eval 130292
+fan wall 18 short 8/32 excluded, shapes 1242812 outer 401 eval 137835
+fan wall 18 short 9/32 excluded, shapes 1361250 outer 417 eval 150712
+fan wall 18 short 10/32 excluded, shapes 1491654 outer 435 eval 161778
+fan wall 18 short 11/32 excluded, shapes 1575140 outer 441 eval 167076
+fan wall 18 short 12/32 excluded, shapes 1447594 outer 465 eval 177085
+fan wall 18 short 13/32 excluded, shapes 1321428 outer 561 eval 226762
+fan wall 18 short 14/32 excluded, shapes 1206048 outer 653 eval 286331
+fan wall 18 short 15/32 excluded, shapes 1211852 outer 785 eval 370186
+fan wall 18 short 16/32 excluded, shapes 1217086 outer 835 eval 406467
+fan wall 18 short 17/32 excluded, shapes 1221302 outer 975 eval 542585
+fan wall 18 short 18/32 excluded, shapes 1224756 outer 1089 eval 662990
+fan wall 18 short 19/32 excluded, shapes 1227314 outer 1201 eval 814612
+fan wall 18 short 20/32 excluded, shapes 1229018 outer 1673 eval 1289102
+fan wall 18 short 21/32 excluded, shapes 1229998 outer 1987 eval 1727599
+fan wall 18 short 22/32 excluded, shapes 1230362 outer 2571 eval 2681844
+fan wall 18 short 23/32 excluded, shapes 1230428 outer 2293 eval 2485272
+fan wall 18 short 24/32 excluded, shapes 1230430 outer 1785 eval 1894900
+fan wall 18 short 25/32 excluded, shapes 1077058 outer 1267 eval 1285902
+fan wall 18 short 26/32 excluded, shapes 904584 outer 883 eval 830407
+fan wall 18 short 27/32 excluded, shapes 717406 outer 893 eval 771485
+fan wall 18 short 28/32 excluded, shapes 513678 outer 637 eval 533597
+fan wall 18 short 29/32 excluded, shapes 313796 outer 521 eval 375560
+fan wall 18 short 30/32 excluded, shapes 140358 outer 391 eval 288673
+fan wall 18 short 31/32 excluded, shapes 36904 outer 281 eval 185498
+fan wall 162 short 0/32 excluded, shapes 1222260 outer 553 eval 235474
+fan wall 162 short 1/32 excluded, shapes 1221222 outer 685 eval 315517
+fan wall 162 short 2/32 excluded, shapes 1219660 outer 691 eval 317952
+fan wall 162 short 3/32 excluded, shapes 1217452 outer 727 eval 353165
+fan wall 162 short 4/32 excluded, shapes 1214474 outer 723 eval 358299
+fan wall 162 short 5/32 excluded, shapes 1210982 outer 749 eval 354130
+fan wall 162 short 6/32 excluded, shapes 1206738 outer 853 eval 429067
+fan wall 162 short 7/32 excluded, shapes 1201558 outer 991 eval 536664
+fan wall 162 short 8/32 excluded, shapes 1242812 outer 1023 eval 566873
+fan wall 162 short 9/32 excluded, shapes 1361250 outer 1017 eval 576419
+fan wall 162 short 10/32 excluded, shapes 1491654 outer 1211 eval 791435
+fan wall 162 short 11/32 excluded, shapes 1575140 outer 1363 eval 971834
+fan wall 162 short 12/32 excluded, shapes 1447594 outer 1659 eval 1349354
+fan wall 162 short 13/32 excluded, shapes 1321428 outer 2905 eval 2745138
+fan wall 162 short 14/32 excluded, shapes 1206048 outer 5415 eval 6682763
+fan wall 162 short 30/64 excluded, shapes 4608402 outer 2593 eval 5068416
+fan wall 162 short 31/64 excluded, shapes 4618818 outer 3329 eval 7620791
+fan wall 162 short 32/64 excluded, shapes 4628710 outer 5271 eval 15344380
+fan wall 162 short 33/64 excluded, shapes 4637516 outer 8317 eval 28926988
+fan wall 162 short 34/64 excluded, shapes 4645624 outer 7505 eval 26084400
+fan wall 162 short 35/64 excluded, shapes 4652596 outer 6619 eval 22509599
+fan wall 162 short 36/64 excluded, shapes 4658970 outer 5861 eval 19529181
+fan wall 162 short 37/64 excluded, shapes 4664504 outer 5525 eval 17723353
+fan wall 162 short 38/64 excluded, shapes 4669074 outer 5155 eval 15942352
+fan wall 162 short 39/64 excluded, shapes 4672772 outer 4895 eval 15055680
+fan wall 162 short 20/32 excluded, shapes 1229018 outer 24015 eval 56462272
+fan wall 162 short 21/32 excluded, shapes 1229998 outer 18031 eval 40946985
+fan wall 162 short 22/32 excluded, shapes 1230362 outer 12677 eval 26785955
+fan wall 162 short 23/32 excluded, shapes 1230428 outer 7973 eval 15054556
+fan wall 162 short 24/32 excluded, shapes 1230430 outer 4617 eval 7631005
+fan wall 162 short 25/32 excluded, shapes 1077058 outer 2895 eval 4459881
+fan wall 162 short 26/32 excluded, shapes 904584 outer 1981 eval 2971940
+fan wall 162 short 27/32 excluded, shapes 717406 outer 1555 eval 2080325
+fan wall 162 short 28/32 excluded, shapes 513678 outer 943 eval 1116774
+fan wall 162 short 29/32 excluded, shapes 313796 outer 671 eval 636329
+fan wall 162 short 30/32 excluded, shapes 140358 outer 461 eval 451716
+fan wall 162 short 31/32 excluded, shapes 36904 outer 307 eval 239322
+fan wall 20 short 0/32 excluded, shapes 1222260 outer 163 eval 33669
+fan wall 20 short 1/32 excluded, shapes 1221222 outer 213 eval 55873
+fan wall 20 short 2/32 excluded, shapes 1219660 outer 229 eval 64593
+fan wall 20 short 3/32 excluded, shapes 1217452 outer 233 eval 68736
+fan wall 20 short 4/32 excluded, shapes 1214474 outer 235 eval 68908
+fan wall 20 short 5/32 excluded, shapes 1210982 outer 279 eval 81537
+fan wall 20 short 6/32 excluded, shapes 1206738 outer 289 eval 82574
+fan wall 20 short 7/32 excluded, shapes 1201558 outer 301 eval 80368
+fan wall 20 short 8/32 excluded, shapes 1242812 outer 307 eval 85366
+fan wall 20 short 9/32 excluded, shapes 1361250 outer 309 eval 89609
+fan wall 20 short 10/32 excluded, shapes 1491654 outer 329 eval 100978
+fan wall 20 short 11/32 excluded, shapes 1575140 outer 331 eval 103374
+fan wall 20 short 12/32 excluded, shapes 1447594 outer 325 eval 98351
+fan wall 20 short 13/32 excluded, shapes 1321428 outer 399 eval 126240
+fan wall 20 short 14/32 excluded, shapes 1206048 outer 455 eval 156124
+fan wall 20 short 15/32 excluded, shapes 1211852 outer 517 eval 183955
+fan wall 20 short 16/32 excluded, shapes 1217086 outer 537 eval 197286
+fan wall 20 short 17/32 excluded, shapes 1221302 outer 637 eval 278718
+fan wall 20 short 18/32 excluded, shapes 1224756 outer 731 eval 376479
+fan wall 20 short 19/32 excluded, shapes 1227314 outer 777 eval 454357
+fan wall 20 short 20/32 excluded, shapes 1229018 outer 865 eval 529277
+fan wall 20 short 21/32 excluded, shapes 1229998 outer 847 eval 528239
+fan wall 20 short 22/32 excluded, shapes 1230362 outer 829 eval 512174
+fan wall 20 short 23/32 excluded, shapes 1230428 outer 769 eval 474172
+fan wall 20 short 24/32 excluded, shapes 1230430 outer 621 eval 360734
+fan wall 20 short 25/32 excluded, shapes 1077058 outer 431 eval 218080
+fan wall 20 short 26/32 excluded, shapes 904584 outer 209 eval 98263
+fan wall 20 short 27/32 excluded, shapes 717406 outer 199 eval 86434
+fan wall 20 short 28/32 excluded, shapes 513678 outer 179 eval 82237
+fan wall 20 short 29/32 excluded, shapes 313796 outer 185 eval 79199
+fan wall 20 short 30/32 excluded, shapes 140358 outer 175 eval 82898
+fan wall 20 short 31/32 excluded, shapes 36904 outer 157 eval 69670
+fan wall 164 short 0/32 excluded, shapes 1222260 outer 293 eval 92357
+fan wall 164 short 1/32 excluded, shapes 1221222 outer 391 eval 142326
+fan wall 164 short 2/32 excluded, shapes 1219660 outer 417 eval 159775
+fan wall 164 short 3/32 excluded, shapes 1217452 outer 425 eval 167703
+fan wall 164 short 4/32 excluded, shapes 1214474 outer 443 eval 182855
+fan wall 164 short 5/32 excluded, shapes 1210982 outer 505 eval 205384
+fan wall 164 short 6/32 excluded, shapes 1206738 outer 561 eval 236361
+fan wall 164 short 7/32 excluded, shapes 1201558 outer 667 eval 308525
+fan wall 164 short 8/32 excluded, shapes 1242812 outer 723 eval 356615
+fan wall 164 short 9/32 excluded, shapes 1361250 outer 735 eval 377844
+fan wall 164 short 10/32 excluded, shapes 1491654 outer 865 eval 509579
+fan wall 164 short 11/32 excluded, shapes 1575140 outer 981 eval 618621
+fan wall 164 short 12/32 excluded, shapes 1447594 outer 1187 eval 863337
+fan wall 164 short 13/32 excluded, shapes 1321428 outer 1857 eval 1544028
+fan wall 164 short 14/32 excluded, shapes 1206048 outer 3201 eval 3686442
+fan wall 164 short 30/64 excluded, shapes 4608402 outer 1689 eval 2983361
+fan wall 164 short 31/64 excluded, shapes 4618818 outer 2093 eval 4230006
+fan wall 164 short 32/64 excluded, shapes 4628710 outer 2543 eval 5920755
+fan wall 164 short 33/64 excluded, shapes 4637516 outer 2617 eval 6512853
+fan wall 164 short 34/64 excluded, shapes 4645624 outer 2457 eval 5924183
+fan wall 164 short 35/64 excluded, shapes 4652596 outer 2355 eval 5467165
+fan wall 164 short 36/64 excluded, shapes 4658970 outer 2161 eval 4804665
+fan wall 164 short 37/64 excluded, shapes 4664504 outer 1897 eval 4099807
+fan wall 164 short 19/32 excluded, shapes 1227314 outer 4975 eval 7597591
+fan wall 164 short 20/32 excluded, shapes 1229018 outer 3157 eval 3904974
+fan wall 164 short 21/32 excluded, shapes 1229998 outer 2607 eval 3028773
+fan wall 164 short 22/32 excluded, shapes 1230362 outer 2487 eval 2840599
+fan wall 164 short 23/32 excluded, shapes 1230428 outer 2223 eval 2550346
+fan wall 164 short 24/32 excluded, shapes 1230430 outer 1617 eval 1703768
+fan wall 164 short 25/32 excluded, shapes 1077058 outer 551 eval 374411
+fan wall 164 short 26/32 excluded, shapes 904584 outer 225 eval 129003
+fan wall 164 short 27/32 excluded, shapes 717406 outer 217 eval 108553
+fan wall 164 short 28/32 excluded, shapes 513678 outer 201 eval 104038
+fan wall 164 short 29/32 excluded, shapes 313796 outer 201 eval 94340
+fan wall 164 short 30/32 excluded, shapes 140358 outer 173 eval 92805
+fan wall 164 short 31/32 excluded, shapes 36904 outer 157 eval 70241
+fan wall 180 short 0/32 excluded, shapes 1222260 outer 209 eval 51075
+fan wall 180 short 1/32 excluded, shapes 1221222 outer 267 eval 76584
+fan wall 180 short 2/32 excluded, shapes 1219660 outer 283 eval 86250
+fan wall 180 short 3/32 excluded, shapes 1217452 outer 289 eval 89363
+fan wall 180 short 4/32 excluded, shapes 1214474 outer 293 eval 91436
+fan wall 180 short 5/32 excluded, shapes 1210982 outer 353 eval 109886
+fan wall 180 short 6/32 excluded, shapes 1206738 outer 369 eval 115977
+fan wall 180 short 7/32 excluded, shapes 1201558 outer 389 eval 120876
+fan wall 180 short 8/32 excluded, shapes 1242812 outer 399 eval 130158
+fan wall 180 short 9/32 excluded, shapes 1361250 outer 407 eval 138115
+fan wall 180 short 10/32 excluded, shapes 1491654 outer 419 eval 147559
+fan wall 180 short 11/32 excluded, shapes 1575140 outer 431 eval 156264
+fan wall 180 short 12/32 excluded, shapes 1447594 outer 447 eval 163883
+fan wall 180 short 13/32 excluded, shapes 1321428 outer 559 eval 219241
+fan wall 180 short 14/32 excluded, shapes 1206048 outer 679 eval 296814
+fan wall 180 short 15/32 excluded, shapes 1211852 outer 817 eval 385710
+fan wall 180 short 16/32 excluded, shapes 1217086 outer 849 eval 421890
+fan wall 180 short 17/32 excluded, shapes 1221302 outer 1011 eval 567633
+fan wall 180 short 18/32 excluded, shapes 1224756 outer 1151 eval 722330
+fan wall 180 short 19/32 excluded, shapes 1227314 outer 1223 eval 855691
+fan wall 180 short 20/32 excluded, shapes 1229018 outer 1527 eval 1189996
+fan wall 180 short 21/32 excluded, shapes 1229998 outer 1891 eval 1676133
+fan wall 180 short 22/32 excluded, shapes 1230362 outer 2239 eval 2283796
+fan wall 180 short 23/32 excluded, shapes 1230428 outer 2071 eval 2231627
+fan wall 180 short 24/32 excluded, shapes 1230430 outer 1709 eval 1781905
+fan wall 180 short 25/32 excluded, shapes 1077058 outer 1239 eval 1235713
+fan wall 180 short 26/32 excluded, shapes 904584 outer 893 eval 830144
+fan wall 180 short 27/32 excluded, shapes 717406 outer 899 eval 762989
+fan wall 180 short 28/32 excluded, shapes 513678 outer 661 eval 534414
+fan wall 180 short 29/32 excluded, shapes 313796 outer 531 eval 371692
+fan wall 180 short 30/32 excluded, shapes 140358 outer 405 eval 295232
+fan wall 180 short 31/32 excluded, shapes 36904 outer 295 eval 192641
+fan wall 6 short 0/32 excluded, shapes 1222260 outer 329 eval 105809
+fan wall 6 short 1/32 excluded, shapes 1221222 outer 403 eval 144293
+fan wall 6 short 2/32 excluded, shapes 1219660 outer 417 eval 153793
+fan wall 6 short 3/32 excluded, shapes 1217452 outer 431 eval 163683
+fan wall 6 short 4/32 excluded, shapes 1214474 outer 425 eval 162689
+fan wall 6 short 5/32 excluded, shapes 1210982 outer 475 eval 178678
+fan wall 6 short 6/32 excluded, shapes 1206738 outer 561 eval 230430
+fan wall 6 short 7/32 excluded, shapes 1201558 outer 621 eval 265345
+fan wall 6 short 8/32 excluded, shapes 1242812 outer 633 eval 276157
+fan wall 6 short 9/32 excluded, shapes 1361250 outer 639 eval 282406
+fan wall 6 short 10/32 excluded, shapes 1491654 outer 729 eval 361133
+fan wall 6 short 11/32 excluded, shapes 1575140 outer 751 eval 380441
+fan wall 6 short 12/32 excluded, shapes 1447594 outer 777 eval 400902
+fan wall 6 short 13/32 excluded, shapes 1321428 outer 1155 eval 663972
+fan wall 6 short 14/32 excluded, shapes 1206048 outer 1495 eval 908430
+fan wall 6 short 15/32 excluded, shapes 1211852 outer 1713 eval 1177950
+fan wall 6 short 16/32 excluded, shapes 1217086 outer 1787 eval 1293148
+fan wall 6 short 17/32 excluded, shapes 1221302 outer 2413 eval 2009596
+fan wall 6 short 18/32 excluded, shapes 1224756 outer 2881 eval 2667422
+fan wall 6 short 19/32 excluded, shapes 1227314 outer 3211 eval 3392443
+fan wall 6 short 20/32 excluded, shapes 1229018 outer 4111 eval 4598527
+fan wall 6 short 21/32 excluded, shapes 1229998 outer 4421 eval 5349478
+fan wall 6 short 22/32 excluded, shapes 1230362 outer 3593 eval 4296863
+fan wall 6 short 23/32 excluded, shapes 1230428 outer 2585 eval 2886719
+fan wall 6 short 24/32 excluded, shapes 1230430 outer 1917 eval 2015979
+fan wall 6 short 25/32 excluded, shapes 1077058 outer 1431 eval 1413970
+fan wall 6 short 26/32 excluded, shapes 904584 outer 1067 eval 1012131
+fan wall 6 short 27/32 excluded, shapes 717406 outer 973 eval 845838
+fan wall 6 short 28/32 excluded, shapes 513678 outer 711 eval 594614
+fan wall 6 short 29/32 excluded, shapes 313796 outer 571 eval 422334
+fan wall 6 short 30/32 excluded, shapes 140358 outer 425 eval 322556
+fan wall 6 short 31/32 excluded, shapes 36904 outer 289 eval 198245
+fan wall 54 short 0/32 excluded, shapes 1222260 outer 393 eval 142564
+fan wall 54 short 1/32 excluded, shapes 1221222 outer 521 eval 208006
+fan wall 54 short 2/32 excluded, shapes 1219660 outer 547 eval 227145
+fan wall 54 short 3/32 excluded, shapes 1217452 outer 585 eval 258480
+fan wall 54 short 4/32 excluded, shapes 1214474 outer 605 eval 276013
+fan wall 54 short 5/32 excluded, shapes 1210982 outer 645 eval 292504
+fan wall 54 short 6/32 excluded, shapes 1206738 outer 763 eval 374430
+fan wall 54 short 7/32 excluded, shapes 1201558 outer 853 eval 433007
+fan wall 54 short 8/32 excluded, shapes 1242812 outer 867 eval 453505
+fan wall 54 short 9/32 excluded, shapes 1361250 outer 893 eval 476045
+fan wall 54 short 10/32 excluded, shapes 1491654 outer 1033 eval 620879
+fan wall 54 short 11/32 excluded, shapes 1575140 outer 1069 eval 659720
+fan wall 54 short 12/32 excluded, shapes 1447594 outer 1247 eval 837599
+fan wall 54 short 13/32 excluded, shapes 1321428 outer 1913 eval 1435574
+fan wall 54 short 14/32 excluded, shapes 1206048 outer 2631 eval 2224889
+fan wall 54 short 15/32 excluded, shapes 1211852 outer 4987 eval 5730322
+fan wall 54 short 32/64 excluded, shapes 4628710 outer 2619 eval 4679518
+fan wall 54 short 33/64 excluded, shapes 4637516 outer 2887 eval 5548431
+fan wall 54 short 34/64 excluded, shapes 4645624 outer 3587 eval 7096934
+fan wall 54 short 35/64 excluded, shapes 4652596 outer 3775 eval 7719148
+fan wall 54 short 36/64 excluded, shapes 4658970 outer 3783 eval 7939079
+fan wall 54 short 37/64 excluded, shapes 4664504 outer 4103 eval 8885031
+fan wall 54 short 19/32 excluded, shapes 1227314 outer 15985 eval 28480143
+fan wall 54 short 20/32 excluded, shapes 1229018 outer 17617 eval 30677607
+fan wall 54 short 21/32 excluded, shapes 1229998 outer 19369 eval 34811840
+fan wall 54 short 22/32 excluded, shapes 1230362 outer 24049 eval 47060503
+fan wall 54 short 23/32 excluded, shapes 1230428 outer 17425 eval 34339377
+fan wall 54 short 24/32 excluded, shapes 1230430 outer 6567 eval 11184021
+fan wall 54 short 25/32 excluded, shapes 1077058 outer 3287 eval 5138632
+fan wall 54 short 26/32 excluded, shapes 904584 outer 2011 eval 2998004
+fan wall 54 short 27/32 excluded, shapes 717406 outer 1503 eval 2000871
+fan wall 54 short 28/32 excluded, shapes 513678 outer 937 eval 1137172
+fan wall 54 short 29/32 excluded, shapes 313796 outer 663 eval 650730
+fan wall 54 short 30/32 excluded, shapes 140358 outer 453 eval 454778
+fan wall 54 short 31/32 excluded, shapes 36904 outer 311 eval 243065
+fan wall 486 short 0/32 excluded, shapes 1222260 outer 489 eval 172841
+fan wall 486 short 1/32 excluded, shapes 1221222 outer 651 eval 248621
+fan wall 486 short 2/32 excluded, shapes 1219660 outer 723 eval 290676
+fan wall 486 short 3/32 excluded, shapes 1217452 outer 879 eval 408711
+fan wall 486 short 4/32 excluded, shapes 1214474 outer 907 eval 446682
+fan wall 486 short 5/32 excluded, shapes 1210982 outer 989 eval 502819
+fan wall 486 short 6/32 excluded, shapes 1206738 outer 1153 eval 615167
+fan wall 486 short 7/32 excluded, shapes 1201558 outer 1397 eval 778826
+fan wall 486 short 8/32 excluded, shapes 1242812 outer 1481 eval 852383
+fan wall 486 short 9/32 excluded, shapes 1361250 outer 1545 eval 959633
+fan wall 486 short 10/32 excluded, shapes 1491654 outer 2037 eval 1375925
+fan wall 486 short 11/32 excluded, shapes 1575140 outer 2403 eval 1778879
+fan wall 486 short 12/32 excluded, shapes 1447594 outer 3597 eval 3046521
+fan wall 486 short 13/32 excluded, shapes 1321428 outer 6731 eval 6763239
+fan wall 486 short 28/64 excluded, shapes 4585160 outer 2653 eval 3952283
+fan wall 486 short 29/64 excluded, shapes 4596766 outer 2957 eval 4770697
+fan wall 486 short 30/64 excluded, shapes 4608402 outer 3517 eval 6239086
+fan wall 486 short 31/64 excluded, shapes 4618818 outer 4521 eval 8910779
+fan wall 486 short 32/64 excluded, shapes 4628710 outer 7101 eval 17464638
+fan wall 486 short 33/64 excluded, shapes 4637516 outer 9049 eval 27723534
+fan wall 486 short 34/64 excluded, shapes 4645624 outer 7061 eval 21729860
+fan wall 486 short 35/64 excluded, shapes 4652596 outer 5555 eval 16726838
+fan wall 486 short 36/64 excluded, shapes 4658970 outer 4589 eval 13402256
+fan wall 486 short 37/64 excluded, shapes 4664504 outer 3893 eval 11094689
+fan wall 486 short 38/64 excluded, shapes 4669074 outer 3295 eval 8897730
+fan wall 486 short 39/64 excluded, shapes 4672772 outer 2793 eval 7093040
+fan wall 486 short 20/32 excluded, shapes 1229018 outer 8217 eval 12871398
+fan wall 486 short 21/32 excluded, shapes 1229998 outer 5609 eval 7356940
+fan wall 486 short 22/32 excluded, shapes 1230362 outer 4789 eval 5662733
+fan wall 486 short 23/32 excluded, shapes 1230428 outer 3995 eval 4445181
+fan wall 486 short 24/32 excluded, shapes 1230430 outer 2471 eval 2537019
+fan wall 486 short 25/32 excluded, shapes 1077058 outer 1427 eval 1377399
+fan wall 486 short 26/32 excluded, shapes 904584 outer 853 eval 796258
+fan wall 486 short 27/32 excluded, shapes 717406 outer 629 eval 515828
+fan wall 486 short 28/32 excluded, shapes 513678 outer 433 eval 336299
+fan wall 486 short 29/32 excluded, shapes 313796 outer 343 eval 224300
+fan wall 486 short 30/32 excluded, shapes 140358 outer 265 eval 188064
+fan wall 486 short 31/32 excluded, shapes 36904 outer 205 eval 120530
+fan wall 60 short 0/32 excluded, shapes 1222260 outer 289 eval 91903
+fan wall 60 short 1/32 excluded, shapes 1221222 outer 375 eval 130744
+fan wall 60 short 2/32 excluded, shapes 1219660 outer 389 eval 139418
+fan wall 60 short 3/32 excluded, shapes 1217452 outer 409 eval 155956
+fan wall 60 short 4/32 excluded, shapes 1214474 outer 413 eval 158760
+fan wall 60 short 5/32 excluded, shapes 1210982 outer 463 eval 178345
+fan wall 60 short 6/32 excluded, shapes 1206738 outer 563 eval 241618
+fan wall 60 short 7/32 excluded, shapes 1201558 outer 643 eval 287127
+fan wall 60 short 8/32 excluded, shapes 1242812 outer 667 eval 301713
+fan wall 60 short 9/32 excluded, shapes 1361250 outer 685 eval 314282
+fan wall 60 short 10/32 excluded, shapes 1491654 outer 795 eval 416400
+fan wall 60 short 11/32 excluded, shapes 1575140 outer 831 eval 445647
+fan wall 60 short 12/32 excluded, shapes 1447594 outer 861 eval 477510
+fan wall 60 short 13/32 excluded, shapes 1321428 outer 1299 eval 796239
+fan wall 60 short 14/32 excluded, shapes 1206048 outer 1603 eval 1029347
+fan wall 60 short 15/32 excluded, shapes 1211852 outer 1959 eval 1411634
+fan wall 60 short 16/32 excluded, shapes 1217086 outer 1997 eval 1540439
+fan wall 60 short 17/32 excluded, shapes 1221302 outer 2677 eval 2325227
+fan wall 60 short 18/32 excluded, shapes 1224756 outer 3167 eval 3109685
+fan wall 60 short 19/32 excluded, shapes 1227314 outer 3661 eval 4131114
+fan wall 60 short 20/32 excluded, shapes 1229018 outer 4301 eval 5002320
+fan wall 60 short 21/32 excluded, shapes 1229998 outer 3809 eval 4420701
+fan wall 60 short 22/32 excluded, shapes 1230362 outer 3013 eval 3427712
+fan wall 60 short 23/32 excluded, shapes 1230428 outer 2217 eval 2356195
+fan wall 60 short 24/32 excluded, shapes 1230430 outer 1799 eval 1813157
+fan wall 60 short 25/32 excluded, shapes 1077058 outer 1385 eval 1333604
+fan wall 60 short 26/32 excluded, shapes 904584 outer 1035 eval 966237
+fan wall 60 short 27/32 excluded, shapes 717406 outer 965 eval 847792
+fan wall 60 short 28/32 excluded, shapes 513678 outer 743 eval 640696
+fan wall 60 short 29/32 excluded, shapes 313796 outer 599 eval 450586
+fan wall 60 short 30/32 excluded, shapes 140358 outer 461 eval 346460
+fan wall 60 short 31/32 excluded, shapes 36904 outer 329 eval 225632
+fan wall 492 short 0/32 excluded, shapes 1222260 outer 319 eval 96064
+fan wall 492 short 1/32 excluded, shapes 1221222 outer 397 eval 133714
+fan wall 492 short 2/32 excluded, shapes 1219660 outer 419 eval 145886
+fan wall 492 short 3/32 excluded, shapes 1217452 outer 447 eval 165758
+fan wall 492 short 4/32 excluded, shapes 1214474 outer 441 eval 166195
+fan wall 492 short 5/32 excluded, shapes 1210982 outer 497 eval 186502
+fan wall 492 short 6/32 excluded, shapes 1206738 outer 649 eval 276270
+fan wall 492 short 7/32 excluded, shapes 1201558 outer 737 eval 327856
+fan wall 492 short 8/32 excluded, shapes 1242812 outer 749 eval 339379
+fan wall 492 short 9/32 excluded, shapes 1361250 outer 751 eval 346528
+fan wall 492 short 10/32 excluded, shapes 1491654 outer 883 eval 470577
+fan wall 492 short 11/32 excluded, shapes 1575140 outer 911 eval 502694
+fan wall 492 short 12/32 excluded, shapes 1447594 outer 931 eval 524198
+fan wall 492 short 13/32 excluded, shapes 1321428 outer 1305 eval 786584
+fan wall 492 short 14/32 excluded, shapes 1206048 outer 1535 eval 958468
+fan wall 492 short 15/32 excluded, shapes 1211852 outer 1733 eval 1199241
+fan wall 492 short 16/32 excluded, shapes 1217086 outer 1719 eval 1228872
+fan wall 492 short 17/32 excluded, shapes 1221302 outer 1879 eval 1436247
+fan wall 492 short 18/32 excluded, shapes 1224756 outer 1869 eval 1481204
+fan wall 492 short 19/32 excluded, shapes 1227314 outer 1763 eval 1428083
+fan wall 492 short 20/32 excluded, shapes 1229018 outer 1659 eval 1340724
+fan wall 492 short 21/32 excluded, shapes 1229998 outer 1621 eval 1325511
+fan wall 492 short 22/32 excluded, shapes 1230362 outer 1475 eval 1207266
+fan wall 492 short 23/32 excluded, shapes 1230428 outer 1239 eval 1000694
+fan wall 492 short 24/32 excluded, shapes 1230430 outer 983 eval 732140
+fan wall 492 short 25/32 excluded, shapes 1077058 outer 769 eval 538663
+fan wall 492 short 26/32 excluded, shapes 904584 outer 581 eval 386154
+fan wall 492 short 27/32 excluded, shapes 717406 outer 477 eval 295085
+fan wall 492 short 28/32 excluded, shapes 513678 outer 369 eval 222141
+fan wall 492 short 29/32 excluded, shapes 313796 outer 319 eval 176079
+fan wall 492 short 30/32 excluded, shapes 140358 outer 263 eval 158093
+fan wall 492 short 31/32 excluded, shapes 36904 outer 211 eval 116886
+fan wall 540 short 0/32 excluded, shapes 1222260 outer 347 eval 110945
+fan wall 540 short 1/32 excluded, shapes 1221222 outer 477 eval 167794
+fan wall 540 short 2/32 excluded, shapes 1219660 outer 517 eval 188259
+fan wall 540 short 3/32 excluded, shapes 1217452 outer 617 eval 259734
+fan wall 540 short 4/32 excluded, shapes 1214474 outer 693 eval 307437
+fan wall 540 short 5/32 excluded, shapes 1210982 outer 751 eval 334513
+fan wall 540 short 6/32 excluded, shapes 1206738 outer 967 eval 477536
+fan wall 540 short 7/32 excluded, shapes 1201558 outer 1139 eval 589143
+fan wall 540 short 8/32 excluded, shapes 1242812 outer 1215 eval 650868
+fan wall 540 short 9/32 excluded, shapes 1361250 outer 1289 eval 710725
+fan wall 540 short 10/32 excluded, shapes 1491654 outer 1619 eval 982156
+fan wall 540 short 11/32 excluded, shapes 1575140 outer 1699 eval 1089769
+fan wall 540 short 12/32 excluded, shapes 1447594 outer 2013 eval 1386693
+fan wall 540 short 13/32 excluded, shapes 1321428 outer 2943 eval 2161211
+fan wall 540 short 14/32 excluded, shapes 1206048 outer 4049 eval 3304608
+fan wall 540 short 15/32 excluded, shapes 1211852 outer 7387 eval 7702260
+fan wall 540 short 32/64 excluded, shapes 4628710 outer 3283 eval 5257130
+fan wall 540 short 33/64 excluded, shapes 4637516 outer 3545 eval 6041960
+fan wall 540 short 34/64 excluded, shapes 4645624 outer 3937 eval 6912347
+fan wall 540 short 35/64 excluded, shapes 4652596 outer 3883 eval 6929385
+fan wall 540 short 36/64 excluded, shapes 4658970 outer 3859 eval 6902486
+fan wall 540 short 37/64 excluded, shapes 4664504 outer 3697 eval 6662171
+fan wall 540 short 19/32 excluded, shapes 1227314 outer 12653 eval 18110074
+fan wall 540 short 20/32 excluded, shapes 1229018 outer 13427 eval 18805322
+fan wall 540 short 21/32 excluded, shapes 1229998 outer 18619 eval 26605240
+fan wall 540 short 22/32 excluded, shapes 1230362 outer 21135 eval 32641136
+fan wall 540 short 23/32 excluded, shapes 1230428 outer 13339 eval 21052813
+fan wall 540 short 24/32 excluded, shapes 1230430 outer 4507 eval 5834571
+fan wall 540 short 25/32 excluded, shapes 1077058 outer 1973 eval 2170802
+fan wall 540 short 26/32 excluded, shapes 904584 outer 991 eval 975832
+fan wall 540 short 27/32 excluded, shapes 717406 outer 699 eval 600108
+fan wall 540 short 28/32 excluded, shapes 513678 outer 463 eval 366809
+fan wall 540 short 29/32 excluded, shapes 313796 outer 373 eval 242908
+fan wall 540 short 30/32 excluded, shapes 140358 outer 273 eval 198794
+fan wall 540 short 31/32 excluded, shapes 36904 outer 215 eval 127795
+
+[check_fan_wall_contacts_wall_main.log]
+fan wall 18 main 0/1 excluded, shapes 1724441 outer 5015 eval 4382415
+fan wall 20 main 0/1 excluded, shapes 1724441 outer 3613 eval 3247755
+fan wall 180 main 0/1 excluded, shapes 1724441 outer 2869 eval 2334025
+fan wall 54 main 0/1 excluded, shapes 1724441 outer 5015 eval 4432992
+fan wall 60 main 0/1 excluded, shapes 1724441 outer 2869 eval 2322215
+fan wall 540 main 0/1 excluded, shapes 1724441 outer 3613 eval 3331198
+
+[check_fan_wall_contacts_wall_short.log]
+fan wall 18 short 0/32 excluded, shapes 1222260 outer 609 eval 276928
+fan wall 18 short 1/32 excluded, shapes 1221222 outer 707 eval 340540
+fan wall 18 short 2/32 excluded, shapes 1219660 outer 735 eval 373688
+fan wall 18 short 3/32 excluded, shapes 1217452 outer 783 eval 408426
+fan wall 18 short 4/32 excluded, shapes 1214474 outer 827 eval 444206
+fan wall 18 short 5/32 excluded, shapes 1210982 outer 911 eval 500243
+fan wall 18 short 6/32 excluded, shapes 1206738 outer 929 eval 538826
+fan wall 18 short 7/32 excluded, shapes 1201558 outer 1015 eval 598506
+fan wall 18 short 8/32 excluded, shapes 1242812 outer 1121 eval 694938
+fan wall 18 short 9/32 excluded, shapes 1361250 outer 1205 eval 768777
+fan wall 18 short 10/32 excluded, shapes 1491654 outer 1367 eval 913574
+fan wall 18 short 11/32 excluded, shapes 1575140 outer 1505 eval 1053219
+fan wall 18 short 12/32 excluded, shapes 1447594 outer 1815 eval 1367463
+fan wall 18 short 13/32 excluded, shapes 1321428 outer 2205 eval 1827089
+fan wall 18 short 14/32 excluded, shapes 1206048 outer 2765 eval 2611023
+fan wall 18 short 15/32 excluded, shapes 1211852 outer 3175 eval 3207945
+fan wall 18 short 16/32 excluded, shapes 1217086 outer 3533 eval 3769655
+fan wall 18 short 17/32 excluded, shapes 1221302 outer 4161 eval 4721191
+fan wall 18 short 18/32 excluded, shapes 1224756 outer 4837 eval 5891358
+fan wall 18 short 19/32 excluded, shapes 1227314 outer 6321 eval 8226945
+fan wall 18 short 20/32 excluded, shapes 1229018 outer 7517 eval 10340756
+fan wall 18 short 21/32 excluded, shapes 1229998 outer 6911 eval 9661431
+fan wall 18 short 22/32 excluded, shapes 1230362 outer 4687 eval 6494203
+fan wall 18 short 23/32 excluded, shapes 1230428 outer 3183 eval 4158938
+fan wall 18 short 24/32 excluded, shapes 1230430 outer 2469 eval 2969190
+fan wall 18 short 25/32 excluded, shapes 1077058 outer 1821 eval 2053079
+fan wall 18 short 26/32 excluded, shapes 904584 outer 1305 eval 1365486
+fan wall 18 short 27/32 excluded, shapes 717406 outer 983 eval 915436
+fan wall 18 short 28/32 excluded, shapes 513678 outer 641 eval 570177
+fan wall 18 short 29/32 excluded, shapes 313796 outer 499 eval 382536
+fan wall 18 short 30/32 excluded, shapes 140358 outer 319 eval 245622
+fan wall 18 short 31/32 excluded, shapes 36904 outer 227 eval 149664
+fan wall 20 short 0/32 excluded, shapes 1222260 outer 447 eval 183215
+fan wall 20 short 1/32 excluded, shapes 1221222 outer 499 eval 219603
+fan wall 20 short 2/32 excluded, shapes 1219660 outer 531 eval 249871
+fan wall 20 short 3/32 excluded, shapes 1217452 outer 595 eval 296086
+fan wall 20 short 4/32 excluded, shapes 1214474 outer 639 eval 332400
+fan wall 20 short 5/32 excluded, shapes 1210982 outer 705 eval 390477
+fan wall 20 short 6/32 excluded, shapes 1206738 outer 751 eval 440779
+fan wall 20 short 7/32 excluded, shapes 1201558 outer 847 eval 509799
+fan wall 20 short 8/32 excluded, shapes 1242812 outer 937 eval 598082
+fan wall 20 short 9/32 excluded, shapes 1361250 outer 1007 eval 676598
+fan wall 20 short 10/32 excluded, shapes 1491654 outer 1133 eval 815642
+fan wall 20 short 11/32 excluded, shapes 1575140 outer 1189 eval 890195
+fan wall 20 short 12/32 excluded, shapes 1447594 outer 1285 eval 973777
+fan wall 20 short 13/32 excluded, shapes 1321428 outer 1329 eval 969994
+fan wall 20 short 14/32 excluded, shapes 1206048 outer 1293 eval 939774
+fan wall 20 short 15/32 excluded, shapes 1211852 outer 1295 eval 912535
+fan wall 20 short 16/32 excluded, shapes 1217086 outer 1215 eval 845049
+fan wall 20 short 17/32 excluded, shapes 1221302 outer 1175 eval 809695
+fan wall 20 short 18/32 excluded, shapes 1224756 outer 1101 eval 729133
+fan wall 20 short 19/32 excluded, shapes 1227314 outer 1025 eval 667828
+fan wall 20 short 20/32 excluded, shapes 1229018 outer 959 eval 583516
+fan wall 20 short 21/32 excluded, shapes 1229998 outer 767 eval 418064
+fan wall 20 short 22/32 excluded, shapes 1230362 outer 601 eval 296632
+fan wall 20 short 23/32 excluded, shapes 1230428 outer 511 eval 231209
+fan wall 20 short 24/32 excluded, shapes 1230430 outer 439 eval 180220
+fan wall 20 short 25/32 excluded, shapes 1077058 outer 393 eval 159756
+fan wall 20 short 26/32 excluded, shapes 904584 outer 247 eval 110767
+fan wall 20 short 27/32 excluded, shapes 717406 outer 227 eval 97144
+fan wall 20 short 28/32 excluded, shapes 513678 outer 199 eval 90755
+fan wall 20 short 29/32 excluded, shapes 313796 outer 179 eval 77202
+fan wall 20 short 30/32 excluded, shapes 140358 outer 155 eval 73203
+fan wall 20 short 31/32 excluded, shapes 36904 outer 143 eval 62813
+fan wall 180 short 0/32 excluded, shapes 1222260 outer 523 eval 206649
+fan wall 180 short 1/32 excluded, shapes 1221222 outer 597 eval 251562
+fan wall 180 short 2/32 excluded, shapes 1219660 outer 633 eval 278587
+fan wall 180 short 3/32 excluded, shapes 1217452 outer 693 eval 314096
+fan wall 180 short 4/32 excluded, shapes 1214474 outer 737 eval 345069
+fan wall 180 short 5/32 excluded, shapes 1210982 outer 841 eval 407771
+fan wall 180 short 6/32 excluded, shapes 1206738 outer 873 eval 454112
+fan wall 180 short 7/32 excluded, shapes 1201558 outer 979 eval 524434
+fan wall 180 short 8/32 excluded, shapes 1242812 outer 1119 eval 640057
+fan wall 180 short 9/32 excluded, shapes 1361250 outer 1259 eval 759035
+fan wall 180 short 10/32 excluded, shapes 1491654 outer 1487 eval 973591
+fan wall 180 short 11/32 excluded, shapes 1575140 outer 1691 eval 1191607
+fan wall 180 short 12/32 excluded, shapes 1447594 outer 2105 eval 1634202
+fan wall 180 short 13/32 excluded, shapes 1321428 outer 2909 eval 2668565
+fan wall 180 short 14/32 excluded, shapes 1206048 outer 4533 eval 5050022
+fan wall 180 short 15/32 excluded, shapes 1211852 outer 6631 eval 8506253
+fan wall 180 short 16/32 excluded, shapes 1217086 outer 9521 eval 13635040
+fan wall 180 short 17/32 excluded, shapes 1221302 outer 12435 eval 19176214
+fan wall 180 short 18/32 excluded, shapes 1224756 outer 11381 eval 17663997
+fan wall 180 short 19/32 excluded, shapes 1227314 outer 8797 eval 13246224
+fan wall 180 short 20/32 excluded, shapes 1229018 outer 6973 eval 10058897
+fan wall 180 short 21/32 excluded, shapes 1229998 outer 5575 eval 7855951
+fan wall 180 short 22/32 excluded, shapes 1230362 outer 4413 eval 6141741
+fan wall 180 short 23/32 excluded, shapes 1230428 outer 3251 eval 4281862
+fan wall 180 short 24/32 excluded, shapes 1230430 outer 2553 eval 3042018
+fan wall 180 short 25/32 excluded, shapes 1077058 outer 1877 eval 2077859
+fan wall 180 short 26/32 excluded, shapes 904584 outer 1391 eval 1436243
+fan wall 180 short 27/32 excluded, shapes 717406 outer 1039 eval 952581
+fan wall 180 short 28/32 excluded, shapes 513678 outer 691 eval 599609
+fan wall 180 short 29/32 excluded, shapes 313796 outer 513 eval 382203
+fan wall 180 short 30/32 excluded, shapes 140358 outer 335 eval 251275
+fan wall 180 short 31/32 excluded, shapes 36904 outer 247 eval 160865
+fan wall 54 short 0/32 excluded, shapes 1222260 outer 777 eval 339935
+fan wall 54 short 1/32 excluded, shapes 1221222 outer 909 eval 421662
+fan wall 54 short 2/32 excluded, shapes 1219660 outer 945 eval 466392
+fan wall 54 short 3/32 excluded, shapes 1217452 outer 1065 eval 544614
+fan wall 54 short 4/32 excluded, shapes 1214474 outer 1163 eval 623958
+fan wall 54 short 5/32 excluded, shapes 1210982 outer 1325 eval 738924
+fan wall 54 short 6/32 excluded, shapes 1206738 outer 1453 eval 888530
+fan wall 54 short 7/32 excluded, shapes 1201558 outer 1759 eval 1113602
+fan wall 54 short 8/32 excluded, shapes 1242812 outer 2209 eval 1540988
+fan wall 54 short 9/32 excluded, shapes 1361250 outer 3283 eval 2724971
+fan wall 54 short 10/32 excluded, shapes 1491654 outer 5981 eval 6290417
+fan wall 54 short 22/64 excluded, shapes 5740674 outer 2557 eval 3421641
+fan wall 54 short 23/64 excluded, shapes 5743018 outer 2995 eval 4298865
+fan wall 54 short 24/64 excluded, shapes 5514350 outer 3575 eval 5534423
+fan wall 54 short 25/64 excluded, shapes 5255044 outer 4277 eval 7066276
+fan wall 54 short 26/64 excluded, shapes 5036172 outer 4995 eval 8754324
+fan wall 54 short 27/64 excluded, shapes 4793302 outer 5591 eval 10148509
+fan wall 54 short 28/64 excluded, shapes 4585160 outer 5735 eval 10598071
+fan wall 54 short 29/64 excluded, shapes 4596766 outer 5857 eval 10984207
+fan wall 54 short 30/64 excluded, shapes 4608402 outer 5947 eval 11228513
+fan wall 54 short 31/64 excluded, shapes 4618818 outer 6025 eval 11568717
+fan wall 54 short 32/64 excluded, shapes 4628710 outer 6147 eval 11916845
+fan wall 54 short 33/64 excluded, shapes 4637516 outer 6345 eval 12316499
+fan wall 54 short 17/32 excluded, shapes 1221302 outer 37099 eval 59311253
+fan wall 54 short 18/32 excluded, shapes 1224756 outer 33833 eval 55951626
+fan wall 54 short 19/32 excluded, shapes 1227314 outer 28719 eval 48395989
+fan wall 54 short 20/32 excluded, shapes 1229018 outer 18829 eval 30996602
+fan wall 54 short 21/32 excluded, shapes 1229998 outer 10357 eval 16696095
+fan wall 54 short 22/32 excluded, shapes 1230362 outer 5581 eval 8745427
+fan wall 54 short 23/32 excluded, shapes 1230428 outer 3261 eval 4528988
+fan wall 54 short 24/32 excluded, shapes 1230430 outer 2445 eval 3105656
+fan wall 54 short 25/32 excluded, shapes 1077058 outer 1783 eval 2078311
+fan wall 54 short 26/32 excluded, shapes 904584 outer 1397 eval 1591259
+fan wall 54 short 27/32 excluded, shapes 717406 outer 1073 eval 1155862
+fan wall 54 short 28/32 excluded, shapes 513678 outer 673 eval 655451
+fan wall 54 short 29/32 excluded, shapes 313796 outer 507 eval 429693
+fan wall 54 short 30/32 excluded, shapes 140358 outer 317 eval 272585
+fan wall 54 short 31/32 excluded, shapes 36904 outer 231 eval 161602
+fan wall 60 short 0/32 excluded, shapes 1222260 outer 739 eval 334338
+fan wall 60 short 1/32 excluded, shapes 1221222 outer 875 eval 416484
+fan wall 60 short 2/32 excluded, shapes 1219660 outer 957 eval 484185
+fan wall 60 short 3/32 excluded, shapes 1217452 outer 1101 eval 578663
+fan wall 60 short 4/32 excluded, shapes 1214474 outer 1291 eval 712642
+fan wall 60 short 5/32 excluded, shapes 1210982 outer 1563 eval 930200
+fan wall 60 short 6/32 excluded, shapes 1206738 outer 2003 eval 1342803
+fan wall 60 short 7/32 excluded, shapes 1201558 outer 2865 eval 2095609
+fan wall 60 short 8/32 excluded, shapes 1242812 outer 5039 eval 4442671
+fan wall 60 short 9/32 excluded, shapes 1361250 outer 8713 eval 9211956
+fan wall 60 short 10/32 excluded, shapes 1491654 outer 13615 eval 16398069
+fan wall 60 short 11/32 excluded, shapes 1575140 outer 23145 eval 32330884
+fan wall 60 short 12/32 excluded, shapes 1447594 outer 25005 eval 35592772
+fan wall 60 short 13/32 excluded, shapes 1321428 outer 20929 eval 27991724
+fan wall 60 short 14/32 excluded, shapes 1206048 outer 22079 eval 29878992
+fan wall 60 short 15/32 excluded, shapes 1211852 outer 21471 eval 29466756
+fan wall 60 short 16/32 excluded, shapes 1217086 outer 18433 eval 24735366
+fan wall 60 short 17/32 excluded, shapes 1221302 outer 13631 eval 17139712
+fan wall 60 short 18/32 excluded, shapes 1224756 outer 10297 eval 12541042
+fan wall 60 short 19/32 excluded, shapes 1227314 outer 7651 eval 8986400
+fan wall 60 short 20/32 excluded, shapes 1229018 outer 5363 eval 5874697
+fan wall 60 short 21/32 excluded, shapes 1229998 outer 3405 eval 3414985
+fan wall 60 short 22/32 excluded, shapes 1230362 outer 2401 eval 2214804
+fan wall 60 short 23/32 excluded, shapes 1230428 outer 1855 eval 1577709
+fan wall 60 short 24/32 excluded, shapes 1230430 outer 1573 eval 1287107
+fan wall 60 short 25/32 excluded, shapes 1077058 outer 1215 eval 929840
+fan wall 60 short 26/32 excluded, shapes 904584 outer 985 eval 751096
+fan wall 60 short 27/32 excluded, shapes 717406 outer 807 eval 600538
+fan wall 60 short 28/32 excluded, shapes 513678 outer 571 eval 417634
+fan wall 60 short 29/32 excluded, shapes 313796 outer 459 eval 307279
+fan wall 60 short 30/32 excluded, shapes 140358 outer 315 eval 213491
+fan wall 60 short 31/32 excluded, shapes 36904 outer 227 eval 141593
+fan wall 540 short 0/32 excluded, shapes 1222260 outer 797 eval 353589
+fan wall 540 short 1/32 excluded, shapes 1221222 outer 991 eval 472740
+fan wall 540 short 2/32 excluded, shapes 1219660 outer 1121 eval 575617
+fan wall 540 short 3/32 excluded, shapes 1217452 outer 1317 eval 713633
+fan wall 540 short 4/32 excluded, shapes 1214474 outer 1547 eval 872823
+fan wall 540 short 5/32 excluded, shapes 1210982 outer 1763 eval 1040979
+fan wall 540 short 6/32 excluded, shapes 1206738 outer 2041 eval 1322826
+fan wall 540 short 7/32 excluded, shapes 1201558 outer 2457 eval 1666316
+fan wall 540 short 8/32 excluded, shapes 1242812 outer 3035 eval 2247425
+fan wall 540 short 9/32 excluded, shapes 1361250 outer 4697 eval 4054907
+fan wall 540 short 10/32 excluded, shapes 1491654 outer 7545 eval 7768014
+fan wall 540 short 22/64 excluded, shapes 5740674 outer 2843 eval 3662650
+fan wall 540 short 23/64 excluded, shapes 5743018 outer 3223 eval 4376918
+fan wall 540 short 24/64 excluded, shapes 5514350 outer 3709 eval 5351332
+fan wall 540 short 25/64 excluded, shapes 5255044 outer 4291 eval 6537634
+fan wall 540 short 26/64 excluded, shapes 5036172 outer 4753 eval 7606037
+fan wall 540 short 27/64 excluded, shapes 4793302 outer 4881 eval 8032644
+fan wall 540 short 28/64 excluded, shapes 4585160 outer 4573 eval 7633257
+fan wall 540 short 29/64 excluded, shapes 4596766 outer 4153 eval 7002029
+fan wall 540 short 30/64 excluded, shapes 4608402 outer 3939 eval 6622854
+fan wall 540 short 31/64 excluded, shapes 4618818 outer 3531 eval 5990871
+fan wall 540 short 32/64 excluded, shapes 4628710 outer 3063 eval 5212309
+fan wall 540 short 33/64 excluded, shapes 4637516 outer 2749 eval 4418275
+fan wall 540 short 17/32 excluded, shapes 1221302 outer 5087 eval 5414631
+fan wall 540 short 18/32 excluded, shapes 1224756 outer 2259 eval 1865882
+fan wall 540 short 19/32 excluded, shapes 1227314 outer 1563 eval 1106510
+fan wall 540 short 20/32 excluded, shapes 1229018 outer 1301 eval 835196
+fan wall 540 short 21/32 excluded, shapes 1229998 outer 1005 eval 577951
+fan wall 540 short 22/32 excluded, shapes 1230362 outer 731 eval 379199
+fan wall 540 short 23/32 excluded, shapes 1230428 outer 591 eval 286207
+fan wall 540 short 24/32 excluded, shapes 1230430 outer 503 eval 219879
+fan wall 540 short 25/32 excluded, shapes 1077058 outer 457 eval 190574
+fan wall 540 short 26/32 excluded, shapes 904584 outer 373 eval 166115
+fan wall 540 short 27/32 excluded, shapes 717406 outer 343 eval 150968
+fan wall 540 short 28/32 excluded, shapes 513678 outer 257 eval 126318
+fan wall 540 short 29/32 excluded, shapes 313796 outer 227 eval 103930
+fan wall 540 short 30/32 excluded, shapes 140358 outer 161 eval 80438
+fan wall 540 short 31/32 excluded, shapes 36904 outer 137 eval 64479
+
+[check_half_fan_main.log]
+half fan 0/32 excluded nodes 273 evals 291979
+
+[check_half_fan_short.log]
+half fan 0/32 excluded nodes 1 evals 301
+half fan 1/32 excluded nodes 1 evals 569
+half fan 2/32 excluded nodes 3 evals 758
+half fan 3/32 excluded nodes 3 evals 810
+half fan 4/32 excluded nodes 3 evals 877
+half fan 5/32 excluded nodes 3 evals 938
+half fan 6/32 excluded nodes 3 evals 1031
+half fan 7/32 excluded nodes 3 evals 1001
+half fan 8/32 excluded nodes 5 evals 1002
+half fan 9/32 excluded nodes 5 evals 1022
+half fan 10/32 excluded nodes 5 evals 1053
+half fan 11/32 excluded nodes 5 evals 1063
+half fan 12/32 excluded nodes 5 evals 1135
+half fan 13/32 excluded nodes 7 evals 1463
+half fan 14/32 excluded nodes 7 evals 1707
+half fan 15/32 excluded nodes 9 evals 2307
+half fan 16/32 excluded nodes 9 evals 2516
+half fan 17/32 excluded nodes 9 evals 3034
+half fan 18/32 excluded nodes 13 evals 3488
+half fan 19/32 excluded nodes 15 evals 4223
+half fan 20/32 excluded nodes 15 evals 4947
+half fan 21/32 excluded nodes 21 evals 6808
+half fan 22/32 excluded nodes 25 evals 9073
+half fan 23/32 excluded nodes 35 evals 11409
+half fan 24/32 excluded nodes 25 evals 8973
+half fan 25/32 excluded nodes 11 evals 5816
+half fan 26/32 excluded nodes 7 evals 5145
+half fan 27/32 excluded nodes 5 evals 4482
+half fan 28/32 excluded nodes 3 evals 3811
+half fan 29/32 excluded nodes 1 evals 1238
+half fan 30/32 excluded nodes 1 evals 650
+half fan 31/32 excluded nodes 1 evals 445
+
+[check_hex_contacts_fan.log]
+main contact 0/1 excluded, shapes 1724441, outer 1307, half evaluations 779088
+short contact 0/32 excluded, shapes 1222260, outer 625, half evaluations 225588
+short contact 1/32 excluded, shapes 1221222, outer 791, half evaluations 315366
+short contact 2/32 excluded, shapes 1219660, outer 801, half evaluations 318783
+short contact 3/32 excluded, shapes 1217452, outer 823, half evaluations 349399
+short contact 4/32 excluded, shapes 1214474, outer 825, half evaluations 370223
+short contact 5/32 excluded, shapes 1210982, outer 835, half evaluations 367147
+short contact 6/32 excluded, shapes 1206738, outer 941, half evaluations 436947
+short contact 7/32 excluded, shapes 1201558, outer 1101, half evaluations 543101
+short contact 8/32 excluded, shapes 1242812, outer 1179, half evaluations 602770
+short contact 9/32 excluded, shapes 1361250, outer 1149, half evaluations 617090
+short contact 10/32 excluded, shapes 1491654, outer 1287, half evaluations 767681
+short contact 11/32 excluded, shapes 1575140, outer 1431, half evaluations 926133
+short contact 12/32 excluded, shapes 1447594, outer 1893, half evaluations 1426095
+short contact 13/32 excluded, shapes 1321428, outer 3405, half evaluations 3095037
+short contact 14/32 excluded, shapes 1206048, outer 7057, half evaluations 8826172
+short contact 20/32 excluded, shapes 1229018, outer 36485, half evaluations 82304829
+short contact 21/32 excluded, shapes 1229998, outer 20815, half evaluations 38667504
+short contact 22/32 excluded, shapes 1230362, outer 12899, half evaluations 20118596
+short contact 23/32 excluded, shapes 1230428, outer 9517, half evaluations 13859573
+short contact 24/32 excluded, shapes 1230430, outer 7299, half evaluations 10541742
+short contact 25/32 excluded, shapes 1077058, outer 4267, half evaluations 5859320
+short contact 26/32 excluded, shapes 904584, outer 1999, half evaluations 2531472
+short contact 27/32 excluded, shapes 717406, outer 1483, half evaluations 1521515
+short contact 28/32 excluded, shapes 513678, outer 995, half evaluations 959548
+short contact 29/32 excluded, shapes 313796, outer 713, half evaluations 568700
+short contact 30/32 excluded, shapes 140358, outer 473, half evaluations 365301
+short contact 31/32 excluded, shapes 36904, outer 341, half evaluations 211434
+short contact 30/64 excluded, shapes 4074174, outer 6891, half evaluations 9269391
+short contact 31/64 excluded, shapes 4082144, outer 11905, half evaluations 19888853
+short contact 34/64 excluded, shapes 4102298, outer 67871, half evaluations 196279408
+short contact 35/64 excluded, shapes 4107604, outer 73391, half evaluations 219338969
+short contact 36/64 excluded, shapes 4112334, outer 66421, half evaluations 198808738
+short contact 37/64 excluded, shapes 4116348, outer 50079, half evaluations 141972178
+short contact 38/64 excluded, shapes 4119750, outer 35059, half evaluations 90419991
+short contact 39/64 excluded, shapes 4122564, outer 25973, half evaluations 61084982
+short contact 128/256 excluded, shapes 12214370, outer 2519, half evaluations 4320679
+short contact 129/256 excluded, shapes 12220050, outer 2585, half evaluations 4595314
+short contact 130/256 excluded, shapes 12225710, outer 2635, half evaluations 4830079
+short contact 131/256 excluded, shapes 12231296, outer 2725, half evaluations 5188522
+short contact 132/256 excluded, shapes 12236794, outer 2799, half evaluations 5470902
+short contact 133/256 excluded, shapes 12242312, outer 2901, half evaluations 5767249
+short contact 134/256 excluded, shapes 12247400, outer 2981, half evaluations 6050441
+short contact 135/256 excluded, shapes 12252668, outer 2999, half evaluations 6171135
+
+[check_hex_contacts_main.log]
+main contact 0/1 excluded, shapes 1724441, outer 245207, half evaluations 213904487
+
+[check_hex_contacts_positions.log]
+positions 3 0/128 excluded, shapes 3328243, outer 45763, half evaluations 54179732
+positions 3 1/128 excluded, shapes 3327355, outer 39907, half evaluations 46120918
+positions 3 2/128 excluded, shapes 3326339, outer 35411, half evaluations 39877793
+positions 3 3/128 excluded, shapes 3325485, outer 32083, half evaluations 35316380
+positions 3 4/128 excluded, shapes 3324535, outer 28559, half evaluations 31044964
+positions 3 5/128 excluded, shapes 3323553, outer 26377, half evaluations 28175464
+positions 0 3/64 excluded, shapes 355657, outer 143529, half evaluations 174658388
+positions 0 4/64 excluded, shapes 374923, outer 110129, half evaluations 132135849
+positions 0 5/64 excluded, shapes 411485, outer 92609, half evaluations 111802564
+positions 0 6/64 excluded, shapes 433255, outer 75393, half evaluations 91911292
+positions 0 7/64 excluded, shapes 471381, outer 63989, half evaluations 77540882
+positions 0 8/64 excluded, shapes 495193, outer 51927, half evaluations 62703597
+positions 0 9/64 excluded, shapes 540499, outer 43941, half evaluations 52361511
+positions 0 10/64 excluded, shapes 567087, outer 34873, half evaluations 41184309
+positions 0 11/64 excluded, shapes 613551, outer 28073, half evaluations 32252306
+positions 0 12/64 excluded, shapes 642461, outer 23423, half evaluations 26380910
+positions 0 13/64 excluded, shapes 696895, outer 20893, half evaluations 22555052
+positions 0 14/64 excluded, shapes 728843, outer 21391, half evaluations 23383524
+positions 0 15/64 excluded, shapes 784637, outer 19675, half evaluations 19207339
+positions 0 16/64 excluded, shapes 819305, outer 17853, half evaluations 17367211
+positions 0 17/64 excluded, shapes 884917, outer 17501, half evaluations 17125784
+positions 0 18/64 excluded, shapes 923009, outer 16053, half evaluations 15799622
+positions 0 19/64 excluded, shapes 989103, outer 14675, half evaluations 14320358
+positions 0 20/64 excluded, shapes 1030419, outer 17715, half evaluations 18945566
+positions 0 21/64 excluded, shapes 1106561, outer 16305, half evaluations 17660358
+positions 0 22/64 excluded, shapes 1151413, outer 15291, half evaluations 16716375
+positions 0 23/64 excluded, shapes 1228851, outer 14655, half evaluations 16278589
+positions 0 24/64 excluded, shapes 1277211, outer 15185, half evaluations 17198674
+positions 0 25/64 excluded, shapes 1366471, outer 19027, half evaluations 23633254
+positions 0 26/64 excluded, shapes 1418603, outer 18481, half evaluations 23229404
+positions 0 27/64 excluded, shapes 1507995, outer 17921, half evaluations 22697329
+positions 0 28/64 excluded, shapes 1564005, outer 18341, half evaluations 23323241
+positions 0 29/64 excluded, shapes 1665395, outer 17937, half evaluations 22937197
+positions 0 30/64 excluded, shapes 1725029, outer 18295, half evaluations 23877371
+positions 0 31/64 excluded, shapes 1827173, outer 21393, half evaluations 29697094
+positions 0 32/64 excluded, shapes 1891025, outer 20061, half evaluations 27978879
+positions 0 33/64 excluded, shapes 2007135, outer 18779, half evaluations 25950032
+positions 0 34/64 excluded, shapes 2074953, outer 17543, half evaluations 24134355
+positions 0 35/64 excluded, shapes 2190423, outer 17241, half evaluations 23387733
+positions 0 36/64 excluded, shapes 2262443, outer 18109, half evaluations 25004645
+positions 0 37/64 excluded, shapes 2391333, outer 20529, half evaluations 30513027
+positions 0 38/64 excluded, shapes 2467567, outer 19987, half evaluations 29776233
+positions 0 39/64 excluded, shapes 2596509, outer 20567, half evaluations 30474944
+positions 0 40/64 excluded, shapes 2676933, outer 20381, half evaluations 30305063
+positions 0 41/64 excluded, shapes 2821431, outer 20633, half evaluations 30904243
+positions 0 42/64 excluded, shapes 2906289, outer 21579, half evaluations 33161483
+positions 0 43/64 excluded, shapes 3048943, outer 24745, half evaluations 40878069
+positions 0 44/64 excluded, shapes 3137953, outer 27361, half evaluations 46844066
+positions 0 45/64 excluded, shapes 3295629, outer 31437, half evaluations 56291995
+positions 0 46/64 excluded, shapes 3389027, outer 34629, half evaluations 64269372
+positions 0 47/64 excluded, shapes 3545307, outer 26449, half evaluations 46546772
+positions 0 48/64 excluded, shapes 3642933, outer 16821, half evaluations 25817823
+positions 0 49/64 excluded, shapes 3816235, outer 12649, half evaluations 17894013
+positions 0 50/64 excluded, shapes 3918105, outer 10243, half evaluations 14022328
+positions 0 51/64 excluded, shapes 4087731, outer 8251, half evaluations 10663032
+positions 0 52/64 excluded, shapes 4190217, outer 6449, half evaluations 7605576
+positions 0 53/64 excluded, shapes 4364525, outer 5359, half evaluations 5926858
+positions 0 54/64 excluded, shapes 4456959, outer 4647, half evaluations 4922788
+positions 0 55/64 excluded, shapes 4619657, outer 4117, half evaluations 4247459
+positions 0 56/64 excluded, shapes 4689391, outer 3587, half evaluations 3579753
+positions 0 57/64 excluded, shapes 4831191, outer 3197, half evaluations 3071061
+positions 0 58/64 excluded, shapes 4876495, outer 2807, half evaluations 2586038
+positions 0 59/64 excluded, shapes 4974691, outer 2513, half evaluations 2199524
+positions 0 60/64 excluded, shapes 4987543, outer 2253, half evaluations 1888309
+positions 0 61/64 excluded, shapes 5062569, outer 2017, half evaluations 1610052
+positions 0 62/64 excluded, shapes 5019367, outer 1825, half evaluations 1421168
+positions 0 63/64 excluded, shapes 5029217, outer 1675, half evaluations 1277594
+positions 1 3/64 excluded, shapes 355657, outer 24279, half evaluations 20883827
+positions 1 4/64 excluded, shapes 374923, outer 21849, half evaluations 18906955
+positions 1 5/64 excluded, shapes 411485, outer 20723, half evaluations 18278439
+positions 1 6/64 excluded, shapes 433255, outer 18623, half evaluations 16477436
+positions 1 7/64 excluded, shapes 471381, outer 18015, half evaluations 16054167
+positions 1 8/64 excluded, shapes 495193, outer 16191, half evaluations 14561024
+positions 1 9/64 excluded, shapes 540499, outer 14757, half evaluations 13253945
+positions 1 10/64 excluded, shapes 567087, outer 13537, half evaluations 12451510
+positions 1 11/64 excluded, shapes 613551, outer 12393, half evaluations 11441120
+positions 1 12/64 excluded, shapes 642461, outer 11519, half evaluations 10743541
+positions 1 13/64 excluded, shapes 696895, outer 11739, half evaluations 10721612
+positions 1 14/64 excluded, shapes 728843, outer 10993, half evaluations 10110574
+positions 1 15/64 excluded, shapes 784637, outer 10363, half evaluations 8554846
+positions 1 16/64 excluded, shapes 819305, outer 9963, half evaluations 8162994
+positions 1 17/64 excluded, shapes 884917, outer 9611, half evaluations 7933902
+positions 1 18/64 excluded, shapes 923009, outer 9001, half evaluations 7419393
+positions 1 19/64 excluded, shapes 989103, outer 8767, half evaluations 7168567
+positions 1 20/64 excluded, shapes 1030419, outer 8441, half evaluations 6954051
+positions 1 21/64 excluded, shapes 1106561, outer 8327, half evaluations 6960959
+positions 1 22/64 excluded, shapes 1151413, outer 8335, half evaluations 7116748
+positions 1 23/64 excluded, shapes 1228851, outer 8363, half evaluations 7309354
+positions 1 24/64 excluded, shapes 1277211, outer 9157, half evaluations 8204937
+positions 1 25/64 excluded, shapes 1366471, outer 9293, half evaluations 8582619
+positions 1 26/64 excluded, shapes 1418603, outer 9543, half evaluations 9083959
+positions 1 27/64 excluded, shapes 1507995, outer 9975, half evaluations 9801398
+positions 1 28/64 excluded, shapes 1564005, outer 10961, half evaluations 11285973
+positions 1 29/64 excluded, shapes 1665395, outer 11693, half evaluations 12463839
+positions 1 30/64 excluded, shapes 1725029, outer 12467, half evaluations 13743216
+positions 1 31/64 excluded, shapes 1827173, outer 13097, half evaluations 14835846
+positions 1 32/64 excluded, shapes 1891025, outer 13595, half evaluations 15850320
+positions 1 33/64 excluded, shapes 2007135, outer 14115, half evaluations 16799970
+positions 1 34/64 excluded, shapes 2074953, outer 14621, half evaluations 17864175
+positions 1 35/64 excluded, shapes 2190423, outer 15831, half evaluations 19664650
+positions 1 36/64 excluded, shapes 2262443, outer 16927, half evaluations 21729802
+positions 1 37/64 excluded, shapes 2391333, outer 18437, half evaluations 24840147
+positions 1 38/64 excluded, shapes 2467567, outer 20057, half evaluations 28181202
+positions 1 39/64 excluded, shapes 2596509, outer 22321, half evaluations 32398901
+positions 1 40/64 excluded, shapes 2676933, outer 24533, half evaluations 36848767
+positions 1 41/64 excluded, shapes 2821431, outer 27799, half evaluations 43332652
+positions 1 42/64 excluded, shapes 2906289, outer 32913, half evaluations 53629659
+positions 1 43/64 excluded, shapes 3048943, outer 42119, half evaluations 73424914
+positions 1 44/64 excluded, shapes 3137953, outer 59969, half evaluations 111333510
+positions 1 45/64 excluded, shapes 3295629, outer 91371, half evaluations 180397316
+positions 1 46/64 excluded, shapes 3389027, outer 173983, half evaluations 376769951
+positions 1 47/64 excluded, shapes 3545307, outer 125517, half evaluations 265796938
+positions 1 48/64 excluded, shapes 3642933, outer 79605, half evaluations 160928773
+positions 1 49/64 excluded, shapes 3816235, outer 61091, half evaluations 122674212
+positions 1 50/64 excluded, shapes 3918105, outer 47109, half evaluations 94459203
+positions 1 51/64 excluded, shapes 4087731, outer 34733, half evaluations 68839729
+positions 1 52/64 excluded, shapes 4190217, outer 23755, half evaluations 45081985
+positions 1 53/64 excluded, shapes 4364525, outer 16177, half evaluations 28871379
+positions 1 54/64 excluded, shapes 4456959, outer 12173, half evaluations 20670771
+positions 1 55/64 excluded, shapes 4619657, outer 9939, half evaluations 16352982
+positions 1 56/64 excluded, shapes 4689391, outer 8277, half evaluations 13255366
+positions 1 57/64 excluded, shapes 4831191, outer 6511, half evaluations 9885293
+positions 1 58/64 excluded, shapes 4876495, outer 5465, half evaluations 8086231
+positions 1 59/64 excluded, shapes 4974691, outer 4389, half evaluations 6056882
+positions 1 60/64 excluded, shapes 4987543, outer 3817, half evaluations 5111883
+positions 1 61/64 excluded, shapes 5062569, outer 2999, half evaluations 3636841
+positions 1 62/64 excluded, shapes 5019367, outer 2683, half evaluations 3146169
+positions 1 63/64 excluded, shapes 5029217, outer 2277, half evaluations 2486622
+positions 2 3/64 excluded, shapes 355657, outer 159011, half evaluations 190705444
+positions 2 4/64 excluded, shapes 374923, outer 121167, half evaluations 143600376
+positions 2 5/64 excluded, shapes 411485, outer 103899, half evaluations 123830939
+positions 2 6/64 excluded, shapes 433255, outer 83543, half evaluations 100358767
+positions 2 7/64 excluded, shapes 471381, outer 73075, half evaluations 86871323
+positions 2 8/64 excluded, shapes 495193, outer 59855, half evaluations 70845163
+positions 2 9/64 excluded, shapes 540499, outer 53099, half evaluations 62165791
+positions 2 10/64 excluded, shapes 567087, outer 42675, half evaluations 49763740
+positions 2 11/64 excluded, shapes 613551, outer 34939, half evaluations 39882124
+positions 2 12/64 excluded, shapes 642461, outer 29711, half evaluations 33438411
+positions 2 13/64 excluded, shapes 696895, outer 27083, half evaluations 29535277
+positions 2 14/64 excluded, shapes 728843, outer 30063, half evaluations 33538602
+positions 2 15/64 excluded, shapes 784637, outer 28131, half evaluations 28166185
+positions 2 16/64 excluded, shapes 819305, outer 25739, half evaluations 25895510
+positions 2 17/64 excluded, shapes 884917, outer 26127, half evaluations 26554487
+positions 2 18/64 excluded, shapes 923009, outer 24443, half evaluations 25169435
+positions 2 19/64 excluded, shapes 989103, outer 22599, half evaluations 23377005
+positions 2 20/64 excluded, shapes 1030419, outer 29475, half evaluations 33371732
+positions 2 21/64 excluded, shapes 1106561, outer 27197, half evaluations 31295263
+positions 2 22/64 excluded, shapes 1151413, outer 25585, half evaluations 29797067
+positions 2 23/64 excluded, shapes 1228851, outer 24589, half evaluations 29145615
+positions 2 24/64 excluded, shapes 1277211, outer 25671, half evaluations 31006937
+positions 2 25/64 excluded, shapes 1366471, outer 33181, half evaluations 43233870
+positions 2 26/64 excluded, shapes 1418603, outer 32245, half evaluations 42535196
+positions 2 27/64 excluded, shapes 1507995, outer 31235, half evaluations 41530408
+positions 2 28/64 excluded, shapes 1564005, outer 32291, half evaluations 42964399
+positions 2 29/64 excluded, shapes 1665395, outer 31603, half evaluations 42298129
+positions 2 30/64 excluded, shapes 1725029, outer 32091, half evaluations 43761572
+positions 2 31/64 excluded, shapes 1827173, outer 37281, half evaluations 53510179
+positions 2 32/64 excluded, shapes 1891025, outer 34745, half evaluations 50241029
+positions 2 33/64 excluded, shapes 2007135, outer 32427, half evaluations 46694900
+positions 2 34/64 excluded, shapes 2074953, outer 30217, half evaluations 43558571
+positions 2 35/64 excluded, shapes 2190423, outer 29575, half evaluations 42424941
+positions 2 36/64 excluded, shapes 2262443, outer 30987, half evaluations 45131767
+positions 2 37/64 excluded, shapes 2391333, outer 34419, half evaluations 53276041
+positions 2 38/64 excluded, shapes 2467567, outer 33751, half evaluations 52827660
+positions 2 39/64 excluded, shapes 2596509, outer 35203, half evaluations 55238293
+positions 2 40/64 excluded, shapes 2676933, outer 35295, half evaluations 56138827
+positions 2 41/64 excluded, shapes 2821431, outer 36435, half evaluations 58817754
+positions 2 42/64 excluded, shapes 2906289, outer 39629, half evaluations 65725489
+positions 2 43/64 excluded, shapes 3048943, outer 47297, half evaluations 82962347
+positions 2 44/64 excluded, shapes 3137953, outer 63397, half evaluations 117642189
+positions 2 45/64 excluded, shapes 3295629, outer 94019, half evaluations 185530338
+positions 2 46/64 excluded, shapes 3389027, outer 176095, half evaluations 381169394
+positions 2 47/64 excluded, shapes 3545307, outer 127267, half evaluations 269110711
+positions 2 48/64 excluded, shapes 3642933, outer 80827, half evaluations 163073019
+positions 2 49/64 excluded, shapes 3816235, outer 61935, half evaluations 124192492
+positions 2 50/64 excluded, shapes 3918105, outer 48059, half evaluations 96158198
+positions 2 51/64 excluded, shapes 4087731, outer 35445, half evaluations 70132787
+positions 2 52/64 excluded, shapes 4190217, outer 24217, half evaluations 45930330
+positions 2 53/64 excluded, shapes 4364525, outer 16505, half evaluations 29487638
+positions 2 54/64 excluded, shapes 4456959, outer 12503, half evaluations 21298806
+positions 2 55/64 excluded, shapes 4619657, outer 10351, half evaluations 17185771
+positions 2 56/64 excluded, shapes 4689391, outer 8799, half evaluations 14368176
+positions 2 57/64 excluded, shapes 4831191, outer 7035, half evaluations 11101544
+positions 2 58/64 excluded, shapes 4876495, outer 6103, half evaluations 9604098
+positions 2 59/64 excluded, shapes 4974691, outer 5127, half evaluations 7945343
+positions 2 60/64 excluded, shapes 4987543, outer 5013, half evaluations 8276866
+positions 2 61/64 excluded, shapes 5062569, outer 5053, half evaluations 9172387
+positions 2 62/64 excluded, shapes 5019367, outer 5399, half evaluations 10778747
+positions 2 63/64 excluded, shapes 5029217, outer 5703, half evaluations 12151897
+
+[check_hex_contacts_short.log]
+short contact 0/32 excluded, shapes 1222260, outer 35673, half evaluations 26961222
+short contact 1/32 excluded, shapes 1221222, outer 24405, half evaluations 18294131
+short contact 2/32 excluded, shapes 1219660, outer 19385, half evaluations 14246374
+short contact 3/32 excluded, shapes 1217452, outer 14357, half evaluations 10161198
+short contact 4/32 excluded, shapes 1214474, outer 11845, half evaluations 8216683
+short contact 5/32 excluded, shapes 1210982, outer 11093, half evaluations 7866096
+short contact 6/32 excluded, shapes 1206738, outer 11033, half evaluations 8110511
+short contact 7/32 excluded, shapes 1201558, outer 11199, half evaluations 8405950
+short contact 8/32 excluded, shapes 1242812, outer 10123, half evaluations 7623608
+short contact 9/32 excluded, shapes 1361250, outer 8829, half evaluations 6746407
+short contact 10/32 excluded, shapes 1491654, outer 9483, half evaluations 7864688
+short contact 11/32 excluded, shapes 1575140, outer 8041, half evaluations 6419586
+short contact 12/32 excluded, shapes 1447594, outer 8677, half evaluations 7214030
+short contact 13/32 excluded, shapes 1321428, outer 8427, half evaluations 6728292
+short contact 14/32 excluded, shapes 1206048, outer 7819, half evaluations 5913697
+short contact 15/32 excluded, shapes 1211852, outer 7795, half evaluations 5778482
+short contact 16/32 excluded, shapes 1217086, outer 6965, half evaluations 4944579
+short contact 17/32 excluded, shapes 1221302, outer 6839, half evaluations 4719891
+short contact 18/32 excluded, shapes 1224756, outer 6265, half evaluations 4203468
+short contact 19/32 excluded, shapes 1227314, outer 6479, half evaluations 4349868
+short contact 20/32 excluded, shapes 1229018, outer 6359, half evaluations 4164723
+short contact 21/32 excluded, shapes 1229998, outer 7555, half evaluations 5056586
+short contact 22/32 excluded, shapes 1230362, outer 10947, half evaluations 7973560
+short contact 23/32 excluded, shapes 1230428, outer 13611, half evaluations 10793652
+short contact 24/32 excluded, shapes 1230430, outer 7187, half evaluations 5210196
+short contact 25/32 excluded, shapes 1077058, outer 3699, half evaluations 2301752
+short contact 26/32 excluded, shapes 904584, outer 1939, half evaluations 1116283
+short contact 27/32 excluded, shapes 717406, outer 1151, half evaluations 564641
+short contact 28/32 excluded, shapes 513678, outer 729, half evaluations 325903
+short contact 29/32 excluded, shapes 313796, outer 515, half evaluations 184870
+short contact 30/32 excluded, shapes 140358, outer 375, half evaluations 137051
+short contact 31/32 excluded, shapes 36904, outer 267, half evaluations 84877
+
+[check_hex_main_contact_.log]
+main contact excluded, shapes 1610481, outer boxes 209383, half evaluations 175402593
+
+[check_hex_wall_contacts_main.log]
+wall mask 2
+main contact 0/1 excluded, shapes 1724441, outer 147877, half evaluations 200924036
+wall mask 18
+main contact 0/1 excluded, shapes 1724441, outer 240501, half evaluations 305361979
+wall mask 162
+main contact 0/1 excluded, shapes 1724441, outer 31613, half evaluations 32280068
+wall mask 20
+main contact 0/1 excluded, shapes 1724441, outer 63749, half evaluations 78562168
+wall mask 164
+main contact 0/1 excluded, shapes 1724441, outer 43793, half evaluations 56600206
+wall mask 180
+main contact 0/1 excluded, shapes 1724441, outer 23819, half evaluations 26562481
+
+[check_hex_wall_contacts_short.log]
+wall mask 2
+short contact 0/32 excluded, shapes 1222260, outer 11301, half evaluations 13144608
+short contact 1/32 excluded, shapes 1221222, outer 9855, half evaluations 11264296
+short contact 2/32 excluded, shapes 1219660, outer 9391, half evaluations 10706027
+short contact 3/32 excluded, shapes 1217452, outer 7621, half evaluations 8390423
+short contact 4/32 excluded, shapes 1214474, outer 6639, half evaluations 7275984
+short contact 5/32 excluded, shapes 1210982, outer 6363, half evaluations 7179698
+short contact 6/32 excluded, shapes 1206738, outer 6407, half evaluations 7431217
+short contact 7/32 excluded, shapes 1201558, outer 6593, half evaluations 7936467
+short contact 8/32 excluded, shapes 1242812, outer 5917, half evaluations 7155982
+short contact 9/32 excluded, shapes 1361250, outer 5179, half evaluations 6322996
+short contact 10/32 excluded, shapes 1491654, outer 5051, half evaluations 6250147
+short contact 11/32 excluded, shapes 1575140, outer 4223, half evaluations 5074688
+short contact 12/32 excluded, shapes 1447594, outer 4425, half evaluations 5577457
+short contact 13/32 excluded, shapes 1321428, outer 4033, half evaluations 4775108
+short contact 14/32 excluded, shapes 1206048, outer 3437, half evaluations 3889031
+short contact 15/32 excluded, shapes 1211852, outer 3077, half evaluations 3364360
+short contact 16/32 excluded, shapes 1217086, outer 2489, half evaluations 2552813
+short contact 17/32 excluded, shapes 1221302, outer 2193, half evaluations 2088234
+short contact 18/32 excluded, shapes 1224756, outer 1919, half evaluations 1730866
+short contact 19/32 excluded, shapes 1227314, outer 1711, half evaluations 1481812
+short contact 20/32 excluded, shapes 1229018, outer 1539, half evaluations 1261923
+short contact 21/32 excluded, shapes 1229998, outer 1467, half evaluations 1209773
+short contact 22/32 excluded, shapes 1230362, outer 1465, half evaluations 1211708
+short contact 23/32 excluded, shapes 1230428, outer 1335, half evaluations 1100644
+short contact 24/32 excluded, shapes 1230430, outer 1051, half evaluations 825436
+short contact 25/32 excluded, shapes 1077058, outer 697, half evaluations 476708
+short contact 26/32 excluded, shapes 904584, outer 285, half evaluations 145112
+short contact 27/32 excluded, shapes 717406, outer 233, half evaluations 110453
+short contact 28/32 excluded, shapes 513678, outer 205, half evaluations 97186
+short contact 29/32 excluded, shapes 313796, outer 179, half evaluations 71830
+short contact 30/32 excluded, shapes 140358, outer 159, half evaluations 66581
+short contact 31/32 excluded, shapes 36904, outer 141, half evaluations 56646
+wall mask 18
+short contact 0/32 excluded, shapes 1222260, outer 3029, half evaluations 1748316
+short contact 1/32 excluded, shapes 1221222, outer 2715, half evaluations 1563724
+short contact 2/32 excluded, shapes 1219660, outer 2533, half evaluations 1423573
+short contact 3/32 excluded, shapes 1217452, outer 2345, half evaluations 1308155
+short contact 4/32 excluded, shapes 1214474, outer 2231, half evaluations 1230645
+short contact 5/32 excluded, shapes 1210982, outer 2129, half evaluations 1177567
+short contact 6/32 excluded, shapes 1206738, outer 2055, half evaluations 1143712
+short contact 7/32 excluded, shapes 1201558, outer 2065, half evaluations 1113243
+short contact 8/32 excluded, shapes 1242812, outer 2041, half evaluations 1130764
+short contact 9/32 excluded, shapes 1361250, outer 1977, half evaluations 1131884
+short contact 10/32 excluded, shapes 1491654, outer 1941, half evaluations 1144264
+short contact 11/32 excluded, shapes 1575140, outer 1867, half evaluations 1111207
+short contact 12/32 excluded, shapes 1447594, outer 1927, half evaluations 1183649
+short contact 13/32 excluded, shapes 1321428, outer 1917, half evaluations 1179641
+short contact 14/32 excluded, shapes 1206048, outer 1901, half evaluations 1162981
+short contact 15/32 excluded, shapes 1211852, outer 1949, half evaluations 1228100
+short contact 16/32 excluded, shapes 1217086, outer 1873, half evaluations 1152684
+short contact 17/32 excluded, shapes 1221302, outer 1887, half evaluations 1189103
+short contact 18/32 excluded, shapes 1224756, outer 1811, half evaluations 1123080
+short contact 19/32 excluded, shapes 1227314, outer 1807, half evaluations 1140403
+short contact 20/32 excluded, shapes 1229018, outer 1665, half evaluations 1049231
+short contact 21/32 excluded, shapes 1229998, outer 1605, half evaluations 1045292
+short contact 22/32 excluded, shapes 1230362, outer 1535, half evaluations 1008989
+short contact 23/32 excluded, shapes 1230428, outer 1363, half evaluations 895586
+short contact 24/32 excluded, shapes 1230430, outer 1101, half evaluations 714853
+short contact 25/32 excluded, shapes 1077058, outer 931, half evaluations 588518
+short contact 26/32 excluded, shapes 904584, outer 711, half evaluations 437636
+short contact 27/32 excluded, shapes 717406, outer 599, half evaluations 346460
+short contact 28/32 excluded, shapes 513678, outer 457, half evaluations 260411
+short contact 29/32 excluded, shapes 313796, outer 359, half evaluations 186886
+short contact 30/32 excluded, shapes 140358, outer 301, half evaluations 156428
+short contact 31/32 excluded, shapes 36904, outer 223, half evaluations 104130
+wall mask 162
+short contact 0/32 excluded, shapes 1222260, outer 11345, half evaluations 10778952
+short contact 1/32 excluded, shapes 1221222, outer 11513, half evaluations 11511719
+short contact 2/32 excluded, shapes 1219660, outer 11839, half evaluations 12252949
+short contact 3/32 excluded, shapes 1217452, outer 10107, half evaluations 10153664
+short contact 4/32 excluded, shapes 1214474, outer 10543, half evaluations 11070651
+short contact 5/32 excluded, shapes 1210982, outer 10833, half evaluations 11764696
+short contact 6/32 excluded, shapes 1206738, outer 11783, half evaluations 13415483
+short contact 7/32 excluded, shapes 1201558, outer 14031, half evaluations 17149304
+short contact 8/32 excluded, shapes 1242812, outer 13521, half evaluations 16928856
+short contact 9/32 excluded, shapes 1361250, outer 12313, half evaluations 16105450
+short contact 10/32 excluded, shapes 1491654, outer 16729, half evaluations 24947211
+short contact 11/32 excluded, shapes 1575140, outer 12311, half evaluations 17671498
+short contact 12/32 excluded, shapes 1447594, outer 17281, half evaluations 27578393
+short contact 13/32 excluded, shapes 1321428, outer 12909, half evaluations 19001255
+short contact 14/32 excluded, shapes 1206048, outer 9617, half evaluations 12772931
+short contact 15/32 excluded, shapes 1211852, outer 8873, half evaluations 11274994
+short contact 16/32 excluded, shapes 1217086, outer 7245, half evaluations 8838747
+short contact 17/32 excluded, shapes 1221302, outer 6505, half evaluations 7450277
+short contact 18/32 excluded, shapes 1224756, outer 5225, half evaluations 5588679
+short contact 19/32 excluded, shapes 1227314, outer 5095, half evaluations 5418136
+short contact 20/32 excluded, shapes 1229018, outer 3877, half evaluations 3775464
+short contact 21/32 excluded, shapes 1229998, outer 3593, half evaluations 3413875
+short contact 22/32 excluded, shapes 1230362, outer 3345, half evaluations 3151760
+short contact 23/32 excluded, shapes 1230428, outer 2801, half evaluations 2581619
+short contact 24/32 excluded, shapes 1230430, outer 2079, half evaluations 1787758
+short contact 25/32 excluded, shapes 1077058, outer 1491, half evaluations 1202263
+short contact 26/32 excluded, shapes 904584, outer 969, half evaluations 770843
+short contact 27/32 excluded, shapes 717406, outer 771, half evaluations 573218
+short contact 28/32 excluded, shapes 513678, outer 579, half evaluations 418558
+short contact 29/32 excluded, shapes 313796, outer 445, half evaluations 278945
+short contact 30/32 excluded, shapes 140358, outer 335, half evaluations 215439
+short contact 31/32 excluded, shapes 36904, outer 261, half evaluations 147716
+wall mask 20
+short contact 0/32 excluded, shapes 1222260, outer 1143, half evaluations 595581
+short contact 1/32 excluded, shapes 1221222, outer 1123, half evaluations 593531
+short contact 2/32 excluded, shapes 1219660, outer 1135, half evaluations 587571
+short contact 3/32 excluded, shapes 1217452, outer 1097, half evaluations 574493
+short contact 4/32 excluded, shapes 1214474, outer 1101, half evaluations 574710
+short contact 5/32 excluded, shapes 1210982, outer 1107, half evaluations 592968
+short contact 6/32 excluded, shapes 1206738, outer 1151, half evaluations 637642
+short contact 7/32 excluded, shapes 1201558, outer 1215, half evaluations 676303
+short contact 8/32 excluded, shapes 1242812, outer 1249, half evaluations 731069
+short contact 9/32 excluded, shapes 1361250, outer 1271, half evaluations 775687
+short contact 10/32 excluded, shapes 1491654, outer 1245, half evaluations 783802
+short contact 11/32 excluded, shapes 1575140, outer 1177, half evaluations 725318
+short contact 12/32 excluded, shapes 1447594, outer 1167, half evaluations 715004
+short contact 13/32 excluded, shapes 1321428, outer 1135, half evaluations 686654
+short contact 14/32 excluded, shapes 1206048, outer 1035, half evaluations 606859
+short contact 15/32 excluded, shapes 1211852, outer 999, half evaluations 576811
+short contact 16/32 excluded, shapes 1217086, outer 905, half evaluations 509926
+short contact 17/32 excluded, shapes 1221302, outer 861, half evaluations 475975
+short contact 18/32 excluded, shapes 1224756, outer 833, half evaluations 462450
+short contact 19/32 excluded, shapes 1227314, outer 763, half evaluations 410968
+short contact 20/32 excluded, shapes 1229018, outer 701, half evaluations 372001
+short contact 21/32 excluded, shapes 1229998, outer 635, half evaluations 331441
+short contact 22/32 excluded, shapes 1230362, outer 619, half evaluations 321350
+short contact 23/32 excluded, shapes 1230428, outer 581, half evaluations 300273
+short contact 24/32 excluded, shapes 1230430, outer 515, half evaluations 263925
+short contact 25/32 excluded, shapes 1077058, outer 451, half evaluations 230380
+short contact 26/32 excluded, shapes 904584, outer 257, half evaluations 104485
+short contact 27/32 excluded, shapes 717406, outer 207, half evaluations 81926
+short contact 28/32 excluded, shapes 513678, outer 189, half evaluations 78848
+short contact 29/32 excluded, shapes 313796, outer 169, half evaluations 64104
+short contact 30/32 excluded, shapes 140358, outer 153, half evaluations 61813
+short contact 31/32 excluded, shapes 36904, outer 135, half evaluations 51217
+wall mask 164
+short contact 0/32 excluded, shapes 1222260, outer 6447, half evaluations 6777099
+short contact 1/32 excluded, shapes 1221222, outer 7521, half evaluations 8356625
+short contact 2/32 excluded, shapes 1219660, outer 8179, half evaluations 9313754
+short contact 3/32 excluded, shapes 1217452, outer 7857, half evaluations 9009429
+short contact 4/32 excluded, shapes 1214474, outer 7557, half evaluations 8811737
+short contact 5/32 excluded, shapes 1210982, outer 8157, half evaluations 10044633
+short contact 6/32 excluded, shapes 1206738, outer 9593, half evaluations 12531257
+short contact 7/32 excluded, shapes 1201558, outer 12813, half evaluations 18347883
+short contact 8/32 excluded, shapes 1242812, outer 11355, half evaluations 16399781
+short contact 9/32 excluded, shapes 1361250, outer 9907, half evaluations 14848505
+short contact 10/32 excluded, shapes 1491654, outer 11107, half evaluations 17183125
+short contact 11/32 excluded, shapes 1575140, outer 7957, half evaluations 11864672
+short contact 12/32 excluded, shapes 1447594, outer 9713, half evaluations 15692874
+short contact 13/32 excluded, shapes 1321428, outer 6845, half evaluations 10066761
+short contact 14/32 excluded, shapes 1206048, outer 4727, half evaluations 6195040
+short contact 15/32 excluded, shapes 1211852, outer 3939, half evaluations 4875793
+short contact 16/32 excluded, shapes 1217086, outer 3107, half evaluations 3613896
+short contact 17/32 excluded, shapes 1221302, outer 2613, half evaluations 2761147
+short contact 18/32 excluded, shapes 1224756, outer 2127, half evaluations 2038911
+short contact 19/32 excluded, shapes 1227314, outer 1811, half evaluations 1634580
+short contact 20/32 excluded, shapes 1229018, outer 1649, half evaluations 1399955
+short contact 21/32 excluded, shapes 1229998, outer 1571, half evaluations 1321875
+short contact 22/32 excluded, shapes 1230362, outer 1545, half evaluations 1310487
+short contact 23/32 excluded, shapes 1230428, outer 1389, half evaluations 1175316
+short contact 24/32 excluded, shapes 1230430, outer 1113, half evaluations 882239
+short contact 25/32 excluded, shapes 1077058, outer 721, half evaluations 493742
+short contact 26/32 excluded, shapes 904584, outer 287, half evaluations 144821
+short contact 27/32 excluded, shapes 717406, outer 245, half evaluations 119003
+short contact 28/32 excluded, shapes 513678, outer 215, half evaluations 104851
+short contact 29/32 excluded, shapes 313796, outer 185, half evaluations 77386
+short contact 30/32 excluded, shapes 140358, outer 169, half evaluations 73044
+short contact 31/32 excluded, shapes 36904, outer 151, half evaluations 61148
+wall mask 180
+short contact 0/32 excluded, shapes 1222260, outer 1055, half evaluations 478759
+short contact 1/32 excluded, shapes 1221222, outer 1113, half evaluations 533850
+short contact 2/32 excluded, shapes 1219660, outer 1165, half evaluations 577067
+short contact 3/32 excluded, shapes 1217452, outer 1205, half evaluations 598225
+short contact 4/32 excluded, shapes 1214474, outer 1279, half evaluations 651378
+short contact 5/32 excluded, shapes 1210982, outer 1359, half evaluations 708776
+short contact 6/32 excluded, shapes 1206738, outer 1433, half evaluations 770586
+short contact 7/32 excluded, shapes 1201558, outer 1545, half evaluations 824902
+short contact 8/32 excluded, shapes 1242812, outer 1625, half evaluations 898168
+short contact 9/32 excluded, shapes 1361250, outer 1655, half evaluations 949540
+short contact 10/32 excluded, shapes 1491654, outer 1673, half evaluations 1000886
+short contact 11/32 excluded, shapes 1575140, outer 1675, half evaluations 1008351
+short contact 12/32 excluded, shapes 1447594, outer 1757, half evaluations 1087621
+short contact 13/32 excluded, shapes 1321428, outer 1745, half evaluations 1093893
+short contact 14/32 excluded, shapes 1206048, outer 1723, half evaluations 1075577
+short contact 15/32 excluded, shapes 1211852, outer 1777, half evaluations 1135338
+short contact 16/32 excluded, shapes 1217086, outer 1611, half evaluations 1012205
+short contact 17/32 excluded, shapes 1221302, outer 1609, half evaluations 1038296
+short contact 18/32 excluded, shapes 1224756, outer 1493, half evaluations 943840
+short contact 19/32 excluded, shapes 1227314, outer 1457, half evaluations 941000
+short contact 20/32 excluded, shapes 1229018, outer 1347, half evaluations 866421
+short contact 21/32 excluded, shapes 1229998, outer 1295, half evaluations 849385
+short contact 22/32 excluded, shapes 1230362, outer 1211, half evaluations 803255
+short contact 23/32 excluded, shapes 1230428, outer 1081, half evaluations 702192
+short contact 24/32 excluded, shapes 1230430, outer 901, half evaluations 561620
+short contact 25/32 excluded, shapes 1077058, outer 787, half evaluations 477180
+short contact 26/32 excluded, shapes 904584, outer 605, half evaluations 358631
+short contact 27/32 excluded, shapes 717406, outer 513, half evaluations 290303
+short contact 28/32 excluded, shapes 513678, outer 399, half evaluations 221573
+short contact 29/32 excluded, shapes 313796, outer 325, half evaluations 166196
+short contact 30/32 excluded, shapes 140358, outer 273, half evaluations 145350
+short contact 31/32 excluded, shapes 36904, outer 219, half evaluations 103417
+wall mask 6
+short contact 0/32 excluded, shapes 1222260, outer 3399, half evaluations 2398814
+short contact 1/32 excluded, shapes 1221222, outer 3093, half evaluations 2180483
+short contact 2/32 excluded, shapes 1219660, outer 2789, half evaluations 1905381
+short contact 3/32 excluded, shapes 1217452, outer 2571, half evaluations 1691198
+short contact 4/32 excluded, shapes 1214474, outer 2397, half evaluations 1528953
+short contact 5/32 excluded, shapes 1210982, outer 2289, half evaluations 1435628
+short contact 6/32 excluded, shapes 1206738, outer 2207, half evaluations 1348849
+short contact 7/32 excluded, shapes 1201558, outer 2139, half evaluations 1243075
+short contact 8/32 excluded, shapes 1242812, outer 2045, half evaluations 1170438
+short contact 9/32 excluded, shapes 1361250, outer 1909, half evaluations 1067595
+short contact 10/32 excluded, shapes 1491654, outer 1807, half evaluations 999690
+short contact 11/32 excluded, shapes 1575140, outer 1745, half evaluations 964049
+short contact 12/32 excluded, shapes 1447594, outer 1709, half evaluations 937996
+short contact 13/32 excluded, shapes 1321428, outer 1745, half evaluations 955950
+short contact 14/32 excluded, shapes 1206048, outer 1709, half evaluations 933862
+short contact 15/32 excluded, shapes 1211852, outer 1663, half evaluations 914695
+short contact 16/32 excluded, shapes 1217086, outer 1619, half evaluations 886857
+short contact 17/32 excluded, shapes 1221302, outer 1535, half evaluations 840419
+short contact 18/32 excluded, shapes 1224756, outer 1465, half evaluations 803812
+short contact 19/32 excluded, shapes 1227314, outer 1433, half evaluations 780936
+short contact 20/32 excluded, shapes 1229018, outer 1329, half evaluations 727042
+short contact 21/32 excluded, shapes 1229998, outer 1281, half evaluations 700397
+short contact 22/32 excluded, shapes 1230362, outer 1209, half evaluations 661840
+short contact 23/32 excluded, shapes 1230428, outer 1077, half evaluations 584485
+short contact 24/32 excluded, shapes 1230430, outer 965, half evaluations 514463
+short contact 25/32 excluded, shapes 1077058, outer 825, half evaluations 432131
+short contact 26/32 excluded, shapes 904584, outer 683, half evaluations 353998
+short contact 27/32 excluded, shapes 717406, outer 585, half evaluations 293448
+short contact 28/32 excluded, shapes 513678, outer 483, half evaluations 241055
+short contact 29/32 excluded, shapes 313796, outer 397, half evaluations 184895
+short contact 30/32 excluded, shapes 140358, outer 327, half evaluations 153924
+short contact 31/32 excluded, shapes 36904, outer 257, half evaluations 115235
+wall mask 54
+short contact 0/32 excluded, shapes 1222260, outer 5305, half evaluations 3109016
+short contact 1/32 excluded, shapes 1221222, outer 4831, half evaluations 2859001
+short contact 2/32 excluded, shapes 1219660, outer 4449, half evaluations 2598202
+short contact 3/32 excluded, shapes 1217452, outer 4175, half evaluations 2404127
+short contact 4/32 excluded, shapes 1214474, outer 3967, half evaluations 2268213
+short contact 5/32 excluded, shapes 1210982, outer 3763, half evaluations 2157388
+short contact 6/32 excluded, shapes 1206738, outer 3847, half evaluations 2199477
+short contact 7/32 excluded, shapes 1201558, outer 3845, half evaluations 2158964
+short contact 8/32 excluded, shapes 1242812, outer 3683, half evaluations 2068798
+short contact 9/32 excluded, shapes 1361250, outer 3731, half evaluations 2124096
+short contact 10/32 excluded, shapes 1491654, outer 3809, half evaluations 2191234
+short contact 11/32 excluded, shapes 1575140, outer 3945, half evaluations 2310351
+short contact 12/32 excluded, shapes 1447594, outer 4339, half evaluations 2649543
+short contact 13/32 excluded, shapes 1321428, outer 4605, half evaluations 2917835
+short contact 14/32 excluded, shapes 1206048, outer 4865, half evaluations 3189272
+short contact 15/32 excluded, shapes 1211852, outer 5061, half evaluations 3454865
+short contact 16/32 excluded, shapes 1217086, outer 4783, half evaluations 3363193
+short contact 17/32 excluded, shapes 1221302, outer 4747, half evaluations 3413827
+short contact 18/32 excluded, shapes 1224756, outer 4361, half evaluations 3115421
+short contact 19/32 excluded, shapes 1227314, outer 4427, half evaluations 3252894
+short contact 20/32 excluded, shapes 1229018, outer 3933, half evaluations 2838128
+short contact 21/32 excluded, shapes 1229998, outer 3909, half evaluations 2826113
+short contact 22/32 excluded, shapes 1230362, outer 3695, half evaluations 2725878
+short contact 23/32 excluded, shapes 1230428, outer 3113, half evaluations 2295596
+short contact 24/32 excluded, shapes 1230430, outer 2391, half evaluations 1725729
+short contact 25/32 excluded, shapes 1077058, outer 1667, half evaluations 1139431
+short contact 26/32 excluded, shapes 904584, outer 1051, half evaluations 723649
+short contact 27/32 excluded, shapes 717406, outer 785, half evaluations 492760
+short contact 28/32 excluded, shapes 513678, outer 591, half evaluations 369066
+short contact 29/32 excluded, shapes 313796, outer 461, half evaluations 254554
+short contact 30/32 excluded, shapes 140358, outer 351, half evaluations 207095
+short contact 31/32 excluded, shapes 36904, outer 281, half evaluations 144882
+wall mask 486
+short contact 0/32 excluded, shapes 1222260, outer 72225, half evaluations 105038738
+short contact 1/32 excluded, shapes 1221222, outer 48291, half evaluations 67954131
+short contact 2/32 excluded, shapes 1219660, outer 42649, half evaluations 60158984
+short contact 3/32 excluded, shapes 1217452, outer 38813, half evaluations 55637461
+short contact 4/32 excluded, shapes 1214474, outer 26773, half evaluations 35478924
+short contact 5/32 excluded, shapes 1210982, outer 27465, half evaluations 37488288
+short contact 6/32 excluded, shapes 1206738, outer 26597, half evaluations 36003553
+short contact 7/32 excluded, shapes 1201558, outer 28119, half evaluations 38653927
+short contact 8/32 excluded, shapes 1242812, outer 22421, half evaluations 29953775
+short contact 9/32 excluded, shapes 1361250, outer 16633, half evaluations 21574064
+short contact 10/32 excluded, shapes 1491654, outer 16509, half evaluations 22054509
+short contact 11/32 excluded, shapes 1575140, outer 11041, half evaluations 13461429
+short contact 12/32 excluded, shapes 1447594, outer 10795, half evaluations 13351183
+short contact 13/32 excluded, shapes 1321428, outer 8837, half evaluations 9919163
+short contact 14/32 excluded, shapes 1206048, outer 7521, half evaluations 7854955
+short contact 15/32 excluded, shapes 1211852, outer 6937, half evaluations 6842585
+short contact 16/32 excluded, shapes 1217086, outer 5863, half evaluations 5469541
+short contact 17/32 excluded, shapes 1221302, outer 5479, half evaluations 4873046
+short contact 18/32 excluded, shapes 1224756, outer 4747, half evaluations 4056035
+short contact 19/32 excluded, shapes 1227314, outer 4495, half evaluations 3792272
+short contact 20/32 excluded, shapes 1229018, outer 3897, half evaluations 3204726
+short contact 21/32 excluded, shapes 1229998, outer 3759, half evaluations 3171647
+short contact 22/32 excluded, shapes 1230362, outer 3681, half evaluations 3287760
+short contact 23/32 excluded, shapes 1230428, outer 3297, half evaluations 3069521
+short contact 24/32 excluded, shapes 1230430, outer 2401, half evaluations 2146434
+short contact 25/32 excluded, shapes 1077058, outer 1605, half evaluations 1326074
+short contact 26/32 excluded, shapes 904584, outer 981, half evaluations 774261
+short contact 27/32 excluded, shapes 717406, outer 745, half evaluations 531070
+short contact 28/32 excluded, shapes 513678, outer 537, half evaluations 370056
+short contact 29/32 excluded, shapes 313796, outer 397, half evaluations 230459
+short contact 30/32 excluded, shapes 140358, outer 317, half evaluations 187014
+short contact 31/32 excluded, shapes 36904, outer 237, half evaluations 123662
+wall mask 60
+short contact 0/32 excluded, shapes 1222260, outer 1673, half evaluations 811892
+short contact 1/32 excluded, shapes 1221222, outer 1669, half evaluations 827710
+short contact 2/32 excluded, shapes 1219660, outer 1649, half evaluations 808369
+short contact 3/32 excluded, shapes 1217452, outer 1661, half evaluations 808389
+short contact 4/32 excluded, shapes 1214474, outer 1667, half evaluations 817377
+short contact 5/32 excluded, shapes 1210982, outer 1671, half evaluations 820116
+short contact 6/32 excluded, shapes 1206738, outer 1741, half evaluations 861004
+short contact 7/32 excluded, shapes 1201558, outer 1789, half evaluations 873113
+short contact 8/32 excluded, shapes 1242812, outer 1769, half evaluations 875405
+short contact 9/32 excluded, shapes 1361250, outer 1763, half evaluations 884292
+short contact 10/32 excluded, shapes 1491654, outer 1761, half evaluations 890044
+short contact 11/32 excluded, shapes 1575140, outer 1715, half evaluations 867241
+short contact 12/32 excluded, shapes 1447594, outer 1729, half evaluations 888725
+short contact 13/32 excluded, shapes 1321428, outer 1701, half evaluations 877156
+short contact 14/32 excluded, shapes 1206048, outer 1699, half evaluations 874715
+short contact 15/32 excluded, shapes 1211852, outer 1639, half evaluations 853821
+short contact 16/32 excluded, shapes 1217086, outer 1569, half evaluations 812071
+short contact 17/32 excluded, shapes 1221302, outer 1473, half evaluations 766246
+short contact 18/32 excluded, shapes 1224756, outer 1423, half evaluations 730148
+short contact 19/32 excluded, shapes 1227314, outer 1401, half evaluations 708447
+short contact 20/32 excluded, shapes 1229018, outer 1293, half evaluations 655683
+short contact 21/32 excluded, shapes 1229998, outer 1227, half evaluations 621251
+short contact 22/32 excluded, shapes 1230362, outer 1129, half evaluations 566415
+short contact 23/32 excluded, shapes 1230428, outer 979, half evaluations 489355
+short contact 24/32 excluded, shapes 1230430, outer 865, half evaluations 423209
+short contact 25/32 excluded, shapes 1077058, outer 755, half evaluations 357948
+short contact 26/32 excluded, shapes 904584, outer 633, half evaluations 295894
+short contact 27/32 excluded, shapes 717406, outer 543, half evaluations 244659
+short contact 28/32 excluded, shapes 513678, outer 469, half evaluations 209455
+short contact 29/32 excluded, shapes 313796, outer 381, half evaluations 162297
+short contact 30/32 excluded, shapes 140358, outer 315, half evaluations 137325
+short contact 31/32 excluded, shapes 36904, outer 257, half evaluations 108403
+wall mask 492
+short contact 0/32 excluded, shapes 1222260, outer 2861, half evaluations 2097410
+short contact 1/32 excluded, shapes 1221222, outer 2727, half evaluations 2006774
+short contact 2/32 excluded, shapes 1219660, outer 2519, half evaluations 1794781
+short contact 3/32 excluded, shapes 1217452, outer 2327, half evaluations 1596175
+short contact 4/32 excluded, shapes 1214474, outer 2181, half evaluations 1452461
+short contact 5/32 excluded, shapes 1210982, outer 2107, half evaluations 1366275
+short contact 6/32 excluded, shapes 1206738, outer 2061, half evaluations 1295133
+short contact 7/32 excluded, shapes 1201558, outer 1989, half evaluations 1182536
+short contact 8/32 excluded, shapes 1242812, outer 1887, half evaluations 1087844
+short contact 9/32 excluded, shapes 1361250, outer 1743, half evaluations 971717
+short contact 10/32 excluded, shapes 1491654, outer 1639, half evaluations 898463
+short contact 11/32 excluded, shapes 1575140, outer 1577, half evaluations 848854
+short contact 12/32 excluded, shapes 1447594, outer 1553, half evaluations 818579
+short contact 13/32 excluded, shapes 1321428, outer 1533, half evaluations 796705
+short contact 14/32 excluded, shapes 1206048, outer 1485, half evaluations 763022
+short contact 15/32 excluded, shapes 1211852, outer 1399, half evaluations 724567
+short contact 16/32 excluded, shapes 1217086, outer 1329, half evaluations 680770
+short contact 17/32 excluded, shapes 1221302, outer 1265, half evaluations 642327
+short contact 18/32 excluded, shapes 1224756, outer 1219, half evaluations 619327
+short contact 19/32 excluded, shapes 1227314, outer 1177, half evaluations 588097
+short contact 20/32 excluded, shapes 1229018, outer 1077, half evaluations 534913
+short contact 21/32 excluded, shapes 1229998, outer 1023, half evaluations 506191
+short contact 22/32 excluded, shapes 1230362, outer 963, half evaluations 474177
+short contact 23/32 excluded, shapes 1230428, outer 847, half evaluations 408558
+short contact 24/32 excluded, shapes 1230430, outer 737, half evaluations 343385
+short contact 25/32 excluded, shapes 1077058, outer 641, half evaluations 292271
+short contact 26/32 excluded, shapes 904584, outer 521, half evaluations 231422
+short contact 27/32 excluded, shapes 717406, outer 459, half evaluations 199710
+short contact 28/32 excluded, shapes 513678, outer 383, half evaluations 166426
+short contact 29/32 excluded, shapes 313796, outer 317, half evaluations 130323
+short contact 30/32 excluded, shapes 140358, outer 267, half evaluations 112260
+short contact 31/32 excluded, shapes 36904, outer 215, half evaluations 90468
+wall mask 540
+short contact 0/32 excluded, shapes 1222260, outer 4083, half evaluations 2251150
+short contact 1/32 excluded, shapes 1221222, outer 3985, half evaluations 2238318
+short contact 2/32 excluded, shapes 1219660, outer 3865, half evaluations 2156537
+short contact 3/32 excluded, shapes 1217452, outer 3807, half evaluations 2144000
+short contact 4/32 excluded, shapes 1214474, outer 3865, half evaluations 2195738
+short contact 5/32 excluded, shapes 1210982, outer 3893, half evaluations 2250761
+short contact 6/32 excluded, shapes 1206738, outer 4029, half evaluations 2338007
+short contact 7/32 excluded, shapes 1201558, outer 4155, half evaluations 2399183
+short contact 8/32 excluded, shapes 1242812, outer 4179, half evaluations 2453439
+short contact 9/32 excluded, shapes 1361250, outer 4285, half evaluations 2560420
+short contact 10/32 excluded, shapes 1491654, outer 4373, half evaluations 2661763
+short contact 11/32 excluded, shapes 1575140, outer 4387, half evaluations 2705204
+short contact 12/32 excluded, shapes 1447594, outer 4899, half evaluations 3131325
+short contact 13/32 excluded, shapes 1321428, outer 5145, half evaluations 3395333
+short contact 14/32 excluded, shapes 1206048, outer 5315, half evaluations 3597056
+short contact 15/32 excluded, shapes 1211852, outer 5529, half evaluations 3878144
+short contact 16/32 excluded, shapes 1217086, outer 5269, half evaluations 3744503
+short contact 17/32 excluded, shapes 1221302, outer 5285, half evaluations 3807233
+short contact 18/32 excluded, shapes 1224756, outer 4887, half evaluations 3500481
+short contact 19/32 excluded, shapes 1227314, outer 4917, half evaluations 3595655
+short contact 20/32 excluded, shapes 1229018, outer 4417, half evaluations 3193337
+short contact 21/32 excluded, shapes 1229998, outer 4173, half evaluations 3028467
+short contact 22/32 excluded, shapes 1230362, outer 3771, half evaluations 2788925
+short contact 23/32 excluded, shapes 1230428, outer 3137, half evaluations 2303724
+short contact 24/32 excluded, shapes 1230430, outer 2401, half evaluations 1731066
+short contact 25/32 excluded, shapes 1077058, outer 1657, half evaluations 1133708
+short contact 26/32 excluded, shapes 904584, outer 967, half evaluations 654716
+short contact 27/32 excluded, shapes 717406, outer 669, half evaluations 390610
+short contact 28/32 excluded, shapes 513678, outer 493, half evaluations 285049
+short contact 29/32 excluded, shapes 313796, outer 393, half evaluations 201320
+short contact 30/32 excluded, shapes 140358, outer 303, half evaluations 168518
+short contact 31/32 excluded, shapes 36904, outer 247, half evaluations 122511
+
+[check_triangle_angle_budget_.log]
+1067 analytic boxes, 3307261 certified boxes, 144098 empty boxes, 3452425 split boxes
+
+[delaunay_star.log]
+states=5808 arcs=86451 verified sha256=ccd2479e4d0bc23a0069ed540e15337f8befab3effde695b902c71831068cbd3
+
+[dipole_direct.log]
+angular boxes 17985948
+dual (millionths) 534827 shape error (hundred-millionths) 6666558
+certified lower bound (hundred-millionths) 46816142
+
+[dipole_primary.log]
+dual (millionths) 534827 shape error (hundred-millionths) 6250558
+certified lower bound (hundred-millionths) 47232142
+
+[four_sectors.log]
+ear=False, boxes=4697, lower bound verified=True
+ear=True, boxes=1251, lower bound verified=True
+
+[wall_endpoint.log]
+boxes, least lower gap in millionths: (38400, 8393)
+

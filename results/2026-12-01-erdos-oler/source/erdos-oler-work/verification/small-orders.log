@@ -1,0 +1,54 @@
+m=2 full=2 n=4 cases=1 pending=0
+m=3 full=2 n=4 cases=1 pending=1
+m=3 full=2 n=8 cases=1 pending=1
+m=3 full=2 n=16 cases=1 pending=0
+m=3 full=3 n=4 cases=1 pending=1
+m=3 full=3 n=8 cases=1 pending=1
+m=3 full=3 n=16 cases=1 pending=1
+m=3 full=3 n=32 cases=1 pending=0
+m=4 full=2 n=4 cases=4 pending=4
+m=4 full=2 n=8 cases=4 pending=1
+m=4 full=2 n=16 cases=1 pending=1
+m=4 full=2 n=32 cases=1 pending=0
+m=4 full=3 n=4 cases=6 pending=6
+m=4 full=3 n=8 cases=6 pending=3
+m=4 full=3 n=16 cases=3 pending=3
+m=4 full=3 n=32 cases=3 pending=0
+m=5 full=2 n=4 cases=84 pending=15
+m=5 full=2 n=8 cases=15 pending=4
+m=5 full=2 n=16 cases=4 pending=1
+m=5 full=2 n=32 cases=1 pending=1
+m=5 full=2 n=64 cases=1 pending=0
+m=5 full=3 n=4 cases=126 pending=101
+m=5 full=3 n=8 cases=101 pending=17
+m=5 full=3 n=16 cases=17 pending=6
+m=5 full=3 n=32 cases=6 pending=1
+m=5 full=3 n=64 cases=1 pending=0
+m=6 full=2 n=8 cases=8008 pending=118
+m=6 full=2 n=16 cases=118 pending=1
+m=6 full=2 n=32 cases=1 pending=1
+m=6 full=2 n=64 cases=1 pending=0
+m=6 full=3 n=8 cases=11440 pending=153
+m=6 full=3 n=16 cases=153 pending=17
+m=6 full=3 n=32 cases=17 pending=4
+m=6 full=3 n=64 cases=4 pending=0
+m=7 full=2 n=8 cases=3268760 pending=1663
+m=7 full=2 n=16 cases=1663 pending=11
+m=7 full=2 n=32 cases=11 pending=1
+m=7 full=2 n=64 cases=1 pending=0
+m=7 full=3 n=8 cases=4457400 pending=8695
+m=7 full=3 n=16 cases=8695 pending=57
+m=7 full=3 n=32 cases=57 pending=15
+m=7 full=3 n=64 cases=15 pending=0
+m=8 full=2 n=8 cases=5567902560 pending=293859
+m=8 full=2 n=16 cases=293859 pending=470
+m=8 full=2 n=32 cases=470 pending=1
+m=8 full=2 n=64 cases=1 pending=0
+m=8 full=3 n=8 cases=7307872110 pending=3406768
+m=8 full=3 n=16 cases=3406768 pending=476
+m=8 full=3 n=32 cases=476 pending=28
+m=8 full=3 n=64 cases=28 pending=0
+
+[Original m=8 batches and full sequential replay matched]
+full=2, blocks=8, coarse=293859, n16=470, n32=1, n64=0, sha256=1aefccc37e3be9dcf903bb8e4886467f7729708cf978c4a0d1a017dca644b743
+full=3, blocks=86, coarse=3406768, n16=476, n32=28, n64=0, sha256=73154e4efc88802783bf23c44d4b333117b5a2aa5cb24ea9fad03e25750effe1
