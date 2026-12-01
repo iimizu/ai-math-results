@@ -79,6 +79,7 @@ GitHubが記録した各Releaseの公開日時（`published_at`）。
 
 | Release | 収録内容 | 日本時間（JST） | UTC |
 | --- | --- | --- | --- |
+| [v0.3.0](https://github.com/iimizu/ai-math-results/releases/tag/v0.3.0) | エルデシュ＝オラー予想の一般証明候補・再検算記録（公開プレリリース） | 2026-12-01 11:33:16 | 2026-12-01T02:33:16Z |
 | [v0.2.0](https://github.com/iimizu/ai-math-results/releases/tag/v0.2.0) | Friedmanの640枚の反例を追加、計3件 | 2026-11-28 02:39:35 | 2026-11-27T17:39:35Z |
 | [v0.1.0](https://github.com/iimizu/ai-math-results/releases/tag/v0.1.0) | 金貨取りゲーム・階段グラフの2件 | 2026-11-28 00:29:31 | 2026-11-27T15:29:31Z |
 

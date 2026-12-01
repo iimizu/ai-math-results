@@ -4,7 +4,9 @@
 
 この原稿は、すべての整数 $m \ge 1$ に対し、$N=m(m+3)/2$ 点を収める閉正三角形の最小辺長が $m$ であると主張しています。格子から1点を除けば辺長 $m$ で置けます。難しいのは、格子から外れたあらゆる配置について、それより短い辺を排除することです。原稿は仮に縮められたときの境界と内部の形を分類し、残る候補に角度・面積・局所的な格子の組み替えを適用しています。
 
-[日本語の図解HTMLをダウンロード](https://github.com/iimizu/ai-math-results/raw/refs/heads/main/results/2026-12-01-erdos-oler/erdos-oler-proof-audit.html) · [証明原稿PDF](source/erdos-oler-work/エルデシュ＝オラー予想の証明.pdf) · [証明本文をGitHubで読む](source/erdos-oler-work/全段数の証明.md) · [コード・証拠データ・元の実行記録](source/erdos-oler-work/) · [元ZIP](../../archives/erdos-oler-proof.zip)
+[日本語の図解HTMLをダウンロード](https://github.com/iimizu/ai-math-results/releases/download/v0.3.0/erdos-oler-proof-audit.html) · [証明原稿PDF](source/erdos-oler-work/エルデシュ＝オラー予想の証明.pdf) · [証明本文をGitHubで読む](source/erdos-oler-work/全段数の証明.md) · [コード・証拠データ・元の実行記録](source/erdos-oler-work/) · [元ZIP](../../archives/erdos-oler-proof.zip)
+
+[公開プレリリース v0.3.0](https://github.com/iimizu/ai-math-results/releases/tag/v0.3.0) のGitHub公開日時は **2026-12-01 11:33:16（日本時間）** です。UTCは `2026-12-01T02:33:16Z` です。
 
 ## 公開時に照合した範囲
 
